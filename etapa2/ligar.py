@@ -1,4 +1,5 @@
 """Liga jogos do PS Plus a App IDs da Steam pela busca da loja.
+Script da medição da etapa 2 (19/12/2026). A versão em uso todo dia é backend/ligacao.py.
 uso: python3 ligar.py <pasta dados> <saida.json>"""
 import json, re, sys, time, unicodedata, urllib.parse, urllib.request
 from pathlib import Path

@@ -43,7 +43,8 @@ PlayStation Store + feed mensal
         │  1 vez por dia (GitHub Actions, 06:17 de Brasília)
         ▼
 backend/coletor.py ── confere o tamanho das listas; se algo cair, não publica
-        │  + dados/mapa-steam.json (ligação com a Steam)
+        │  liga à Steam os jogos novos (backend/ligacao.py) e abre issue com as dúvidas
+        │  + dados/mapa-steam.json e dados/excecoes.json
         ▼
 GitHub Pages: pt-BR.json e en-US.json (cerca de 46 KB cada, indexados por App ID)
         │  a extensão baixa a cada 12 horas
@@ -53,7 +54,7 @@ Extensão: consulta no próprio navegador e põe o selo
 
 * **Custo:** zero (repositório público, Actions e Pages gratuitos).
 * **Privacidade:** a extensão não envia a ninguém os jogos que o usuário vê. É melhor que a alike03, que manda os App IDs para o servidor dela.
-* **Manutenção:** corrigir uma ligação é editar `etapa2/excecoes.json`; não exige nova versão da extensão.
+* **Manutenção:** corrigir uma ligação é editar `dados/excecoes.json`; não exige nova versão da extensão.
 * **Em produção desde 19/12/2026:** https://slackbot115.github.io/ps-plus-steam/pt-BR.json
 
 A opção só cliente foi descartada: cada usuário chamaria o endpoint da Sony, cada correção de ligação exigiria publicar uma versão nova e não haveria histórico de entradas e saídas.
@@ -70,7 +71,7 @@ A opção só cliente foi descartada: cada usuário chamaria o endpoint da Sony,
 | Extensão: popup com região e plano | pronto, testado |
 | Firefox | não testado |
 | Lista de desejos e páginas de promoção | não testadas (a regra é a mesma da busca) |
-| Ligação automática de jogos novos no catálogo | falta: hoje, jogo novo só ganha selo quando a ligação é rodada de novo |
+| Ligação automática de jogos novos no catálogo | pronta: o coletor busca na Steam todo jogo sem App ID; dúvidas viram issue no repositório |
 | Botão "reportar erro" | falta |
 | Publicação nas lojas de extensões | falta |
 | Aviso "sai em breve" | fora do MVP |
@@ -78,11 +79,10 @@ A opção só cliente foi descartada: cada usuário chamaria o endpoint da Sony,
 ## 5. Próximos passos, em ordem
 
 1. **Testar no seu navegador**, no Chrome e no Firefox, incluindo a lista de desejos com login.
-2. **Ligação de jogos novos no coletor:** quando entrar jogo no catálogo, buscar na Steam só esse jogo e mandar as dúvidas para revisão (por exemplo, abrindo uma issue no repositório).
-3. **Botão "reportar erro"** na faixa, abrindo uma issue com o jogo e o App ID.
-4. **Revisar os 33 clássicos ligados**, para eliminar o risco de selo errado.
-5. **Publicar:** Firefox Add-ons (grátis) e Chrome Web Store (taxa única de US$ 5), com uma página de política de privacidade dizendo que a extensão não coleta dados.
-6. **Manutenção:** atualizar as ações do GitHub (aviso de Node.js 20 descontinuado) e ficar de olho no hash da consulta da Sony. Se a consulta mudar, o coletor bloqueia e o Actions avisa por e-mail.
+2. **Botão "reportar erro"** na faixa, abrindo uma issue com o jogo e o App ID.
+3. **Revisar os 33 clássicos ligados**, para eliminar o risco de selo errado.
+4. **Publicar:** Firefox Add-ons (grátis) e Chrome Web Store (taxa única de US$ 5), com uma página de política de privacidade dizendo que a extensão não coleta dados.
+5. **Manutenção:** atualizar as ações do GitHub (aviso de Node.js 20 descontinuado) e ficar de olho no hash da consulta da Sony. Se a consulta mudar, o coletor bloqueia e o Actions avisa por e-mail.
 
 ## Onde está cada coisa
 

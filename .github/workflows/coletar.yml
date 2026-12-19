@@ -12,6 +12,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write
 
 concurrency:
   group: coletar
@@ -28,7 +29,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Coletar catalogos
+      - name: Instalar dependencias
+        run: pip install "rapidfuzz>=3,<5"
+      - name: Coletar catalogos e ligar jogos novos a Steam
         run: python3 backend/coletor.py dados pt-BR,en-US
       - name: Gravar no repositorio
         run: |
@@ -37,6 +40,22 @@ jobs:
           git add dados
           git diff --cached --quiet || git commit -m "Catalogo PS Plus $(date -u +%F)"
           git push
+      - name: Abrir issue com as duvidas de ligacao do dia
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          arq="dados/ligacao/revisar-$(date -u +%F).json"
+          [ -f "$arq" ] || exit 0
+          python3 - "$arq" > corpo.md <<'EOF'
+          import json, sys
+          print("O coletor achou na Steam um nome parecido, mas não igual. Estes jogos ficaram **sem selo** até alguém conferir.\n")
+          print("| Jogo no PS Plus | Candidato na Steam | Nota |")
+          print("| --- | --- | --- |")
+          for d in json.load(open(sys.argv[1])):
+              print(f"| {d['nome']} | [{d['nomeSteam']}](https://store.steampowered.com/app/{d['appid']}/) | {d['score']} |")
+          print("\nPara resolver, edite `dados/excecoes.json`: use o nome do jogo como chave e, como valor, o App ID certo, ou `null` se o jogo não está na Steam. A correção vale na próxima coleta.")
+          EOF
+          gh issue create --title "Conferir ligação com a Steam: $(date -u +%d/%m/%Y)" --body-file corpo.md
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dados/publico

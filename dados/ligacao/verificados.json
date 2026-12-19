@@ -1,0 +1,1714 @@
+{
+ "CUSA00038_00": {
+  "nome": "RESOGUN™",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA00068_00": {
+  "nome": "Knack™",
+  "status": "nao_ligado",
+  "score": 45.5,
+  "appid": 4456070,
+  "nomeSteam": "Knick Knack Stack",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA00107_00": {
+  "nome": "Tomb Raider: Definitive Edition",
+  "status": "nao_ligado",
+  "score": 75.9,
+  "appid": 7000,
+  "nomeSteam": "Tomb Raider: Legend",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA00190_00": {
+  "nome": "Killzone Shadow Fall™",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA00252_00": {
+  "nome": "Thief",
+  "status": "nao_ligado",
+  "score": 62.5,
+  "appid": 508550,
+  "nomeSteam": "Sneak Thief",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA00341_00": {
+  "nome": "UNCHARTED 4: A Thief’s End",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA00359_00": {
+  "nome": "Until Dawn™ 2015",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA00478_00": {
+  "nome": "Valiant Hearts: The Great War™",
+  "status": "nao_ligado",
+  "score": 54.9,
+  "appid": 260230,
+  "nomeSteam": "Valiant Hearts: The Great War™ / Soldats Inconnus : Mémoires de la Grande Guerre™",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA00552_00": {
+  "nome": "The Last Of Us™ Remastered ",
+  "status": "duvida",
+  "score": 86.2,
+  "appid": 2531310,
+  "nomeSteam": "The Last of Us™ Part II Remastered",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA00553_00": {
+  "nome": "The Last of Us: Left Behind Stand Alone",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA00571_00": {
+  "nome": "Entwined™",
+  "status": "nao_ligado",
+  "score": 76.2,
+  "appid": 3147300,
+  "nomeSteam": "Entwined Time",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA00575_00": {
+  "nome": "inFAMOUS First Light",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA00900_00": {
+  "nome": "Bloodborne™",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA01130_00": {
+  "nome": "Gravity Rush™ Remastered",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA01225_00": {
+  "nome": "Rabbids® Invasion",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA01280_00": {
+  "nome": "Q*Bert: Rebooted",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA01555_00": {
+  "nome": "PaRappa The Rapper 2™",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA01607_00": {
+  "nome": "Tearaway™ Unfolded",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA01623_00": {
+  "nome": "God of War III Remastered",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA01627_00": {
+  "nome": "DEAD OR ALIVE 5 Last Round",
+  "status": "nao_ligado",
+  "score": 78.8,
+  "appid": 311730,
+  "nomeSteam": "DEAD OR ALIVE 5 Last Round: Core Fighters",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA01724_00": {
+  "nome": "FantaVision™",
+  "status": "duvida",
+  "score": 81.5,
+  "appid": 2353280,
+  "nomeSteam": "FANTAVISION 202X",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA01725_00": {
+  "nome": "Kinetica™",
+  "status": "duvida",
+  "score": 88.9,
+  "appid": 3127890,
+  "nomeSteam": "KineticaFX",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA01728_00": {
+  "nome": "Dark Cloud™",
+  "status": "nao_ligado",
+  "score": 29.8,
+  "appid": 1022440,
+  "nomeSteam": "DFF NT: Cloud of Darkness Starter Pack",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA01729_00": {
+  "nome": "The Mark of Kri™",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA01730_00": {
+  "nome": "Rise of the Kasai™",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA02035_00": {
+  "nome": "Primal™",
+  "status": "nao_ligado",
+  "score": 63.2,
+  "appid": 2350270,
+  "nomeSteam": "Primal Planet",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA02037_00": {
+  "nome": "Dark Cloud™ 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA02108_00": {
+  "nome": "Risk® Urban Assault",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA02193_00": {
+  "nome": "Hot Shots® Tennis",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA02194_00": {
+  "nome": "Ape Escape™ 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA02195_00": {
+  "nome": "Rogue Galaxy™",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA02197_00": {
+  "nome": "Wild Arms™ 3",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA02199_00": {
+  "nome": "OKAGE: Shadow King",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA02205_00": {
+  "nome": "Arc The Lad: Twilight of the Spirits™",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA02320_00": {
+  "nome": "UNCHARTED™ The Nathan Drake Collection",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA02629_00": {
+  "nome": "DISGAEA 5: ALLIANCE OF VENGEANCE",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA02799_00": {
+  "nome": "The Witch and the Hundred Knight: Revival Edition",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA02871_00": {
+  "nome": "Shadow of the Beast",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA03443_00": {
+  "nome": "Rainbow Moon",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA03472_00": {
+  "nome": "STAR WARS: Bounty Hunter (Classic, 2002)",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA03473_00": {
+  "nome": "STAR WARS: Jedi Starfighter",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA03474_00": {
+  "nome": "Star Wars™: Racer Revenge™",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA03627_00": {
+  "nome": "The Last Guardian",
+  "status": "nao_ligado",
+  "score": 46.8,
+  "appid": 3358240,
+  "nomeSteam": "Little Guardians: The Last Hope",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA03694_00": {
+  "nome": "Gravity Rush™ 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA04181_00": {
+  "nome": "Alienation™",
+  "status": "nao_ligado",
+  "score": 74.1,
+  "appid": 5257810,
+  "nomeSteam": "RealmofAlienation",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA04193_00": {
+  "nome": "Bound",
+  "status": "nao_ligado",
+  "score": 71.4,
+  "appid": 2095420,
+  "nomeSteam": "Bus Bound",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA04687_00": {
+  "nome": "Everybody's Golf",
+  "status": "nao_ligado",
+  "score": 75.0,
+  "appid": 2730810,
+  "nomeSteam": "EVERYBODY'S GOLF HOT SHOTS",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA04729_00": {
+  "nome": "Cartoon Network: Battle Crashers",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA04798_00": {
+  "nome": "INDIGO PROPHECY",
+  "status": "nao_ligado",
+  "score": 57.7,
+  "appid": 312840,
+  "nomeSteam": "Fahrenheit: Indigo Prophecy Remastered",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA04962_00": {
+  "nome": "Mahjong",
+  "status": "nao_ligado",
+  "score": 73.7,
+  "appid": 2739990,
+  "nomeSteam": "Mahjong Soul",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA05008_00": {
+  "nome": "Assassin’s Creed® The Ezio Collection",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA05794_00": {
+  "nome": "Rise of the Tomb Raider: 20 Year Celebration",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA06090_00": {
+  "nome": "LocoRoco™ Remastered",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA06091_00": {
+  "nome": "LocoRoco™ 2 Remastered",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA06099_00": {
+  "nome": "Atari Flashback Classics Vol. 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA06100_00": {
+  "nome": "Atari Flashback Classics Vol. 1",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA06171_00": {
+  "nome": "Patapon™ Remastered",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA07321_00": {
+  "nome": "Patapon 2 Remastered",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA07611_00": {
+  "nome": "Malicious Fallen",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA07737_00": {
+  "nome": "UNCHARTED: The Lost Legacy",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA07765_00": {
+  "nome": "MATTERFALL",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA07840_00": {
+  "nome": "Jak II",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA07841_00": {
+  "nome": "Jak 3",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA07842_00": {
+  "nome": "Jak X: Combat Racing",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA08010_00": {
+  "nome": "Dreams™",
+  "status": "nao_ligado",
+  "score": 60.0,
+  "appid": 1010670,
+  "nomeSteam": "Dungeon Dreams",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA08034_00": {
+  "nome": "SHADOW OF THE COLOSSUS",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA08218_00": {
+  "nome": "Serious Sam Collection",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA09059_00": {
+  "nome": "Wheel of Fortune®",
+  "status": "duvida",
+  "score": 88.9,
+  "appid": 1810230,
+  "nomeSteam": "The Wheel of Fortune",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA10158_00": {
+  "nome": "Assassin's Creed Rogue Remastered",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA10357_00": {
+  "nome": "FARCRY 3 Classic Edition",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA10608_00": {
+  "nome": "Conan Exiles",
+  "status": "nao_ligado",
+  "score": 72.7,
+  "appid": 440900,
+  "nomeSteam": "Conan Exiles Enhanced",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA10969_00": {
+  "nome": "Bad North",
+  "status": "nao_ligado",
+  "score": 78.3,
+  "appid": 1138840,
+  "nomeSteam": "Bad North Demo",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA11227_00": {
+  "nome": "MediEvil",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA11260_00": {
+  "nome": "DEATH STRANDING",
+  "status": "nao_ligado",
+  "score": 68.2,
+  "appid": 1850570,
+  "nomeSteam": "DEATH STRANDING DIRECTOR'S CUT",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA11834_00": {
+  "nome": "Concrete Genie",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA12408_00": {
+  "nome": "Hungry Shark® World",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA12824_00": {
+  "nome": "Hogwarts Legacy PS4 Version",
+  "status": "nao_ligado",
+  "score": 69.6,
+  "appid": 990080,
+  "nomeSteam": "Hogwarts Legacy",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA12845_00": {
+  "nome": "Legendary Fishing",
+  "status": "nao_ligado",
+  "score": 47.1,
+  "appid": 3473650,
+  "nomeSteam": "Nice Day for Fishing - Legendary DLC",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA13132_00": {
+  "nome": "Death end reQuest",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA13691_00": {
+  "nome": "A-Train Express",
+  "status": "nao_ligado",
+  "score": 58.8,
+  "appid": 3359200,
+  "nomeSteam": "All Aboard! The Train Defense Express",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA14074_00": {
+  "nome": "Space Junkies",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA14150_00": {
+  "nome": "HUMANITY",
+  "status": "duvida",
+  "score": 84.2,
+  "appid": 2357950,
+  "nomeSteam": "Q2 HUMANITY",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA14528_00": {
+  "nome": "Car Mechanic Simulator",
+  "status": "duvida",
+  "score": 89.8,
+  "appid": 1190000,
+  "nomeSteam": "Car Mechanic Simulator 2021",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA15404_00": {
+  "nome": "ReadySet Heroes",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA15594_00": {
+  "nome": "DOOM (1993)",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA15595_00": {
+  "nome": "DOOM II (Classic)",
+  "status": "nao_ligado",
+  "score": 27.0,
+  "appid": 1122370,
+  "nomeSteam": "Fantasy Grounds - D&D Classics: FRQ3 Doom of Daggerdale (2E)",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA16081_00": {
+  "nome": "Two Point Hospital: JUMBO Edition",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA25164_00": {
+  "nome": "Secret Neighbor",
+  "status": "nao_ligado",
+  "score": 52.6,
+  "appid": 859570,
+  "nomeSteam": "Secret Neighbor: Hello Neighbor Multiplayer",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA26546_00": {
+  "nome": "Green Hell PS4 + PS5 Free Upgrade",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA27237_00": {
+  "nome": "Rabbids®: Party of Legends",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA29007_00": {
+  "nome": "Far Cry® 3 Blood Dragon Classic Edition",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA33244_00": {
+  "nome": "Worms [PS1 Emulation]",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA33246_00": {
+  "nome": "Worms Armageddon [PS1 Emulation]",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA33248_00": {
+  "nome": "Worms World Party [PS1 Emulation]",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA43159_00": {
+  "nome": "Grandia",
+  "status": "nao_ligado",
+  "score": 53.8,
+  "appid": 1034860,
+  "nomeSteam": "GRANDIA HD Remaster",
+  "verificadoEm": "2026-12-19"
+ },
+ "CUSA45274_00": {
+  "nome": "Poppy Playtime: Chapter 1",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA01342_00": {
+  "nome": "Demon's Souls",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA01396_00": {
+  "nome": "Tom Clancy's Rainbow Six Siege - Elite Edition",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA01446_00": {
+  "nome": "Warhammer: Chaosbane Slayer Edition",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA01593_00": {
+  "nome": "Hogwarts Legacy PS4 Version",
+  "status": "nao_ligado",
+  "score": 69.6,
+  "appid": 990080,
+  "nomeSteam": "Hogwarts Legacy",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA02794_00": {
+  "nome": "Tales of ARISE - Beyond the Dawn Edition PS4 & PS5",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA02838_00": {
+  "nome": "The Crew Motorfest Cross-Gen Bundle",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA03771_00": {
+  "nome": "HUMANITY",
+  "status": "duvida",
+  "score": 84.2,
+  "appid": 2357950,
+  "nomeSteam": "Q2 HUMANITY",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA05103_00": {
+  "nome": "This War of Mine: Final Cut",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA05925_00": {
+  "nome": "ANNO: Mutationem Collector's Edition PS4 & PS5",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA06322_00": {
+  "nome": "Syphon Filter",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA06346_00": {
+  "nome": "Hot Shots Golf",
+  "status": "nao_ligado",
+  "score": 46.2,
+  "appid": 2730810,
+  "nomeSteam": "EVERYBODY'S GOLF HOT SHOTS",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA06349_00": {
+  "nome": "Wild Arms",
+  "status": "nao_ligado",
+  "score": 27.7,
+  "appid": 2306790,
+  "nomeSteam": "Monster Hunter Rise - \"Wild Arms\" Hunter layered armor piece",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA06352_00": {
+  "nome": "Kurushi™ Final: Mental Blocks",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA06355_00": {
+  "nome": "I.Q Intelligent Qube",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA06358_00": {
+  "nome": "Jumping Flash!",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA06695_00": {
+  "nome": "Syphon Filter 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA06699_00": {
+  "nome": "Hot Shots Golf 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA06702_00": {
+  "nome": "The Legend of Dragoon",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA06782_00": {
+  "nome": "Syphon Filter: Logan's Shadow",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA06785_00": {
+  "nome": "Syphon Filter: Dark Mirror",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA06788_00": {
+  "nome": "Resistance: Retribution",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA06791_00": {
+  "nome": "LocoRoco Midnight Carnival",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA06795_00": {
+  "nome": "echochrome",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07123_00": {
+  "nome": "Ape Escape Academy",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07135_00": {
+  "nome": "Super Stardust Portable",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07307_00": {
+  "nome": "Worms [PS1 Emulation]",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07309_00": {
+  "nome": "Worms Armageddon [PS1 Emulation]",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07311_00": {
+  "nome": "Worms World Party [PS1 Emulation]",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07336_00": {
+  "nome": "STAR WARS Episode I - The Phantom Menace",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07364_00": {
+  "nome": "STAR WARS Demolition",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07366_00": {
+  "nome": "STAR WARS Rebel Assault II - The Hidden Empire",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07536_00": {
+  "nome": "Kingdom of Paradise",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07550_00": {
+  "nome": "MediEvil Resurrection™",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07556_00": {
+  "nome": "No Heroes Allowed!",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07588_00": {
+  "nome": "Pinball Heroes",
+  "status": "nao_ligado",
+  "score": 65.1,
+  "appid": 915230,
+  "nomeSteam": "Zombie Rollerz: Pinball Heroes",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07695_00": {
+  "nome": "Ridge Racer 2 PS4 & PS5",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07699_00": {
+  "nome": "R4 RIDGE RACER TYPE 4® PS4 & PS5",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07703_00": {
+  "nome": "TEKKEN2 PS4 & PS5",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07707_00": {
+  "nome": "Tekken 6  PS4® & PS5®",
+  "status": "nao_ligado",
+  "score": 47.1,
+  "appid": 878462,
+  "nomeSteam": "TEKKEN 7 - DLC6: Craig Marduk",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07715_00": {
+  "nome": "GODS EATER BURST PS4® & PS5®",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07719_00": {
+  "nome": "Mr. Driller PS4 & PS5",
+  "status": "nao_ligado",
+  "score": 66.7,
+  "appid": 1126750,
+  "nomeSteam": "Mr. DRILLER DrillLand",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07811_00": {
+  "nome": "Resident Evil Director’s Cut",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07919_00": {
+  "nome": "Oddworld: Abe's Oddysee (PS1 Emulation)",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07921_00": {
+  "nome": "Oddworld: Abe's Exoddus (PS1 Emulation)",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA08001_00": {
+  "nome": "Harvest Moon: Back to Nature",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA08696_00": {
+  "nome": "Pursuit Force: Extreme Justice",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA08698_00": {
+  "nome": "Wild Arms 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA09693_00": {
+  "nome": "Syphon Filter 3",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA09695_00": {
+  "nome": "Daxter",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA10609_00": {
+  "nome": "Pursuit Force",
+  "status": "nao_ligado",
+  "score": 74.3,
+  "appid": 942480,
+  "nomeSteam": "Criminal Pursuit Force",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA11127_00": {
+  "nome": "Ape Escape: On the Loose",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA11137_00": {
+  "nome": "Blade Dancer: Lineage of Light",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA11141_00": {
+  "nome": "Killzone: Liberation",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA11163_00": {
+  "nome": "Ape Academy 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA13496_00": {
+  "nome": "Gravity Crash Portable",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA13995_00": {
+  "nome": "Jeanne d'Arc",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA14300_00": {
+  "nome": "LEGO Star Wars II: The Original Trilogy",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA14319_00": {
+  "nome": "Secret Agent Clank",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA14322_00": {
+  "nome": "Patapon 3",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA14325_00": {
+  "nome": "Jak and Daxter: The Lost Frontier",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA14358_00": {
+  "nome": "Thrillville",
+  "status": "nao_ligado",
+  "score": 61.1,
+  "appid": 6080,
+  "nomeSteam": "Thrillville®: Off the Rails™",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA14378_00": {
+  "nome": "Disney•Pixar Up",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA14388_00": {
+  "nome": "Indiana Jones and the Staff of Kings",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA14390_00": {
+  "nome": "Herc's Adventures",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA14421_00": {
+  "nome": "Disney's Atlantis: The Lost Empire",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA14431_00": {
+  "nome": "Ratchet & Clank: Size Matters",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA14435_00": {
+  "nome": "2Xtreme",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA14448_00": {
+  "nome": "Rally Cross",
+  "status": "nao_ligado",
+  "score": 64.5,
+  "appid": 601170,
+  "nomeSteam": "ZiL Truck RallyCross",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA15806_00": {
+  "nome": "G-Police",
+  "status": "nao_ligado",
+  "score": 54.5,
+  "appid": 1713820,
+  "nomeSteam": "Police Getaway",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA15811_00": {
+  "nome": "MediEvil",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA16239_00": {
+  "nome": "Worms Pinball [PS1 Emulation]",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA16427_00": {
+  "nome": "Twisted Metal",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA16429_00": {
+  "nome": "Twisted Metal 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA16535_00": {
+  "nome": "Jet Moto",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA17121_00": {
+  "nome": "Myst (PS1)",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA17995_00": {
+  "nome": "Jet Moto 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA18070_00": {
+  "nome": "Alone in the Dark: The New Nightmare (2001)",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA18328_00": {
+  "nome": "Five Nights at Freddy's: Help Wanted - Full Time Edition",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA18454_00": {
+  "nome": "Poppy Playtime: Chapter 1",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA18836_00": {
+  "nome": "Cool Boarders",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA19048_00": {
+  "nome": "MediEvil II",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA20928_00": {
+  "nome": "Jak and Daxter™: The Precursor Legacy",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA21240_00": {
+  "nome": "ARMORED CORE",
+  "status": "nao_ligado",
+  "score": 60.0,
+  "appid": 4413800,
+  "nomeSteam": "ARMORED CORE PRISONER'S VIGIL",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA21300_00": {
+  "nome": "Sly Cooper™ and the Thievius Raccoonus",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA21308_00": {
+  "nome": "ARMORED CORE PROJECT PHANTASMA",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA21312_00": {
+  "nome": "ARMORED CORE MASTER OF ARENA",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA21564_00": {
+  "nome": "ASTRO BOT",
+  "status": "nao_ligado",
+  "score": 36.0,
+  "appid": 2232520,
+  "nomeSteam": "Sackboy™: A Big Adventure - ASTRO BOT Costume",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA21974_00": {
+  "nome": "Ghosthunter",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1715830,
+  "nomeSteam": "GhostHunter",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA21985_00": {
+  "nome": "STAR WARS The Clone Wars",
+  "status": "duvida",
+  "score": 84.2,
+  "appid": 32510,
+  "nomeSteam": "LEGO® Star Wars™ III - The Clone Wars™",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA22287_00": {
+  "nome": "Sly 2: Band of Thieves™",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA22288_00": {
+  "nome": "Sly 3: Honor Among Thieves™",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA22947_00": {
+  "nome": "Siren",
+  "status": "nao_ligado",
+  "score": 66.7,
+  "appid": 1575450,
+  "nomeSteam": "Dark Siren",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA22948_00": {
+  "nome": "Mister Mosquito",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA23124_00": {
+  "nome": "Summoner PS2 Emulation (2000)",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA23535_00": {
+  "nome": "SkyGunner",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA23536_00": {
+  "nome": "Wild Arms™ 4",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA23796_00": {
+  "nome": "War of the Monsters",
+  "status": "nao_ligado",
+  "score": 34.8,
+  "appid": 1718220,
+  "nomeSteam": "MONSTERGEDDON 42: Monsters of the Eternal World War™",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA23797_00": {
+  "nome": "Dropship: United Peace Force",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA23799_00": {
+  "nome": "TimeSplitters",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA23801_00": {
+  "nome": "TimeSplitters 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA23847_00": {
+  "nome": "TimeSplitters: Future Perfect",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA24515_00": {
+  "nome": "Alone in the Dark 2 (1996)",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA24602_00": {
+  "nome": "S.T.A.L.K.E.R.: Legends of the Zone Trilogy PS4 & PS5",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA27664_00": {
+  "nome": "Deus Ex: The Conspiracy PS4 & PS5",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA27837_00": {
+  "nome": "Twisted Metal™ III",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA27839_00": {
+  "nome": "Twisted Metal™ 4",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA28003_00": {
+  "nome": "Soul Reaver 2",
+  "status": "nao_ligado",
+  "score": 56.5,
+  "appid": 224940,
+  "nomeSteam": "Legacy of Kain: Soul Reaver 2 (2001)",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA31291_00": {
+  "nome": "TEKKEN 3 PS4 & PS5",
+  "status": "nao_ligado",
+  "score": 53.3,
+  "appid": 4129110,
+  "nomeSteam": "TEKKEN 8 - Season 3 Pass",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA31371_00": {
+  "nome": "TEKKEN DARK RESURRECTION PS4 & PS5",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA31372_00": {
+  "nome": "RIDGE RACER PS4 & PS5",
+  "status": "nao_ligado",
+  "score": 68.8,
+  "appid": 202310,
+  "nomeSteam": "Ridge Racer™ Unbounded",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA31556_00": {
+  "nome": "Ratchet & Clank™",
+  "status": "nao_ligado",
+  "score": 75.6,
+  "appid": 1895880,
+  "nomeSteam": "Ratchet & Clank: Rift Apart",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA31911_00": {
+  "nome": "SOULCALIBUR III PS4 & PS5",
+  "status": "nao_ligado",
+  "score": 47.5,
+  "appid": 874341,
+  "nomeSteam": "SOULCALIBUR VI - DLC3: Character Creation Set A",
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA31935_00": {
+  "nome": "Psi-Ops: The Mindgate Conspiracy",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA32510_00": {
+  "nome": "TIME CRISIS PS4 & PS5",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA34548_00": {
+  "nome": "Gitaroo-Man",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA38272_00": {
+  "nome": "Onimusha: Dawn of Dreams",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA38464_00": {
+  "nome": "Mega Man X: Command Mission",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA40653_00": {
+  "nome": "METRO Redux",
+  "status": "duvida",
+  "score": 81.5,
+  "appid": 286690,
+  "nomeSteam": "METRO 2033 Redux",
+  "verificadoEm": "2026-12-19"
+ }
+}

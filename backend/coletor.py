@@ -5,7 +5,10 @@ compara com o estado do dia anterior e grava:
 
   <saida>/estado/<regiao>.json        catalogo atual, com a data de entrada de cada jogo
   <saida>/historico/<data>-<regiao>.json   o que entrou e o que saiu nesse dia
-  <saida>/publico/<regiao>.json       indice por App ID da Steam (se houver mapa-steam.json)
+  <saida>/publico/<regiao>.json       indice por App ID da Steam
+  <saida>/mapa-steam.json             titleId -> App ID (jogos novos sao ligados aqui, ver ligacao.py)
+  <saida>/ligacao/verificados.json    titulos sem App ID e quando foram buscados
+  <saida>/ligacao/revisar-<data>.json duvidas do dia, para uma pessoa conferir
 
 Se alguma lista vier vazia ou encolher demais, nao grava nada e sai com erro 1.
 Assim o GitHub Pages continua servindo o ultimo arquivo bom.
@@ -149,12 +152,86 @@ def publicar_por_appid(atual, mapa):
     return saida
 
 
-def rodar(pasta: Path, regioes, hoje=None):
+MAX_BUSCAS = 60          # buscas na Steam por rodada; o que sobrar fica para amanhã
+MAX_REVISITAS = 20       # jogos sem ligação revistos por rodada
+REVISITAR_DIAS = 30
+
+
+def _ler(arq, padrao):
+    return json.loads(arq.read_text()) if arq.exists() else padrao
+
+
+def ligar_pendentes(pasta: Path, lotes, hoje, ligar=None, jogo_base=None):
+    """Liga à Steam os jogos do catálogo que ainda não têm App ID.
+
+    Grava dados/mapa-steam.json, dados/ligacao/verificados.json e, se houver
+    dúvidas novas, dados/ligacao/revisar-<hoje>.json (o agendamento abre uma issue).
+    """
+    if ligar is None or jogo_base is None:
+        import ligacao  # só importa (e exige rapidfuzz) quando for ligar de verdade
+        ligar, jogo_base = ligar or ligacao.ligar, jogo_base or ligacao.jogo_base
+
+    mapa_arq, ver_arq = pasta / "mapa-steam.json", pasta / "ligacao" / "verificados.json"
+    mapa = _ler(mapa_arq, {})
+    verificados = _ler(ver_arq, {})
+    excecoes = {k: v for k, v in _ler(pasta / "excecoes.json", {}).items() if not k.startswith("_")}
+
+    # Nome de cada título: o dos EUA, em inglês, quando existir.
+    nomes = {}
+    for loc in sorted(lotes, key=lambda l: l != "en-US"):
+        for i in lotes[loc][0]:
+            nomes.setdefault(i["titleId"], i["nome"])
+
+    # 1. Exceções valem sempre, inclusive para corrigir ligação antiga.
+    for tid, nome in nomes.items():
+        if nome in excecoes:
+            if excecoes[nome]:
+                mapa[tid] = excecoes[nome]
+                verificados.pop(tid, None)
+            else:
+                mapa.pop(tid, None)
+                verificados[tid] = {"nome": nome, "status": "excecao_fora_da_steam", "verificadoEm": hoje}
+
+    # 2. Pendentes: nunca vistos primeiro; depois os sem ligação há mais de 30 dias.
+    nunca = [t for t in nomes if t not in mapa and t not in verificados]
+    limite = date.fromisoformat(hoje).toordinal() - REVISITAR_DIAS
+    velhos = sorted(
+        (t for t in nomes if t in verificados
+         and verificados[t]["status"] in ("sem_resultado", "nao_ligado")
+         and date.fromisoformat(verificados[t]["verificadoEm"]).toordinal() < limite),
+        key=lambda t: verificados[t]["verificadoEm"])[:MAX_REVISITAS]
+
+    ligados, duvidas, buscas = [], [], 0
+    for tid in (nunca + velhos)[:MAX_BUSCAS]:
+        r = ligar(nomes[tid])
+        buscas += 1
+        if r["status"] == "erro":
+            continue  # Steam não respondeu: tenta amanhã
+        if r["status"] == "ligado":
+            appid = jogo_base(r["appid"])
+            mapa[tid] = appid
+            verificados.pop(tid, None)
+            ligados.append({"titleId": tid, "nome": nomes[tid], "appid": appid, "nomeSteam": r["nomeSteam"]})
+        else:
+            verificados[tid] = {"nome": nomes[tid], **r, "verificadoEm": hoje}
+            if r["status"] == "duvida":
+                duvidas.append({"titleId": tid, "nome": nomes[tid], **r})
+        time.sleep(0.8)
+
+    mapa_arq.write_text(json.dumps(dict(sorted(mapa.items())), indent=1))
+    ver_arq.parent.mkdir(parents=True, exist_ok=True)
+    ver_arq.write_text(json.dumps(dict(sorted(verificados.items())), ensure_ascii=False, indent=1))
+    if duvidas:
+        (pasta / "ligacao" / f"revisar-{hoje}.json").write_text(
+            json.dumps(duvidas, ensure_ascii=False, indent=1))
+    return mapa, {"buscas": buscas, "ligados": ligados, "duvidas": len(duvidas),
+                  "pendentes": max(0, len(nunca) + len(velhos) - MAX_BUSCAS)}
+
+
+def rodar(pasta: Path, regioes, hoje=None, ligar=None, jogo_base=None):
     hoje = hoje or date.today().isoformat()
     for sub in ("estado", "historico", "publico"):
         (pasta / sub).mkdir(parents=True, exist_ok=True)
-    mapa_arq = pasta / "mapa-steam.json"
-    mapa = json.loads(mapa_arq.read_text()) if mapa_arq.exists() else {}
 
     # Baixa e confere tudo antes de gravar qualquer coisa.
     lotes = {}
@@ -164,6 +241,8 @@ def rodar(pasta: Path, regioes, hoje=None):
         anterior = json.loads(est.read_text())["jogos"] if est.exists() else {}
         conferir(novos, anterior)
         lotes[loc] = (novos, anterior)
+
+    mapa, ligacao_resumo = ligar_pendentes(pasta, lotes, hoje, ligar, jogo_base)
 
     resumo = {}
     for loc, (novos, anterior) in lotes.items():
@@ -179,6 +258,7 @@ def rodar(pasta: Path, regioes, hoje=None):
                 {"atualizado": agora, "jogos": publicar_por_appid(atual, mapa)},
                 ensure_ascii=False, separators=(",", ":")))
         resumo[loc] = {"total": len(atual), "entrou": len(entrou) if anterior else None, "saiu": len(saiu)}
+    resumo["ligacao"] = ligacao_resumo
     return resumo
 
 

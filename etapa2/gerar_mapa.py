@@ -1,7 +1,7 @@
 """Gera o mapa titleId -> App ID da Steam que o coletor usa.
 Entra so o que o script ligou com certeza ("ligado") e o que esta em excecoes.json.
 As "duvidas" ficam de fora ate alguem conferir e pôr em excecoes.json.
-uso: python3 gerar_mapa.py resultado-ligacao.json excecoes.json ../dados/mapa-steam.json"""
+uso: python3 gerar_mapa.py resultado-ligacao.json ../dados/excecoes.json ../dados/mapa-steam.json"""
 import json, sys
 resultado, excecoes = json.load(open(sys.argv[1])), json.load(open(sys.argv[2]))
 mapa = {}

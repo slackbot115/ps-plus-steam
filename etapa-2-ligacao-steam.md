@@ -49,7 +49,7 @@ Por nível: Extra 385 de 457 ligados, Clássicos 33 de 178, mensais 3 de 3. Os C
 | World War Z: Year 1 Edition | caiu num DLC | a busca devolve DLC como "app" | ligado ao jogo base que a Steam indica |
 | The Last of Us Remastered, FantaVision, Kinetica, HUMANITY, Wheel of Fortune | nome parecido com outro jogo | remake ou jogo diferente com nome próximo | as dúvidas ficam fora, e estas viraram exceção "não está na Steam" |
 
-Todas as correções estão em `etapa2/excecoes.json`, a tabela de exceções corrigida à mão que o plano previa.
+Todas as correções estão em `dados/excecoes.json`, a tabela de exceções corrigida à mão que o plano previa.
 
 ## Riscos que ficam
 
