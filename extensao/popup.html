@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>PS Plus na Steam</title>
+  <style>
+    body { width: 280px; margin: 0; padding: 14px; font: 13px/1.5 system-ui, sans-serif; color: #1f2328; }
+    h1 { margin: 0 0 12px; font-size: 15px; }
+    label { display: block; margin-bottom: 10px; font-weight: 600; }
+    select { display: block; width: 100%; margin-top: 4px; padding: 4px; font: inherit; }
+    p { margin: 8px 0 0; color: #59636e; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>PS Plus na Steam</h1>
+  <label>Região do catálogo
+    <select id="regiao"></select>
+  </label>
+  <label>Seu plano
+    <select id="plano"></select>
+  </label>
+  <p id="info">Carregando…</p>
+  <p>Mostra os jogos que estão no PS Plus para PS4 e PS5. O catálogo é atualizado uma vez por dia.</p>
+  <script src="comum.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
