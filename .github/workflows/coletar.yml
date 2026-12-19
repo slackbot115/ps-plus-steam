@@ -48,12 +48,13 @@ jobs:
           [ -f "$arq" ] || exit 0
           python3 - "$arq" > corpo.md <<'EOF'
           import json, sys
-          print("O coletor achou na Steam um nome parecido, mas não igual. Estes jogos ficaram **sem selo** até alguém conferir.\n")
-          print("| Jogo no PS Plus | Candidato na Steam | Nota |")
-          print("| --- | --- | --- |")
+          print("O coletor não teve certeza da ligação destes jogos com a Steam (nome só parecido, ou clássico, que sempre passa por conferência). Eles ficaram **sem selo** até alguém conferir.\n")
+          print("| Jogo no PS Plus | ID do título | Candidato na Steam | Nota | Observação |")
+          print("| --- | --- | --- | --- | --- |")
           for d in json.load(open(sys.argv[1])):
-              print(f"| {d['nome']} | [{d['nomeSteam']}](https://store.steampowered.com/app/{d['appid']}/) | {d['score']} |")
-          print("\nPara resolver, edite `dados/excecoes.json`: use o nome do jogo como chave e, como valor, o App ID certo, ou `null` se o jogo não está na Steam. A correção vale na próxima coleta.")
+              obs = d.get("motivo") or ("nome só parecido" if d["score"] < 100 else "")
+              print(f"| {d['nome']} | {d['titleId']} | [{d['nomeSteam']}](https://store.steampowered.com/app/{d['appid']}/) | {d['score']} | {obs} |")
+          print("\nPara resolver, edite `dados/excecoes.json`: use o ID do título (ou o nome do jogo) como chave e, como valor, o App ID certo, ou `null` se o jogo não está na Steam. A correção vale na próxima coleta.")
           EOF
           gh issue create --title "Conferir ligação com a Steam: $(date -u +%d/%m/%Y)" --body-file corpo.md
       - uses: actions/upload-pages-artifact@v3

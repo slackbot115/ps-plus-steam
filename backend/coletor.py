@@ -177,20 +177,25 @@ def ligar_pendentes(pasta: Path, lotes, hoje, ligar=None, jogo_base=None):
     excecoes = {k: v for k, v in _ler(pasta / "excecoes.json", {}).items() if not k.startswith("_")}
 
     # Nome de cada título: o dos EUA, em inglês, quando existir.
-    nomes = {}
+    nomes, classicos = {}, set()
     for loc in sorted(lotes, key=lambda l: l != "en-US"):
         for i in lotes[loc][0]:
             nomes.setdefault(i["titleId"], i["nome"])
+            if i["nivel"] == "classicos":
+                classicos.add(i["titleId"])
 
     # 1. Exceções valem sempre, inclusive para corrigir ligação antiga.
+    #    A chave pode ser o ID do título (mais preciso) ou o nome do jogo.
     for tid, nome in nomes.items():
-        if nome in excecoes:
-            if excecoes[nome]:
-                mapa[tid] = excecoes[nome]
-                verificados.pop(tid, None)
-            else:
-                mapa.pop(tid, None)
-                verificados[tid] = {"nome": nome, "status": "excecao_fora_da_steam", "verificadoEm": hoje}
+        chave = tid if tid in excecoes else nome if nome in excecoes else None
+        if chave is None:
+            continue
+        if excecoes[chave]:
+            mapa[tid] = excecoes[chave]
+            verificados.pop(tid, None)
+        else:
+            mapa.pop(tid, None)
+            verificados[tid] = {"nome": nome, "status": "excecao_fora_da_steam", "verificadoEm": hoje}
 
     # 2. Pendentes: nunca vistos primeiro; depois os sem ligação há mais de 30 dias.
     nunca = [t for t in nomes if t not in mapa and t not in verificados]
@@ -203,7 +208,7 @@ def ligar_pendentes(pasta: Path, lotes, hoje, ligar=None, jogo_base=None):
 
     ligados, duvidas, buscas = [], [], 0
     for tid in (nunca + velhos)[:MAX_BUSCAS]:
-        r = ligar(nomes[tid])
+        r = ligar(nomes[tid], classico=tid in classicos)
         buscas += 1
         if r["status"] == "erro":
             continue  # Steam não respondeu: tenta amanhã

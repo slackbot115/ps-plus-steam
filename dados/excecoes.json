@@ -1,5 +1,5 @@
 {
- "_comment": "Correcoes feitas a mao. Chave: nome do jogo no catalogo dos EUA, exatamente como vem da loja. Valor: App ID certo na Steam, ou null se o jogo nao esta na Steam.",
+ "_comment": "Correcoes feitas a mao. Chave: o ID do titulo na PlayStation (ex.: PPSA07813_00), mais preciso, ou o nome do jogo no catalogo dos EUA, exatamente como vem da loja. Valor: App ID certo na Steam, ou null se o jogo nao esta na Steam.",
  "Ghosthunter": null,
  "Riven (PS1)": 63610,
  "Destiny 2: Legacy Collection (2025)": 1085660,
@@ -18,5 +18,10 @@
  "Kinetica™": null,
  "FantaVision™": null,
  "The Last Of Us™ Remastered": null,
- "Hollow Knight Voidheart Edition": 367520
+ "Hollow Knight Voidheart Edition": 367520,
+ "Ape Escape": null,
+ "echoshift": null,
+ "Blood Omen: Legacy of Kain": null,
+ "PPSA07813_00": 4249110,
+ "Marvel's Spider-Man: Game of the Year Edition": 1817070
 }

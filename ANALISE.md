@@ -32,9 +32,9 @@ Não existe identificador comum. A ligação é pelo nome: normalização, busca
 | Ligações automáticas certas | 63 de 64 (98%) |
 | Jogos da Steam encontrados | 63 de 66 (95%) |
 
-Resultado hoje: 425 jogos da Steam com selo, de 637 jogos do PS Plus. A maior parte dos que ficam de fora são clássicos (PS1, PS2, PSP) e exclusivos da Sony, que não existem na Steam.
+Resultado hoje: 419 jogos da Steam com selo no Brasil (421 nos EUA), de 637 jogos do PS Plus. A maior parte dos que ficam de fora são clássicos (PS1, PS2, PSP) e exclusivos da Sony, que não existem na Steam.
 
-Riscos: clássicos de nome curto (o único erro da amostra) e jogos de console com nome de edição que a Steam não usa (o Hollow Knight "Voidheart Edition"). Os dois se resolvem com a tabela de exceções, alimentada pelos avisos de erro da extensão.
+Revisão completa dos clássicos e das ligações de nome só parecido: 6 selos errados no total (1,4%), todos corrigidos. Exemplos: o Resident Evil 2 clássico ligado ao remake e o Spider-Man de 2018 ligado ao Spider-Man 2. A regra automática ficou mais rígida: só liga sozinho com nome idêntico, e clássico sempre passa por conferência. As dúvidas viram issue no repositório, e os usuários podem avisar erros pela extensão.
 
 ## 3. Arquitetura escolhida: backend com arquivo estático
 
@@ -79,9 +79,8 @@ A opção só cliente foi descartada: cada usuário chamaria o endpoint da Sony,
 ## 5. Próximos passos, em ordem
 
 1. **Testar no seu navegador**, no Chrome e no Firefox, incluindo a lista de desejos com login.
-2. **Revisar os 33 clássicos ligados**, para eliminar o risco de selo errado.
-3. **Publicar:** Firefox Add-ons (grátis) e Chrome Web Store (taxa única de US$ 5), com uma página de política de privacidade dizendo que a extensão não coleta dados.
-4. **Manutenção:** atualizar as ações do GitHub (aviso de Node.js 20 descontinuado) e ficar de olho no hash da consulta da Sony. Se a consulta mudar, o coletor bloqueia e o Actions avisa por e-mail.
+2. **Publicar:** Firefox Add-ons (grátis) e Chrome Web Store (taxa única de US$ 5), com uma página de política de privacidade dizendo que a extensão não coleta dados.
+3. **Manutenção:** atualizar as ações do GitHub (aviso de Node.js 20 descontinuado) e ficar de olho no hash da consulta da Sony. Se a consulta mudar, o coletor bloqueia e o Actions avisa por e-mail.
 
 ## Onde está cada coisa
 

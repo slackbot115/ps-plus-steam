@@ -63,3 +63,25 @@ Todas as correções estão em `dados/excecoes.json`, a tabela de exceções cor
 * `dados/mapa-steam.json`: 450 IDs de título do PS Plus ligados a 424 App IDs da Steam, só com ligações seguras e exceções. É o arquivo que o coletor usa para gerar o índice público por App ID.
 * `etapa2/resultado-ligacao.json`: resultado completo dos 637 jogos.
 * `etapa2/gerar_mapa.py`: gera o mapa a partir do resultado e das exceções.
+
+## Revisão de 19/12/2026 (depois da amostra)
+
+Revisei à mão os 34 clássicos ligados e todas as ligações automáticas com nome só parecido (nota de 92 a 99). Achei 5 erros além do Ghosthunter:
+
+| Jogo no PS Plus | Ligado a | Certo |
+| --- | --- | --- |
+| Ape Escape (clássico) | vApe Escape, outro jogo de 2019 | não está na Steam |
+| echoshift (clássico) | Echo Shift, jogo independente ainda não lançado | não está na Steam |
+| Blood Omen: Legacy of Kain (clássico) | Blood Omen 2 | não está na Steam |
+| Resident Evil 2 (clássico de 1998) | remake de 2019 (883710) | Resident Evil 2 (1998), 4249110 |
+| Marvel's Spider-Man: Game of the Year Edition | Marvel's Spider-Man 2 | Marvel's Spider-Man Remastered, 1817070 |
+
+Com isso, são 6 selos errados conhecidos em cerca de 425 (1,4%), perto dos cerca de 6 que a amostra projetava. Todos já estão corrigidos em `dados/excecoes.json`, que agora aceita também o ID do título como chave (usado no Resident Evil 2, que tem o mesmo nome do remake).
+
+**A regra automática ficou mais rígida** (`backend/ligacao.py`), porque das 8 ligações com nome só parecido, 4 estavam erradas:
+
+* liga sozinho só quando o nome é **idêntico** depois de normalizar; nome parecido vira dúvida e vai para a issue;
+* **clássico sempre vai para conferência**, mesmo com nome idêntico;
+* a normalização separa número colado em palavra ("Persona®5") e tira o "The" do começo.
+
+Os clássicos ligados: 34, dos quais 29 estavam certos (85%). Depois das correções, 30 têm selo.

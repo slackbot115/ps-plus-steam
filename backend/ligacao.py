@@ -1,10 +1,15 @@
 """Ligação de jogos do PS Plus a App IDs da Steam, pelo nome.
 
-Mesma regra medida na etapa 2 (98% de precisão na amostra de 100):
-normaliza o nome, busca na loja da Steam e compara de forma aproximada.
-  92 ou mais  -> ligado
-  80 a 91     -> duvida (fica fora até alguém conferir)
-  abaixo      -> nao_ligado
+Normaliza o nome, busca na loja da Steam e compara:
+  nome idêntico depois de normalizar -> ligado
+  parecido (nota 80 ou mais)         -> duvida (fica fora até alguém conferir)
+  o resto                            -> nao_ligado
+
+Revisão de 19/12/2026: das 8 ligações automáticas da etapa 2 com nome só
+parecido (nota 92 a 99), 4 estavam erradas (vApe Escape, Echo Shift,
+Blood Omen 2 no lugar do 1, Spider-Man 2 no lugar do 1). Por isso só nome
+idêntico liga sozinho. Nos clássicos, até nome idêntico engana (Resident Evil 2
+de 1998 contra o remake de 2019), então clássico sempre vai para conferência.
 """
 import json
 import re
@@ -15,7 +20,6 @@ import urllib.request
 
 from rapidfuzz import fuzz
 
-LIMIAR_LIGADO = 92
 LIMIAR_DUVIDA = 80
 UA = "ps-plus-steam-coletor/0.1"
 
@@ -30,7 +34,8 @@ RUIDO = [
 ]
 
 
-def norm(s: str) -> str:
+def norm(s: str, para_busca=False) -> str:
+    """Nome normalizado. para_busca=True devolve o texto que vai para a busca da Steam."""
     s = re.sub(r"[\u2122\u00ae\u00a9]", "", s)          # tm, (r), (c)
     s = re.sub(r"['\u2019\u2018`]", "", s)                # apóstrofos
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
@@ -38,7 +43,11 @@ def norm(s: str) -> str:
     for r in RUIDO:
         s = re.sub(r, " ", s)
     s = re.sub(r"[^a-z0-9 ]+", " ", s)
-    return re.sub(r"\s+", " ", s).strip()
+    if para_busca:
+        return re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"(?<=[a-z])(?=\d)|(?<=\d)(?=[a-z]{3,})", " ", s)   # persona5 -> persona 5
+    s = re.sub(r"\s+", " ", s).strip()
+    return re.sub(r"^the ", "", s)
 
 
 def _get_json(url):
@@ -69,10 +78,10 @@ def jogo_base(appid):
     return appid
 
 
-def ligar(nome):
+def ligar(nome, classico=False):
     """Devolve dict com status, score, appid e nomeSteam. status "erro" = Steam fora do ar."""
     alvo = norm(nome)
-    itens = buscar(alvo)
+    itens = buscar(norm(nome, para_busca=True))
     if itens is None:
         return {"status": "erro", "score": 0, "appid": None, "nomeSteam": None}
     melhor = None
@@ -86,6 +95,11 @@ def ligar(nome):
     if melhor is None:
         return {"status": "sem_resultado", "score": 0, "appid": None, "nomeSteam": None}
     s, appid, nome_steam = melhor
-    status = ("ligado" if s >= LIMIAR_LIGADO else
-              "duvida" if s >= LIMIAR_DUVIDA else "nao_ligado")
-    return {"status": status, "score": round(s, 1), "appid": appid, "nomeSteam": nome_steam}
+    if s == 100.0:
+        status = "duvida" if classico else "ligado"
+    else:
+        status = "duvida" if s >= LIMIAR_DUVIDA else "nao_ligado"
+    r = {"status": status, "score": round(s, 1), "appid": appid, "nomeSteam": nome_steam}
+    if classico and s == 100.0:
+        r["motivo"] = "clássico: conferir se é a mesma versão"
+    return r
