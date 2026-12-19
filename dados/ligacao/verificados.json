@@ -826,6 +826,11 @@
   "nomeSteam": null,
   "verificadoEm": "2026-12-19"
  },
+ "PPSA06319_00": {
+  "nome": "Ape Escape",
+  "status": "excecao_fora_da_steam",
+  "verificadoEm": "2026-12-19"
+ },
  "PPSA06322_00": {
   "nome": "Syphon Filter",
   "status": "sem_resultado",
@@ -1008,6 +1013,11 @@
   "score": 0,
   "appid": null,
   "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA07546_00": {
+  "nome": "echoshift",
+  "status": "excecao_fora_da_steam",
   "verificadoEm": "2026-12-19"
  },
  "PPSA07550_00": {
@@ -1562,6 +1572,11 @@
   "score": 0,
   "appid": null,
   "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
+ "PPSA24270_00": {
+  "nome": "Blood Omen: Legacy of Kain",
+  "status": "excecao_fora_da_steam",
   "verificadoEm": "2026-12-19"
  },
  "PPSA24515_00": {
