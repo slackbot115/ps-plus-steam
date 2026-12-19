@@ -28,6 +28,44 @@ var PSPLUS = {
     return `PS Plus ${entrada.rotuloLoja || "Extra"}`;
   },
 
+  // Página "nova issue" do repositório, já preenchida. Nada é enviado sozinho:
+  // a pessoa vê o texto no GitHub e decide se envia.
+  REPOSITORIO: "https://github.com/slackbot115/ps-plus-steam",
+
+  urlIssue(titulo, corpo) {
+    const q = new URLSearchParams({ title: titulo, body: corpo });
+    return `${PSPLUS.REPOSITORIO}/issues/new?${q}`;
+  },
+
+  rodapeIssue(regiao) {
+    const versao = ext.runtime.getManifest().version;
+    return `\n---\nRegião do catálogo: ${regiao} · extensão ${versao}`;
+  },
+
+  issueSeloErrado({ appid, nomeSteam, entradas, regiao }) {
+    const linhas = entradas.map((e) => `- ${PSPLUS.rotulo(e)}: "${e.nome}"`).join("\n");
+    return PSPLUS.urlIssue(
+      `Selo errado: ${nomeSteam} (${appid})`,
+      `**Jogo na Steam:** [${nomeSteam}](https://store.steampowered.com/app/${appid}/) (App ID ${appid})\n\n` +
+        `**Selo mostrado:**\n${linhas}\n\n` +
+        `**O que está errado?** (marque com x)\n` +
+        `- [ ] Não é o mesmo jogo\n- [ ] O jogo já saiu do PS Plus\n- [ ] O nível está errado\n- [ ] Outro:\n\n` +
+        `**Detalhes (opcional):**\n` +
+        PSPLUS.rodapeIssue(regiao)
+    );
+  },
+
+  issueSeloFaltando({ appid, nomeSteam, regiao }) {
+    return PSPLUS.urlIssue(
+      `Selo faltando: ${nomeSteam} (${appid})`,
+      `**Jogo na Steam:** [${nomeSteam}](https://store.steampowered.com/app/${appid}/) (App ID ${appid})\n\n` +
+        `Este jogo está no PS Plus, mas a extensão não mostra o selo.\n\n` +
+        `**Nome do jogo na PlayStation Store (se souber):**\n\n` +
+        `**Nível (se souber):** Essential / Extra / Deluxe ou Premium\n` +
+        PSPLUS.rodapeIssue(regiao)
+    );
+  },
+
   // Entre as entradas de um jogo, a que exige o plano mais barato.
   melhorEntrada(entradas) {
     return [...entradas].sort(

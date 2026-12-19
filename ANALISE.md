@@ -34,7 +34,7 @@ Não existe identificador comum. A ligação é pelo nome: normalização, busca
 
 Resultado hoje: 425 jogos da Steam com selo, de 637 jogos do PS Plus. A maior parte dos que ficam de fora são clássicos (PS1, PS2, PSP) e exclusivos da Sony, que não existem na Steam.
 
-Riscos: clássicos de nome curto (o único erro da amostra) e jogos de console com nome de edição que a Steam não usa (o Hollow Knight "Voidheart Edition"). Os dois se resolvem com a tabela de exceções e com um botão "reportar erro" na extensão.
+Riscos: clássicos de nome curto (o único erro da amostra) e jogos de console com nome de edição que a Steam não usa (o Hollow Knight "Voidheart Edition"). Os dois se resolvem com a tabela de exceções, alimentada pelos avisos de erro da extensão.
 
 ## 3. Arquitetura escolhida: backend com arquivo estático
 
@@ -72,17 +72,16 @@ A opção só cliente foi descartada: cada usuário chamaria o endpoint da Sony,
 | Firefox | não testado |
 | Lista de desejos e páginas de promoção | não testadas (a regra é a mesma da busca) |
 | Ligação automática de jogos novos no catálogo | pronta: o coletor busca na Steam todo jogo sem App ID; dúvidas viram issue no repositório |
-| Botão "reportar erro" | falta |
+| Botão "reportar erro" | pronto: abre issue preenchida no GitHub, para selo errado (na faixa) e selo faltando (no popup) |
 | Publicação nas lojas de extensões | falta |
 | Aviso "sai em breve" | fora do MVP |
 
 ## 5. Próximos passos, em ordem
 
 1. **Testar no seu navegador**, no Chrome e no Firefox, incluindo a lista de desejos com login.
-2. **Botão "reportar erro"** na faixa, abrindo uma issue com o jogo e o App ID.
-3. **Revisar os 33 clássicos ligados**, para eliminar o risco de selo errado.
-4. **Publicar:** Firefox Add-ons (grátis) e Chrome Web Store (taxa única de US$ 5), com uma página de política de privacidade dizendo que a extensão não coleta dados.
-5. **Manutenção:** atualizar as ações do GitHub (aviso de Node.js 20 descontinuado) e ficar de olho no hash da consulta da Sony. Se a consulta mudar, o coletor bloqueia e o Actions avisa por e-mail.
+2. **Revisar os 33 clássicos ligados**, para eliminar o risco de selo errado.
+3. **Publicar:** Firefox Add-ons (grátis) e Chrome Web Store (taxa única de US$ 5), com uma página de política de privacidade dizendo que a extensão não coleta dados.
+4. **Manutenção:** atualizar as ações do GitHub (aviso de Node.js 20 descontinuado) e ficar de olho no hash da consulta da Sony. Se a consulta mudar, o coletor bloqueia e o Actions avisa por e-mail.
 
 ## Onde está cada coisa
 

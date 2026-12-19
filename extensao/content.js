@@ -53,6 +53,13 @@
 
   // ---------- faixa na página do jogo ----------
 
+  function nomeDoJogoNaPagina() {
+    return (
+      document.querySelector("#appHubAppName")?.textContent?.trim() ||
+      document.title.replace(/\s+(on|no) Steam$/i, "").trim()
+    );
+  }
+
   function faixaDoJogo(appid) {
     document.querySelector(".psplus-faixa")?.remove();
     const entradas = conhecidos.get(appid);
@@ -76,6 +83,20 @@
     partes.push("para jogar no PS4 ou PS5, não no PC");
     detalhe.textContent = partes.join(" · ");
     faixa.appendChild(detalhe);
+
+    const reportar = document.createElement("a");
+    reportar.className = "psplus-reportar";
+    reportar.textContent = "Selo errado? Avise";
+    reportar.title = "Abre uma issue no GitHub já preenchida. Você confere antes de enviar.";
+    reportar.target = "_blank";
+    reportar.rel = "noopener noreferrer";
+    reportar.href = PSPLUS.issueSeloErrado({
+      appid,
+      nomeSteam: nomeDoJogoNaPagina(),
+      entradas,
+      regiao: PSPLUS.REGIOES[opcoes.regiao] || opcoes.regiao,
+    });
+    faixa.appendChild(reportar);
 
     const alvo =
       document.querySelector("#game_area_purchase") ||
@@ -138,6 +159,11 @@
       processar().catch((e) => console.warn("PS Plus na Steam:", e));
     }, 1000);
   }
+
+  // O popup pede o nome do jogo aberto (o título da aba traz texto de promoção).
+  ext.runtime.onMessage.addListener((msg, _r, responder) => {
+    if (msg?.tipo === "nomeDoJogo") responder(nomeDoJogoNaPagina());
+  });
 
   ext.storage.onChanged.addListener(async (mudou, area) => {
     if (area === "sync" && (mudou.regiao || mudou.plano)) {

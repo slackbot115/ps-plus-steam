@@ -29,3 +29,24 @@ $regiao.addEventListener("change", () => {
   mostrarInfo($regiao.value);
 });
 $plano.addEventListener("change", () => ext.storage.sync.set({ plano: Number($plano.value) }));
+
+// Na página de um jogo sem selo, oferece avisar que ele está faltando.
+(async () => {
+  const [aba] = await ext.tabs.query({ active: true, currentWindow: true });
+  const appid = /^https:\/\/store\.steampowered\.com\/app\/(\d+)/.exec(aba?.url || "")?.[1];
+  if (!appid) return;
+  const o = await PSPLUS.opcoes();
+  const achados = await ext.runtime.sendMessage({ tipo: "consultar", regiao: o.regiao, appids: [appid] });
+  if (achados?.[appid]) return; // tem selo: o aviso de selo errado fica na própria faixa
+  const nomeSteam =
+    (await ext.tabs.sendMessage(aba.id, { tipo: "nomeDoJogo" }).catch(() => null)) ||
+    (aba.title || "")
+      .replace(/\s+(on|no) Steam$/i, "")
+      .replace(/^(Economize|Save)\s+\d+%\s+(em|on)\s+/i, "")
+      .trim() ||
+    `App ${appid}`;
+  document.getElementById("link-faltando").href = PSPLUS.issueSeloFaltando({
+    appid, nomeSteam, regiao: PSPLUS.REGIOES[o.regiao] || o.regiao,
+  });
+  document.getElementById("faltando").hidden = false;
+})();

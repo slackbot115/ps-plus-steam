@@ -31,3 +31,12 @@
 }
 .psplus-faixa strong { color: #fff; font-size: 15px; }
 .psplus-faixa.psplus-incluido { border-left-color: #3fb950; }
+
+.psplus-reportar {
+  align-self: flex-end;
+  margin-top: -2px;
+  color: #b8c7dc !important;
+  font-size: 12px;
+  text-decoration: underline;
+}
+.psplus-reportar:hover { color: #fff !important; }
