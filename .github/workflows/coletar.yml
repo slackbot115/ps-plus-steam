@@ -57,8 +57,13 @@ jobs:
           print("\nPara resolver, edite `dados/excecoes.json`: use o ID do título (ou o nome do jogo) como chave e, como valor, o App ID certo, ou `null` se o jogo não está na Steam. A correção vale na próxima coleta.")
           EOF
           gh issue create --title "Conferir ligação com a Steam: $(date -u +%d/%m/%Y)" --body-file corpo.md
+        continue-on-error: true   # issue que falha não pode impedir a publicação
+      - name: Montar o site (dados do dia e paginas fixas)
+        run: |
+          mkdir -p _site
+          cp dados/publico/*.json site/*.html _site/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dados/publico
+          path: _site
       - id: deploy
         uses: actions/deploy-pages@v4

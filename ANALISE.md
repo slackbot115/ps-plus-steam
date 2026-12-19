@@ -73,7 +73,7 @@ A opção só cliente foi descartada: cada usuário chamaria o endpoint da Sony,
 | Lista de desejos e páginas de promoção | não testadas (a regra é a mesma da busca) |
 | Ligação automática de jogos novos no catálogo | pronta: o coletor busca na Steam todo jogo sem App ID; dúvidas viram issue no repositório |
 | Botão "reportar erro" | pronto: abre issue preenchida no GitHub, para selo errado (na faixa) e selo faltando (no popup) |
-| Publicação nas lojas de extensões | falta |
+| Publicação nas lojas de extensões | preparada: pacote validado, política de privacidade no ar, ficha e capturas em `loja/`; falta o envio, com a sua conta |
 | Aviso "sai em breve" | fora do MVP |
 
 ## 5. Próximos passos, em ordem
