@@ -31,6 +31,14 @@
   "nomeSteam": null,
   "verificadoEm": "2026-12-19"
  },
+ "CUSA00191_00": {
+  "nome": "Killzone™ Shadow Fall",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
  "CUSA00252_00": {
   "nome": "Thief",
   "status": "nao_ligado",
@@ -64,11 +72,8 @@
   "verificadoEm": "2026-12-19"
  },
  "CUSA00552_00": {
-  "nome": "The Last Of Us™ Remastered ",
-  "status": "duvida",
-  "score": 86.2,
-  "appid": 2531310,
-  "nomeSteam": "The Last of Us™ Part II Remastered",
+  "nome": "The Last Of Us™ Remastered",
+  "status": "excecao_fora_da_steam",
   "verificadoEm": "2026-12-19"
  },
  "CUSA00553_00": {
@@ -161,18 +166,12 @@
  },
  "CUSA01724_00": {
   "nome": "FantaVision™",
-  "status": "duvida",
-  "score": 81.5,
-  "appid": 2353280,
-  "nomeSteam": "FANTAVISION 202X",
+  "status": "excecao_fora_da_steam",
   "verificadoEm": "2026-12-19"
  },
  "CUSA01725_00": {
   "nome": "Kinetica™",
-  "status": "duvida",
-  "score": 88.9,
-  "appid": 3127890,
-  "nomeSteam": "KineticaFX",
+  "status": "excecao_fora_da_steam",
   "verificadoEm": "2026-12-19"
  },
  "CUSA01728_00": {
@@ -537,10 +536,7 @@
  },
  "CUSA09059_00": {
   "nome": "Wheel of Fortune®",
-  "status": "duvida",
-  "score": 88.9,
-  "appid": 1810230,
-  "nomeSteam": "The Wheel of Fortune",
+  "status": "excecao_fora_da_steam",
   "verificadoEm": "2026-12-19"
  },
  "CUSA10158_00": {
@@ -649,18 +645,12 @@
  },
  "CUSA14150_00": {
   "nome": "HUMANITY",
-  "status": "duvida",
-  "score": 84.2,
-  "appid": 2357950,
-  "nomeSteam": "Q2 HUMANITY",
+  "status": "excecao_fora_da_steam",
   "verificadoEm": "2026-12-19"
  },
  "CUSA14528_00": {
   "nome": "Car Mechanic Simulator",
-  "status": "duvida",
-  "score": 89.8,
-  "appid": 1190000,
-  "nomeSteam": "Car Mechanic Simulator 2021",
+  "status": "excecao_fora_da_steam",
   "verificadoEm": "2026-12-19"
  },
  "CUSA15404_00": {
@@ -817,10 +807,7 @@
  },
  "PPSA03771_00": {
   "nome": "HUMANITY",
-  "status": "duvida",
-  "score": 84.2,
-  "appid": 2357950,
-  "nomeSteam": "Q2 HUMANITY",
+  "status": "excecao_fora_da_steam",
   "verificadoEm": "2026-12-19"
  },
  "PPSA05103_00": {
@@ -1423,6 +1410,14 @@
   "nomeSteam": null,
   "verificadoEm": "2026-12-19"
  },
+ "PPSA21218_00": {
+  "nome": "Tales of the Shire: Um jogo The Lord of the Rings™",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null,
+  "verificadoEm": "2026-12-19"
+ },
  "PPSA21240_00": {
   "nome": "ARMORED CORE",
   "status": "nao_ligado",
@@ -1465,18 +1460,12 @@
  },
  "PPSA21974_00": {
   "nome": "Ghosthunter",
-  "status": "ligado",
-  "score": 100.0,
-  "appid": 1715830,
-  "nomeSteam": "GhostHunter",
+  "status": "excecao_fora_da_steam",
   "verificadoEm": "2026-12-19"
  },
  "PPSA21985_00": {
   "nome": "STAR WARS The Clone Wars",
-  "status": "duvida",
-  "score": 84.2,
-  "appid": 32510,
-  "nomeSteam": "LEGO® Star Wars™ III - The Clone Wars™",
+  "status": "excecao_fora_da_steam",
   "verificadoEm": "2026-12-19"
  },
  "PPSA22287_00": {
@@ -1705,10 +1694,7 @@
  },
  "PPSA40653_00": {
   "nome": "METRO Redux",
-  "status": "duvida",
-  "score": 81.5,
-  "appid": 286690,
-  "nomeSteam": "METRO 2033 Redux",
+  "status": "excecao_fora_da_steam",
   "verificadoEm": "2026-12-19"
  }
 }
