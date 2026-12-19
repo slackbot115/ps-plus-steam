@@ -1,0 +1,7589 @@
+{
+ "atualizado": "2026-12-19T17:21:11+00:00",
+ "jogos": {
+  "extra:PPSA36332_00": {
+   "titleId": "PPSA36332_00",
+   "productId": "UP3643-PPSA36332_00-0420289286760563",
+   "nome": "Mycopunk",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA30932_00": {
+   "titleId": "PPSA30932_00",
+   "productId": "UP1003-PPSA30932_00-PROJECTSYMES0000",
+   "nome": "Fallout 76 PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA34114_00": {
+   "titleId": "PPSA34114_00",
+   "productId": "EP5300-PPSA34114_00-0779566544583078",
+   "nome": "RuneScape: Dragonwilds",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00078_00": {
+   "titleId": "CUSA00078_00",
+   "productId": "UP1018-CUSA00078_00-DL1BASEPSPLUS000",
+   "nome": "Dying Light",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA22500_00": {
+   "titleId": "PPSA22500_00",
+   "productId": "UP4162-PPSA22500_00-0558223561392206",
+   "nome": "Black Desert",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA32557_00": {
+   "titleId": "PPSA32557_00",
+   "productId": "EP4356-PPSA32557_00-MOTOGP26FULLGAME",
+   "nome": "MotoGP™26",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA35090_00": {
+   "titleId": "PPSA35090_00",
+   "productId": "UP0097-PPSA35090_00-HNREMASTERED0000",
+   "nome": "Hello Neighbor",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA34299_00": {
+   "titleId": "PPSA34299_00",
+   "productId": "UP1001-PPSA34299_00-WWE2K26000000000",
+   "nome": "WWE 2K26 Standard Edition",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA28731_00": {
+   "titleId": "PPSA28731_00",
+   "productId": "EP4062-PPSA28731_00-0405812491993057",
+   "nome": "Kingdom Come: Deliverance",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA34970_00": {
+   "titleId": "PPSA34970_00",
+   "productId": "UP1822-PPSA34970_00-HOLLOWKNIGHTPS50",
+   "nome": "Hollow Knight Voidheart Edition",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA28801_00": {
+   "titleId": "PPSA28801_00",
+   "productId": "UP3643-PPSA28801_00-0903988917779220",
+   "nome": "Skate Story",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA27622_00": {
+   "titleId": "PPSA27622_00",
+   "productId": "UP2467-PPSA27622_00-ASTRONEER0000000",
+   "nome": "ASTRONEER",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA28053_00": {
+   "titleId": "PPSA28053_00",
+   "productId": "EP6665-PPSA28053_00-C260000000000000",
+   "nome": "Cricket 26 - The Official Game of the Ashes",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA30658_00": {
+   "titleId": "PPSA30658_00",
+   "productId": "UP2982-PPSA30658_00-TLDRKFULLGAMEPS5",
+   "nome": "The Long Dark PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA27597_00": {
+   "titleId": "PPSA27597_00",
+   "productId": "UP4139-PPSA27597_00-STELLARISBASEPS5",
+   "nome": "Stellaris: Console Edition PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA28854_00": {
+   "titleId": "PPSA28854_00",
+   "productId": "UB0821-PPSA28854_00-TOTALLYRELIABLE1",
+   "nome": "Totally Reliable Delivery Service",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA31872_00": {
+   "titleId": "PPSA31872_00",
+   "productId": "UP3643-PPSA31872_00-0512776704708419",
+   "nome": "BALL x PIT",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA17456_00": {
+   "titleId": "PPSA17456_00",
+   "productId": "EP2430-PPSA17456_00-0206793519245545",
+   "nome": "Firefighting Simulator: Ignite",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA09259_00": {
+   "titleId": "PPSA09259_00",
+   "productId": "EP6665-PPSA09259_00-HIU0000000000000",
+   "nome": "Hell is Us",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA16211_00": {
+   "titleId": "PPSA16211_00",
+   "productId": "EP4062-PPSA16211_00-METALEDENPS5SIEE",
+   "nome": "Metal Eden",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA28155_00": {
+   "titleId": "PPSA28155_00",
+   "productId": "EP0001-PPSA28155_00-ROGUEPOPWWR00000",
+   "nome": "The Rogue Prince of Persia™",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA25344_00": {
+   "titleId": "PPSA25344_00",
+   "productId": "EP0292-PPSA25344_00-0946238103518617",
+   "nome": "Sword of the Sea",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA25636_00": {
+   "titleId": "PPSA25636_00",
+   "productId": "EP4062-PPSA25636_00-ECHOESOFTHEEND25",
+   "nome": "Echoes of the End: Enhanced Edition",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA14251_00": {
+   "titleId": "PPSA14251_00",
+   "productId": "UP1001-PPSA14251_00-00000NEROPS5SIEA",
+   "nome": "Mafia: The Old Country",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA28002_00": {
+   "titleId": "PPSA28002_00",
+   "productId": "EP1470-PPSA28002_00-NINJAGAIDENRBPS5",
+   "nome": "NINJA GAIDEN: Ragebound",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA26012_00": {
+   "titleId": "PPSA26012_00",
+   "productId": "EP3495-PPSA26012_00-0867930864684348",
+   "nome": "Abiotic Factor",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02409_00": {
+   "titleId": "PPSA02409_00",
+   "productId": "UP0002-PPSA02409_00-D2Y8LEGACYBDL001",
+   "nome": "Destiny 2: Legacy Collection (2025)",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02015_00": {
+   "titleId": "PPSA02015_00",
+   "productId": "JP9000-PPSA02015_00-DS2OTB0000000001",
+   "nome": "DEATH STRANDING 2: ON THE BEACH",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA25944_00": {
+   "titleId": "PPSA25944_00",
+   "productId": "EP5291-PPSA25944_00-064838567952FBCF",
+   "nome": "FBC: Firebreak",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA22788_00": {
+   "titleId": "PPSA22788_00",
+   "productId": "EP4064-PPSA22788_00-0687926157599588",
+   "nome": "Date Everything!",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA16033_00": {
+   "titleId": "PPSA16033_00",
+   "productId": "EP4361-PPSA16033_00-0158231446437401",
+   "nome": "The Alters",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01396_00": {
+   "titleId": "PPSA01396_00",
+   "productId": "UP0001-PPSA01396_00-RB6SIEGEELITEY10",
+   "nome": "Tom Clancy's Rainbow Six Siege - Elite Edition",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA26312_00": {
+   "titleId": "PPSA26312_00",
+   "productId": "UP4040-PPSA26312_00-0000BLADESOFFIRE",
+   "nome": "Blades of Fire",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA24602_00": {
+   "titleId": "PPSA24602_00",
+   "productId": "UB0046-PPSA24602_00-0388055963388374",
+   "nome": "S.T.A.L.K.E.R.: Legends of the Zone Trilogy PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA24864_00": {
+   "titleId": "PPSA24864_00",
+   "productId": "EP2907-PPSA24864_00-0657719756865376",
+   "nome": "The Midnight Walk",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA25009_00": {
+   "titleId": "PPSA25009_00",
+   "productId": "EP2187-PPSA25009_00-BLUEPRINCE000000",
+   "nome": "Blue Prince",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA20435_00": {
+   "titleId": "PPSA20435_00",
+   "productId": "EP4356-PPSA20435_00-SUPERCROSS25GAME",
+   "nome": "Monster Energy Supercross 25 - The Official Video Game",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA15493_00": {
+   "titleId": "PPSA15493_00",
+   "productId": "UP4363-PPSA15493_00-ATOMFALLBASEGAME",
+   "nome": "Atomfall PS4™ & PS5™",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA13408_00": {
+   "titleId": "PPSA13408_00",
+   "productId": "UP4395-PPSA13408_00-DUNGEONSOFHPS5US",
+   "nome": "Dungeons of Hinterberg",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA19769_00": {
+   "titleId": "PPSA19769_00",
+   "productId": "EP0177-PPSA19769_00-TWOPOINTMUSEUM00",
+   "nome": "Two Point Museum",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA24478_00": {
+   "titleId": "PPSA24478_00",
+   "productId": "JP0177-PPSA24478_00-MAINGAME00000000",
+   "nome": "Like a Dragon: Pirate Yakuza in Hawaii PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA16349_00": {
+   "titleId": "PPSA16349_00",
+   "productId": "EP6665-PPSA16349_00-R250000000000000",
+   "nome": "Rugby 25",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA25843_00": {
+   "titleId": "PPSA25843_00",
+   "productId": "UP4108-PPSA25843_00-WARRIORSABYSS000",
+   "nome": "WARRIORS: Abyss",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA21705_00": {
+   "titleId": "PPSA21705_00",
+   "productId": "UP2047-PPSA21705_00-KCD2MAINGAMEDSUS",
+   "nome": "Kingdom Come: Deliverance II",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA23616_00": {
+   "titleId": "PPSA23616_00",
+   "productId": "EP8921-PPSA23616_00-CITIZENSLEEPER20",
+   "nome": "Citizen Sleeper 2: Starward Vector",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA17232_00": {
+   "titleId": "PPSA17232_00",
+   "productId": "UP4363-PPSA17232_00-SNIPERELITERES00",
+   "nome": "Sniper Elite: Resistance PS4™ & PS5™",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA15972_00": {
+   "titleId": "PPSA15972_00",
+   "productId": "JP0106-PPSA15972_00-DWORIGINSGAME000",
+   "nome": "DYNASTY WARRIORS: ORIGINS",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA24590_00": {
+   "titleId": "PPSA24590_00",
+   "productId": "UP6007-PPSA24590_00-0607604799725823",
+   "nome": "Biped",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA45165_00": {
+   "titleId": "CUSA45165_00",
+   "productId": "UP7818-CUSA45165_00-0153621143952723",
+   "nome": "Mighty Morphin Power Rangers: Rita's Rewind",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA18528_00": {
+   "titleId": "PPSA18528_00",
+   "productId": "UP7818-PPSA18528_00-0444976593126924",
+   "nome": "Mighty Morphin Power Rangers: Rita's Rewind",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA13245_00": {
+   "titleId": "PPSA13245_00",
+   "productId": "EP4361-PPSA13245_00-THETHAUMATURGE00",
+   "nome": "The Thaumaturge",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA25703_00": {
+   "titleId": "PPSA25703_00",
+   "productId": "UP6026-PPSA25703_00-SNOWBROSWL000000",
+   "nome": "Snow Bros. Wonderland",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA20612_00": {
+   "titleId": "PPSA20612_00",
+   "productId": "UP0082-PPSA20612_00-00000000000000NA",
+   "nome": "DRAGON QUEST III HD-2D Remake",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA14632_00": {
+   "titleId": "PPSA14632_00",
+   "productId": "EP9000-PPSA14632_00-LEGOHZNADVENTURE",
+   "nome": "LEGO® Horizon Adventures™",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA19644_00": {
+   "titleId": "PPSA19644_00",
+   "productId": "EP4399-PPSA19644_00-FARMSIMULAT25PS5",
+   "nome": "Farming Simulator 25",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA21951_00": {
+   "titleId": "PPSA21951_00",
+   "productId": "UP7515-PPSA21951_00-0340824062504240",
+   "nome": "Slitterhead",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA19633_00": {
+   "titleId": "PPSA19633_00",
+   "productId": "EP2377-PPSA19633_00-PLANETCOASTER200",
+   "nome": "Planet Coaster 2",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA13428_00": {
+   "titleId": "PPSA13428_00",
+   "productId": "UP9000-PPSA13428_00-HORIZONREMASTER1",
+   "nome": "Horizon Zero Dawn™ Remastered",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA16105_00": {
+   "titleId": "PPSA16105_00",
+   "productId": "UP0082-PPSA16105_00-0460099951583879",
+   "nome": "Life is Strange: Double Exposure",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA17597_00": {
+   "titleId": "PPSA17597_00",
+   "productId": "UP0177-PPSA17597_00-SONICXSHADOWGENE",
+   "nome": "SONIC X SHADOW GENERATIONS PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA45567_00": {
+   "titleId": "CUSA45567_00",
+   "productId": "UP6093-CUSA45567_00-0160994265024834",
+   "nome": "Crow Country",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA19006_00": {
+   "titleId": "PPSA19006_00",
+   "productId": "UP6856-PPSA19006_00-AQPBASEGAME00000",
+   "nome": "A Quiet Place: The Road Ahead",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA16785_00": {
+   "titleId": "PPSA16785_00",
+   "productId": "UP3643-PPSA16785_00-0524521320023310",
+   "nome": "Neva",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA15421_00": {
+   "titleId": "PPSA15421_00",
+   "productId": "EP9000-PPSA15421_00-FULLGAME00000001",
+   "nome": "Until Dawn™",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA17419_00": {
+   "titleId": "PPSA17419_00",
+   "productId": "EP0001-PPSA17419_00-GAME000000000000",
+   "nome": "NEW MONOPOLY®",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA47693_00": {
+   "titleId": "CUSA47693_00",
+   "productId": "UP8103-CUSA47693_00-0734550977773698",
+   "nome": "Poppy Playtime: Chapter 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA21631_00": {
+   "titleId": "PPSA21631_00",
+   "productId": "UP8103-PPSA21631_00-0349038686339467",
+   "nome": "Poppy Playtime: Chapter 2",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA21480_00": {
+   "titleId": "PPSA21480_00",
+   "productId": "UP4456-PPSA21480_00-0379307469449570",
+   "nome": "Broken Sword - Shadow of the Templars: Reforged",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA19157_00": {
+   "titleId": "PPSA19157_00",
+   "productId": "UP7782-PPSA19157_00-0997729108798940",
+   "nome": "Enotria: The Last Song Standard Edition",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA23364_00": {
+   "titleId": "PPSA23364_00",
+   "productId": "EP2866-PPSA23364_00-TSW5STANDARDEDIT",
+   "nome": "Train Sim World® 5: Standard Edition PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA05965_00": {
+   "titleId": "PPSA05965_00",
+   "productId": "EP6665-PPSA05965_00-TDUSC00000000000",
+   "nome": "Test Drive Unlimited Solar Crown",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA04452_00": {
+   "titleId": "PPSA04452_00",
+   "productId": "UP4133-PPSA04452_00-SPACEMARINESII00",
+   "nome": "Warhammer 40,000: Space Marine 2",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA21564_00": {
+   "titleId": "PPSA21564_00",
+   "productId": "UP9000-PPSA21564_00-0000000000000000",
+   "nome": "ASTRO BOT",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA16163_00": {
+   "titleId": "PPSA16163_00",
+   "productId": "UP4939-PPSA16163_00-0802015519316336",
+   "nome": "The Casting of Frank Stone™",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA08261_00": {
+   "titleId": "PPSA08261_00",
+   "productId": "UP0001-PPSA08261_00-GAME000000000000",
+   "nome": "Star Wars Outlaws",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA43179_00": {
+   "titleId": "CUSA43179_00",
+   "productId": "UP5460-CUSA43179_00-UMAMUSUMEUS10000",
+   "nome": "Umamusume: Pretty Derby – Party Dash",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA21703_00": {
+   "titleId": "PPSA21703_00",
+   "productId": "EB0324-PPSA21703_00-0027916840515656",
+   "nome": "Vampire Survivors",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA16160_00": {
+   "titleId": "PPSA16160_00",
+   "productId": "UP1981-PPSA16160_00-MONSTERJAMGAME00",
+   "nome": "Monster Jam™ Showdown PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA23276_00": {
+   "titleId": "PPSA23276_00",
+   "productId": "JP0122-PPSA23276_00-0712963327800940",
+   "nome": "The Exit 8",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA15065_00": {
+   "titleId": "PPSA15065_00",
+   "productId": "UP7581-PPSA15065_00-CQ300000000PS5US",
+   "nome": "Cat Quest III",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA03390_00": {
+   "titleId": "PPSA03390_00",
+   "productId": "UP4133-PPSA03390_00-AFREIGNOFSANDEE0",
+   "nome": "Atlas Fallen: Reign of Sand",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA21237_00": {
+   "titleId": "PPSA21237_00",
+   "productId": "UP1050-PPSA21237_00-0150826995025525",
+   "nome": "Monster Train",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA21130_00": {
+   "titleId": "PPSA21130_00",
+   "productId": "UP4064-PPSA21130_00-CONSCRIPT0000000",
+   "nome": "CONSCRIPT: Director's Cut",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA07382_00": {
+   "titleId": "PPSA07382_00",
+   "productId": "UP7581-PPSA07382_00-FLINTLOCK00PS5US",
+   "nome": "Flintlock: The Siege of Dawn",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA19590_00": {
+   "titleId": "PPSA19590_00",
+   "productId": "UP2619-PPSA19590_00-0191103846959805",
+   "nome": "Darkest Dungeon II PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA21628_00": {
+   "titleId": "PPSA21628_00",
+   "productId": "UP6469-PPSA21628_00-0233386470989011",
+   "nome": "Green Hell",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA07906_00": {
+   "titleId": "PPSA07906_00",
+   "productId": "UP7076-PPSA07906_00-STILLWAKES00DEEP",
+   "nome": "Still Wakes the Deep",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA43543_00": {
+   "titleId": "CUSA43543_00",
+   "productId": "UP0102-CUSA43543_00-FULLGAME00000001",
+   "nome": "Monster Hunter Stories",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA43546_00": {
+   "titleId": "CUSA43546_00",
+   "productId": "UP0102-CUSA43546_00-FULLGAME00000001",
+   "nome": "Monster Hunter Stories 2: Wings of Ruin",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA16263_00": {
+   "titleId": "PPSA16263_00",
+   "productId": "UP0779-PPSA16263_00-0000000000000001",
+   "nome": "V Rising",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA16215_00": {
+   "titleId": "PPSA16215_00",
+   "productId": "UP4361-PPSA16215_00-0000000000INDIKA",
+   "nome": "INDIKA",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA19067_00": {
+   "titleId": "PPSA19067_00",
+   "productId": "UP6093-PPSA19067_00-0438761103283229",
+   "nome": "Crow Country",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA20422_00": {
+   "titleId": "PPSA20422_00",
+   "productId": "UP7131-PPSA20422_00-ANOTHERCRABS4US5",
+   "nome": "Another Crab’s Treasure",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA09016_00": {
+   "titleId": "PPSA09016_00",
+   "productId": "UP1003-PPSA09016_00-FALLOUT4FULLGAME",
+   "nome": "Fallout 4",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA04721_00": {
+   "titleId": "PPSA04721_00",
+   "productId": "UP4040-PPSA04721_00-EIYUDENHEROESPS5",
+   "nome": "Eiyuden Chronicle: Hundred Heroes",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA21946_00": {
+   "titleId": "PPSA21946_00",
+   "productId": "UP4989-PPSA21946_00-0159294138060851",
+   "nome": "Raji: An Ancient Epic",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA15869_00": {
+   "titleId": "PPSA15869_00",
+   "productId": "UP6007-PPSA15869_00-0598507980022830",
+   "nome": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA18027_00": {
+   "titleId": "PPSA18027_00",
+   "productId": "UP2514-PPSA18027_00-PLANETZOOOOOOOOO",
+   "nome": "Planet Zoo",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA04539_00": {
+   "titleId": "PPSA04539_00",
+   "productId": "UP9000-PPSA04539_00-RONINFULLGAME001",
+   "nome": "Rise of the Ronin™",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA17923_00": {
+   "titleId": "PPSA17923_00",
+   "productId": "JP8033-PPSA17923_00-0217731891666937",
+   "nome": "Mystic Pillars X Kantara",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA05218_00": {
+   "titleId": "CUSA05218_00",
+   "productId": "UP0001-CUSA05218_00-FHSTAN0000000000",
+   "nome": "FOR HONOR",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA17818_00": {
+   "titleId": "PPSA17818_00",
+   "productId": "UP4633-PPSA17818_00-0075138244833922",
+   "nome": "As Dusk Falls PS4® & PS5®",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA17423_00": {
+   "titleId": "PPSA17423_00",
+   "productId": "UP4133-PPSA17423_00-SNOWRUNNEREXPEDI",
+   "nome": "Expeditions: A MudRunner Game (PS4 & PS5)",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA11115_00": {
+   "titleId": "PPSA11115_00",
+   "productId": "UP6963-PPSA11115_00-BANGONBALLSPS5US",
+   "nome": "Bang-On Balls: Chronicles",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA10965_00": {
+   "titleId": "PPSA10965_00",
+   "productId": "UP6850-PPSA10965_00-00000000000PS5US",
+   "nome": "Pacific Drive",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02202_00": {
+   "titleId": "PPSA02202_00",
+   "productId": "UP0001-PPSA02202_00-GAME000000000000",
+   "nome": "Skull and Bones",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA17847_00": {
+   "titleId": "PPSA17847_00",
+   "productId": "UP7076-PPSA17847_00-ALITTLETOTHELEFT",
+   "nome": "A Little to the Left PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA14231_00": {
+   "titleId": "PPSA14231_00",
+   "productId": "UP5634-PPSA14231_00-0599385207460473",
+   "nome": "PlateUp!",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA10054_00": {
+   "titleId": "PPSA10054_00",
+   "productId": "UP4133-PPSA10054_00-NEWWORLDGAME0000",
+   "nome": "Banishers: Ghosts of New Eden",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01413_00": {
+   "titleId": "PPSA01413_00",
+   "productId": "UP9000-PPSA01413_00-HELLDIVERS200000",
+   "nome": "HELLDIVERS™ 2",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA09742_00": {
+   "titleId": "PPSA09742_00",
+   "productId": "UP4133-PPSA09742_00-INSURGENCYSANDST",
+   "nome": "Insurgency: Sandstorm [PS4 & PS5]",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA06435_00": {
+   "titleId": "PPSA06435_00",
+   "productId": "UP0177-PPSA06435_00-LIKEADRAGON80000",
+   "nome": "Like a Dragon: Infinite Wealth PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA10662_00": {
+   "titleId": "PPSA10662_00",
+   "productId": "UP9000-PPSA10662_00-THELASTOFUSPART2",
+   "nome": "The Last of Us™ Part II Remastered",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA10067_00": {
+   "titleId": "PPSA10067_00",
+   "productId": "UP0001-PPSA10067_00-MEMSTDED00000000",
+   "nome": "Prince of Persia The Lost Crown",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA18454_00": {
+   "titleId": "PPSA18454_00",
+   "productId": "UP8103-PPSA18454_00-0936750542714392",
+   "nome": "Poppy Playtime: Chapter 1",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA45274_00": {
+   "titleId": "CUSA45274_00",
+   "productId": "UP8103-CUSA45274_00-0799394522461623",
+   "nome": "Poppy Playtime: Chapter 1",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA18886_00": {
+   "titleId": "PPSA18886_00",
+   "productId": "UP0638-PPSA18886_00-FNAFHELPWANTEDP2",
+   "nome": "Five Nights at Freddy's: Help Wanted 2",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA16602_00": {
+   "titleId": "PPSA16602_00",
+   "productId": "UP5460-PPSA16602_00-GBVSRSTD00000001",
+   "nome": "Granblue Fantasy Versus: Rising Standard Edition",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01576_00": {
+   "titleId": "PPSA01576_00",
+   "productId": "UP0001-PPSA01576_00-AVATAR2GAME00001",
+   "nome": "Avatar: Frontiers of Pandora™",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA16617_00": {
+   "titleId": "PPSA16617_00",
+   "productId": "UP7583-PPSA16617_00-0214089695784057",
+   "nome": "The Lord of the Rings: Return to Moria™",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA18328_00": {
+   "titleId": "PPSA18328_00",
+   "productId": "UP0638-PPSA18328_00-0008371569751518",
+   "nome": "Five Nights at Freddy's: Help Wanted - Full Time Edition",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA09955_00": {
+   "titleId": "PPSA09955_00",
+   "productId": "UP3824-PPSA09955_00-BUEYBASEGAME0001",
+   "nome": "Bluey: The Videogame",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA17225_00": {
+   "titleId": "PPSA17225_00",
+   "productId": "UP3864-PPSA17225_00-CORALISLANDPS5NA",
+   "nome": "Coral Island",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA06425_00": {
+   "titleId": "PPSA06425_00",
+   "productId": "UP6520-PPSA06425_00-8440883895336757",
+   "nome": "The Invincible",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA07056_00": {
+   "titleId": "PPSA07056_00",
+   "productId": "UP5258-PPSA07056_00-5059957550022516",
+   "nome": "Coffee Talk",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA09682_00": {
+   "titleId": "PPSA09682_00",
+   "productId": "UP3643-PPSA09682_00-4803096615716929",
+   "nome": "Hotline Miami",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA11355_00": {
+   "titleId": "PPSA11355_00",
+   "productId": "UP3643-PPSA11355_00-3716880328179244",
+   "nome": "Hotline Miami 2: Wrong Number",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA03016_00": {
+   "titleId": "PPSA03016_00",
+   "productId": "UP9000-PPSA03016_00-MARVELSPIDERMAN2",
+   "nome": "Marvel’s Spider-Man 2",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA06416_00": {
+   "titleId": "PPSA06416_00",
+   "productId": "UP3643-PPSA06416_00-7992194873723757",
+   "nome": "Wizard with a Gun",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA08876_00": {
+   "titleId": "PPSA08876_00",
+   "productId": "UP0177-PPSA08876_00-ENDLESSDELUXENA0",
+   "nome": "ENDLESS™ Dungeon - Definitive Edition PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA09850_00": {
+   "titleId": "PPSA09850_00",
+   "productId": "UP6665-PPSA09850_00-OP20000000000000",
+   "nome": "Overpass 2",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA15317_00": {
+   "titleId": "PPSA15317_00",
+   "productId": "UP0001-PPSA15317_00-UBSFTUNOSTANDARD",
+   "nome": "UNO®",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA37846_00": {
+   "titleId": "CUSA37846_00",
+   "productId": "UP6963-CUSA37846_00-BANGONBALLSPS4US",
+   "nome": "Bang-On Balls: Chronicles",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA07230_00": {
+   "titleId": "PPSA07230_00",
+   "productId": "UP0001-PPSA07230_00-EDITIONSTANDARD0",
+   "nome": "Assassin's Creed® Mirage",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA15350_00": {
+   "titleId": "PPSA15350_00",
+   "productId": "UP4064-PPSA15350_00-TREPANG200000000",
+   "nome": "Trepang2",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA07421_00": {
+   "titleId": "PPSA07421_00",
+   "productId": "UP4108-PPSA07421_00-GAME000000000000",
+   "nome": "Fate/Samurai Remnant(PS4 & PS5)",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA09189_00": {
+   "titleId": "PPSA09189_00",
+   "productId": "UP3824-PPSA09189_00-0884984015825227",
+   "nome": "PAW Patrol World",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02794_00": {
+   "titleId": "PPSA02794_00",
+   "productId": "UP0700-PPSA02794_00-BTDEDITION000000",
+   "nome": "Tales of ARISE - Beyond the Dawn Edition PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA07570_00": {
+   "titleId": "PPSA07570_00",
+   "productId": "UP1018-PPSA07570_00-MKONE00000000000",
+   "nome": "Mortal Kombat™ 1",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA26571_00": {
+   "titleId": "CUSA26571_00",
+   "productId": "UP0001-CUSA26571_00-THECREWORL000000",
+   "nome": "The Crew Motorfest",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02838_00": {
+   "titleId": "PPSA02838_00",
+   "productId": "UP0001-PPSA02838_00-THECREWORL000000",
+   "nome": "The Crew Motorfest Cross-Gen Bundle",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA09546_00": {
+   "titleId": "PPSA09546_00",
+   "productId": "UP6287-PPSA09546_00-6666642723851637",
+   "nome": "You Suck at Parking®",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA08056_00": {
+   "titleId": "PPSA08056_00",
+   "productId": "UP1642-PPSA08056_00-SUB0000000000001",
+   "nome": "Under The Waves",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA13580_00": {
+   "titleId": "PPSA13580_00",
+   "productId": "UP4064-PPSA13580_00-BLASPHEMOUS20000",
+   "nome": "Blasphemous 2",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA06380_00": {
+   "titleId": "PPSA06380_00",
+   "productId": "UP0177-PPSA06380_00-HUMANKINDNA00000",
+   "nome": "HUMANKIND™ PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA13225_00": {
+   "titleId": "PPSA13225_00",
+   "productId": "UP7535-PPSA13225_00-0504102613892231",
+   "nome": "Venba",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA08801_00": {
+   "titleId": "CUSA08801_00",
+   "productId": "UP3893-CUSA08801_00-0414152186658084",
+   "nome": "Undertale",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA42180_00": {
+   "titleId": "CUSA42180_00",
+   "productId": "UP6686-CUSA42180_00-0640934531538601",
+   "nome": "MORDHAU",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA07432_00": {
+   "titleId": "PPSA07432_00",
+   "productId": "UP6686-PPSA07432_00-5406709481723879",
+   "nome": "MORDHAU",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA08499_00": {
+   "titleId": "PPSA08499_00",
+   "productId": "UP3385-PPSA08499_00-RAINWORLDNAPS500",
+   "nome": "Rain World",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA15552_00": {
+   "titleId": "PPSA15552_00",
+   "productId": "UP4016-PPSA15552_00-DEADCELLSPS5SIEA",
+   "nome": "Dead Cells (PS4® & PS5®)",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA11540_00": {
+   "titleId": "PPSA11540_00",
+   "productId": "UP1023-PPSA11540_00-WONDERFULLIFE000",
+   "nome": "STORY OF SEASONS: A Wonderful life",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA10664_00": {
+   "titleId": "PPSA10664_00",
+   "productId": "UP0082-PPSA10664_00-FF16SIEA00000002",
+   "nome": "FINAL FANTASY XVI",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA06381_00": {
+   "titleId": "PPSA06381_00",
+   "productId": "UP4040-PPSA06381_00-UPSIEACAREXBEARX",
+   "nome": "Crime Boss: Rockay City",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA09523_00": {
+   "titleId": "PPSA09523_00",
+   "productId": "UP4064-PPSA09523_00-KILLERFREQUENCY0",
+   "nome": "Killer Frequency",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA06775_00": {
+   "titleId": "PPSA06775_00",
+   "productId": "UP2565-PPSA06775_00-CESD663890000000",
+   "nome": "Bus Simulator 21 Next Stop",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA14150_00": {
+   "titleId": "CUSA14150_00",
+   "productId": "UP0751-CUSA14150_00-HUMANITYGAME0000",
+   "nome": "HUMANITY",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA03771_00": {
+   "titleId": "PPSA03771_00",
+   "productId": "UP0751-PPSA03771_00-HUMANITYGAME0001",
+   "nome": "HUMANITY",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA03080_00": {
+   "titleId": "PPSA03080_00",
+   "productId": "UP4382-PPSA03080_00-TINHEARTS0000000",
+   "nome": "Tin Hearts",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA08252_00": {
+   "titleId": "PPSA08252_00",
+   "productId": "UP6922-PPSA08252_00-1309870747195329",
+   "nome": "Space Engineers PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA12824_00": {
+   "titleId": "CUSA12824_00",
+   "productId": "UP1018-CUSA12824_00-HOGWARTSLEGACY01",
+   "nome": "Hogwarts Legacy PS4 Version",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01467_00": {
+   "titleId": "PPSA01467_00",
+   "productId": "UP9000-PPSA01467_00-MARVELSSPIDERMAN",
+   "nome": "Marvel's Spider-Man Remastered",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA09425_00": {
+   "titleId": "PPSA09425_00",
+   "productId": "UP1260-PPSA09425_00-0863551605945340",
+   "nome": "Bramble: The Mountain King",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA07052_00": {
+   "titleId": "PPSA07052_00",
+   "productId": "UP5258-PPSA07052_00-2240926562133962",
+   "nome": "Coffee Talk Episode 2: Hibiscus & Butterfly",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA13630_00": {
+   "titleId": "PPSA13630_00",
+   "productId": "UP5480-PPSA13630_00-CITIZENSLEEPER00",
+   "nome": "Citizen Sleeper",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA09077_00": {
+   "titleId": "PPSA09077_00",
+   "productId": "UP4064-PPSA09077_00-0441220012296936",
+   "nome": "DREDGE",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA08520_00": {
+   "titleId": "PPSA08520_00",
+   "productId": "UP4108-PPSA08520_00-RYZA300000MASTER",
+   "nome": "Atelier Ryza 3: Alchemist of the End & the Secret Key (PS4 & PS5)",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA18990_00": {
+   "titleId": "CUSA18990_00",
+   "productId": "UP0001-CUSA18990_00-UBISOFTSETTLERSR",
+   "nome": "The Settlers®: New Allies",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA04716_00": {
+   "titleId": "PPSA04716_00",
+   "productId": "UP0001-PPSA04716_00-ANNO1800PS000000",
+   "nome": "Anno 1800",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA08772_00": {
+   "titleId": "PPSA08772_00",
+   "productId": "UP4108-PPSA08772_00-WOLONG0000000000",
+   "nome": "Wo Long: Fallen Dynasty (PS4 & PS5)",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01593_00": {
+   "titleId": "PPSA01593_00",
+   "productId": "UP1018-PPSA01593_00-HOGWARTSLEGACY01",
+   "nome": "Hogwarts Legacy PS5 Version",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02856_00": {
+   "titleId": "PPSA02856_00",
+   "productId": "UP3901-PPSA02856_00-SEASONGAMEPS5NA0",
+   "nome": "SEASON: A letter to the future PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA29140_00": {
+   "titleId": "CUSA29140_00",
+   "productId": "UP0001-CUSA29140_00-GAME000000000000",
+   "nome": "ODDBALLERS",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA05424_00": {
+   "titleId": "PPSA05424_00",
+   "productId": "UP6856-PPSA05424_00-WWZGAME000000PS5",
+   "nome": "World War Z: Year 1 Edition",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA12230_00": {
+   "titleId": "PPSA12230_00",
+   "productId": "UP5258-PPSA12230_00-6374691671740551",
+   "nome": "A Space for the Unbound",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA39156_00": {
+   "titleId": "CUSA39156_00",
+   "productId": "UP5258-CUSA39156_00-2309302412658525",
+   "nome": "A Space for the Unbound",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA09803_00": {
+   "titleId": "PPSA09803_00",
+   "productId": "UP3643-PPSA09803_00-0213898888783272",
+   "nome": "GRIS | PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02777_00": {
+   "titleId": "PPSA02777_00",
+   "productId": "UP1475-PPSA02777_00-SYBERIA4PS5000US",
+   "nome": "Syberia - The World Before",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA05830_00": {
+   "titleId": "PPSA05830_00",
+   "productId": "UP2565-PPSA05830_00-6357358955359147",
+   "nome": "Police Simulator: Patrol Officers",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA34384_00": {
+   "titleId": "CUSA34384_00",
+   "productId": "UP9000-CUSA34384_00-GOWRAGNAROK00000",
+   "nome": "God of War Ragnarök",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA08329_00": {
+   "titleId": "PPSA08329_00",
+   "productId": "UP9000-PPSA08329_00-GOWRAGNAROK00000",
+   "nome": "God of War Ragnarök",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA10122_00": {
+   "titleId": "PPSA10122_00",
+   "productId": "UP3643-PPSA10122_00-RTMIPS5SIEA00000",
+   "nome": "Return to Monkey Island",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA07580_00": {
+   "titleId": "PPSA07580_00",
+   "productId": "UP6665-PPSA07580_00-WRCG000000000000",
+   "nome": "WRC Generations – The FIA WRC Official Game",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA05109_00": {
+   "titleId": "PPSA05109_00",
+   "productId": "UP0177-PPSA05109_00-P5RGAME000000000",
+   "nome": "Persona 5 Royal",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA07576_00": {
+   "titleId": "PPSA07576_00",
+   "productId": "UP1023-PPSA07576_00-NOMOREHEROES3002",
+   "nome": "No More Heroes 3",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA05520_00": {
+   "titleId": "PPSA05520_00",
+   "productId": "UP3824-PPSA05520_00-PAWRACER00000003",
+   "nome": "PAW Patrol: Grand Prix",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA08358_00": {
+   "titleId": "PPSA08358_00",
+   "productId": "UP3824-PPSA08358_00-6955715158927034",
+   "nome": "Ben 10: Power Trip",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA08353_00": {
+   "titleId": "PPSA08353_00",
+   "productId": "UP3824-PPSA08353_00-7202971474897046",
+   "nome": "Ice Age: Scrat's Nutty Adventure",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA06511_00": {
+   "titleId": "PPSA06511_00",
+   "productId": "UP6665-PPSA06511_00-SSSG000000000000",
+   "nome": "Session: Skate Sim",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA04379_00": {
+   "titleId": "PPSA04379_00",
+   "productId": "UP2565-PPSA04379_00-8001017598364664",
+   "nome": "Construction Simulator",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA03396_00": {
+   "titleId": "PPSA03396_00",
+   "productId": "UP9000-PPSA03396_00-THELASTOFUSPART1",
+   "nome": "The Last of Us™ Part I",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA08026_00": {
+   "titleId": "PPSA08026_00",
+   "productId": "UP3824-PPSA08026_00-7603130782011854",
+   "nome": "PAW Patrol Mighty Pups Save Adventure Bay",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA08024_00": {
+   "titleId": "PPSA08024_00",
+   "productId": "UP3824-PPSA08024_00-3138616344796179",
+   "nome": "PAW Patrol The Movie: Adventure City Calls",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA05214_00": {
+   "titleId": "PPSA05214_00",
+   "productId": "UP4064-PPSA05214_00-0984199900323554",
+   "nome": "Thymesia",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA03663_00": {
+   "titleId": "PPSA03663_00",
+   "productId": "UP4382-PPSA03663_00-ARCADEPARADISEP5",
+   "nome": "Arcade Paradise PS4™ & PS5™",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA03645_00": {
+   "titleId": "PPSA03645_00",
+   "productId": "UP0177-PPSA03645_00-CAMPUSNA00000000",
+   "nome": "Two Point Campus",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA31885_00": {
+   "titleId": "CUSA31885_00",
+   "productId": "UP1023-CUSA31885_00-GAMEEXPANSIONSET",
+   "nome": "STORY OF SEASONS: Pioneers of Olive Town + Expansion Pass Set",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA27237_00": {
+   "titleId": "CUSA27237_00",
+   "productId": "UP0001-CUSA27237_00-GAME000000000000",
+   "nome": "Rabbids®: Party of Legends",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA04137_00": {
+   "titleId": "PPSA04137_00",
+   "productId": "UP4382-PPSA04137_00-DUTMPS5000000000",
+   "nome": "Deliver Us The Moon PS4 & PS5",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA04579_00": {
+   "titleId": "PPSA04579_00",
+   "productId": "UP4266-PPSA04579_00-GARDENSBETWEEN00",
+   "nome": "The Gardens Between",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA05030_00": {
+   "titleId": "PPSA05030_00",
+   "productId": "UP9000-PPSA05030_00-GHOSTDCPS5PSPLUS",
+   "nome": "Ghost of Tsushima DIRECTOR’S CUT (PlayStation Plus)",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA05755_00": {
+   "titleId": "PPSA05755_00",
+   "productId": "UP2184-PPSA05755_00-ORCSMUSTDIE3PS5V",
+   "nome": "Orcs Must Die! 3 PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA34563_00": {
+   "titleId": "CUSA34563_00",
+   "productId": "UP0001-CUSA34563_00-ACCCSIEAFULLGAME",
+   "nome": "Assassin’s Creed® Chronicles: China",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01685_00": {
+   "titleId": "PPSA01685_00",
+   "productId": "UP4363-PPSA01685_00-SNIPERELITE50000",
+   "nome": "Sniper Elite 5 PS4™ & PS5™",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA06929_00": {
+   "titleId": "PPSA06929_00",
+   "productId": "UP1023-PPSA06929_00-DEADCRAFTPS50002",
+   "nome": "DEADCRAFT",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA04293_00": {
+   "titleId": "PPSA04293_00",
+   "productId": "UP0613-PPSA04293_00-6980832032208657",
+   "nome": "Salt and Sacrifice",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA05103_00": {
+   "titleId": "PPSA05103_00",
+   "productId": "UP4361-PPSA05103_00-TWOMFINALCUT0001",
+   "nome": "This War of Mine: Final Cut",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA04747_00": {
+   "titleId": "PPSA04747_00",
+   "productId": "UP5580-PPSA04747_00-CHERNOBYLPS5SIEA",
+   "nome": "Chernobylite Complete Edition",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02307_00": {
+   "titleId": "PPSA02307_00",
+   "productId": "UP4139-PPSA02307_00-TTL0000000000001",
+   "nome": "Crusader Kings III",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA05925_00": {
+   "titleId": "PPSA05925_00",
+   "productId": "UP6305-PPSA05925_00-7779893283764094",
+   "nome": "ANNO: Mutationem Collector's Edition PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA05045_00": {
+   "titleId": "PPSA05045_00",
+   "productId": "UP3824-PPSA05045_00-0455247049774329",
+   "nome": "Hotel Transylvania: Scary-Tale Adventures",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA03766_00": {
+   "titleId": "PPSA03766_00",
+   "productId": "UP2514-PPSA03766_00-FARCHANGINGTIDES",
+   "nome": "FAR: Changing Tides PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA24282_00": {
+   "titleId": "CUSA24282_00",
+   "productId": "UP4008-CUSA24282_00-RBK0000000000000",
+   "nome": "Roguebook",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02077_00": {
+   "titleId": "PPSA02077_00",
+   "productId": "UP4008-PPSA02077_00-RBK0000000000000",
+   "nome": "Roguebook",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA03847_00": {
+   "titleId": "PPSA03847_00",
+   "productId": "UP4040-PPSA03847_00-ACCOMPPS50000000",
+   "nome": "Assetto Corsa Competizione",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA04072_00": {
+   "titleId": "PPSA04072_00",
+   "productId": "UP9000-PPSA04072_00-FORBIDDENWESTPS5",
+   "nome": "Horizon Forbidden West™",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA28561_00": {
+   "titleId": "CUSA28561_00",
+   "productId": "UP9000-CUSA28561_00-FORBIDDENWESTPS4",
+   "nome": "Horizon Forbidden West™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA03974_00": {
+   "titleId": "PPSA03974_00",
+   "productId": "UP4497-PPSA03974_00-0000000000000CP1",
+   "nome": "Cyberpunk 2077",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02261_00": {
+   "titleId": "PPSA02261_00",
+   "productId": "UP3050-PPSA02261_00-DL2GAME0000000US",
+   "nome": "Dying Light 2 Stay Human PS4&PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA05389_00": {
+   "titleId": "PPSA05389_00",
+   "productId": "UP9000-PPSA05389_00-UNCHARTED4R00000",
+   "nome": "UNCHARTED: Legacy of Thieves Collection",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA04038_00": {
+   "titleId": "PPSA04038_00",
+   "productId": "UP3824-PPSA04038_00-2121734462208482",
+   "nome": "PJ Masks: Heroes of the Night",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01518_00": {
+   "titleId": "PPSA01518_00",
+   "productId": "UP0001-PPSA01518_00-STANDARDEDITION0",
+   "nome": "Tom Clancy’s Rainbow Six® Extraction PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA03705_00": {
+   "titleId": "PPSA03705_00",
+   "productId": "UP3824-PPSA03705_00-8652666117318371",
+   "nome": "My Friend Peppa Pig",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA29007_00": {
+   "titleId": "CUSA29007_00",
+   "productId": "UP0001-CUSA29007_00-FC3BDMASTERPS400",
+   "nome": "Far Cry® 3 Blood Dragon Classic Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA26329_00": {
+   "titleId": "CUSA26329_00",
+   "productId": "UP0001-CUSA26329_00-MONOPOLYGAME0000",
+   "nome": "MONOPOLY Madness",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA27918_00": {
+   "titleId": "CUSA27918_00",
+   "productId": "UP1023-CUSA27918_00-RUNEFACTORY4SP00",
+   "nome": "Rune Factory 4 Special",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA11952_00": {
+   "titleId": "CUSA11952_00",
+   "productId": "UP3456-CUSA11952_00-STICKFIGHTGAME00",
+   "nome": "Stick Fight: The Game",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA15501_00": {
+   "titleId": "CUSA15501_00",
+   "productId": "UP4139-CUSA15501_00-STA0000000000000",
+   "nome": "Surviving the Aftermath",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA03746_00": {
+   "titleId": "PPSA03746_00",
+   "productId": "UP1003-PPSA03746_00-TESVSKYRIM000000",
+   "nome": "The Elder Scrolls V: Skyrim Special Edition - PS5 & PS4",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01374_00": {
+   "titleId": "PPSA01374_00",
+   "productId": "UP0001-PPSA01374_00-MADSTANDARTED000",
+   "nome": "Riders Republic™ PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA03217_00": {
+   "titleId": "PPSA03217_00",
+   "productId": "UP2320-PPSA03217_00-BACKBONEOPS5SIEA",
+   "nome": "Tails Noir",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA26005_00": {
+   "titleId": "CUSA26005_00",
+   "productId": "UP1023-CUSA26005_00-0000000000000000",
+   "nome": "STORY OF SEASONS: Friends of Mineral Town",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01748_00": {
+   "titleId": "PPSA01748_00",
+   "productId": "UP0082-PPSA01748_00-DXM0000000000001",
+   "nome": "Marvel's Guardians of the Galaxy PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01695_00": {
+   "titleId": "PPSA01695_00",
+   "productId": "UP1018-PPSA01695_00-BACK4BLOOD000000",
+   "nome": "Back 4 Blood: Standard Edition PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01876_00": {
+   "titleId": "PPSA01876_00",
+   "productId": "UP0001-PPSA01876_00-FC6EDSTANDARD000",
+   "nome": "FARCRY 6",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA03686_00": {
+   "titleId": "PPSA03686_00",
+   "productId": "UP1622-PPSA03686_00-0251614333719849",
+   "nome": "art of rally",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02422_00": {
+   "titleId": "PPSA02422_00",
+   "productId": "UP4064-PPSA02422_00-1775940659903345",
+   "nome": "Hell Let Loose",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA27480_00": {
+   "titleId": "CUSA27480_00",
+   "productId": "UP2772-CUSA27480_00-MBTL000000000000",
+   "nome": "MELTY BLOOD: TYPE LUMINA",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA28036_00": {
+   "titleId": "CUSA28036_00",
+   "productId": "UP5580-CUSA28036_00-CHERNOBYLITESIEA",
+   "nome": "Chernobylite Complete Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01969_00": {
+   "titleId": "PPSA01969_00",
+   "productId": "UP9000-PPSA01969_00-DEATHSTRANDINGUS",
+   "nome": "DEATH STRANDING DIRECTOR’S CUT",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA25172_00": {
+   "titleId": "CUSA25172_00",
+   "productId": "UP4395-CUSA25172_00-EMBRPS4GAMEUS000",
+   "nome": "Embr",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA14046_00": {
+   "titleId": "CUSA14046_00",
+   "productId": "UP2746-CUSA14046_00-WWZTHEGAME201800",
+   "nome": "World War Z",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA20360_00": {
+   "titleId": "CUSA20360_00",
+   "productId": "UP0977-CUSA20360_00-9781553436378311",
+   "nome": "Pile Up! Box by Box",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA04049_00": {
+   "titleId": "PPSA04049_00",
+   "productId": "UP6965-PPSA04049_00-7687793675498205",
+   "nome": "Eldest Souls",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA03026_00": {
+   "titleId": "PPSA03026_00",
+   "productId": "UP1309-PPSA03026_00-THEFORGOTTENCITY",
+   "nome": "The Forgotten City",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA24099_00": {
+   "titleId": "CUSA24099_00",
+   "productId": "UP4108-CUSA24099_00-ORIGINGAME000000",
+   "nome": "SAMURAI WARRIORS 5",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01981_00": {
+   "titleId": "PPSA01981_00",
+   "productId": "UP1003-PPSA01981_00-DOOMETERNALBUNDL",
+   "nome": "DOOM Eternal Standard Edition",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02431_00": {
+   "titleId": "PPSA02431_00",
+   "productId": "UP4395-PPSA02431_00-HFFGAME000000PS5",
+   "nome": "Human: Fall Flat PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02395_00": {
+   "titleId": "PPSA02395_00",
+   "productId": "UP2047-PPSA02395_00-METROEXODUS0GEN9",
+   "nome": "Metro Exodus",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02017_00": {
+   "titleId": "PPSA02017_00",
+   "productId": "UP1003-PPSA02017_00-OSPREYGAMECLIENT",
+   "nome": "The Elder Scrolls Online (PS5)",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01473_00": {
+   "titleId": "PPSA01473_00",
+   "productId": "UP9000-PPSA01473_00-RATCHETCLANKRIFT",
+   "nome": "Ratchet & Clank: Rift Apart",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01903_00": {
+   "titleId": "PPSA01903_00",
+   "productId": "UP0082-PPSA01903_00-5827003902180177",
+   "nome": "FINAL FANTASY VII REMAKE INTERGRADE",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA26546_00": {
+   "titleId": "CUSA26546_00",
+   "productId": "UP6469-CUSA26546_00-2081545448677124",
+   "nome": "Green Hell PS4 + PS5 Free Upgrade",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02183_00": {
+   "titleId": "PPSA02183_00",
+   "productId": "UP0115-PPSA02183_00-3211965506283656",
+   "nome": "Chivalry 2 PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA24376_00": {
+   "titleId": "CUSA24376_00",
+   "productId": "UP3177-CUSA24376_00-EDFWORLDBROTHER0",
+   "nome": "EARTH DEFENSE FORCE:WORLD BROTHERS",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA19500_00": {
+   "titleId": "CUSA19500_00",
+   "productId": "UP0006-CUSA19500_00-METR000000000000",
+   "nome": "Mass Effect™ Legendary Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01545_00": {
+   "titleId": "PPSA01545_00",
+   "productId": "UP2320-PPSA01545_00-CALLOFTHESEA0000",
+   "nome": "Call of The Sea",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01556_00": {
+   "titleId": "PPSA01556_00",
+   "productId": "UP0102-PPSA01556_00-VILLAGEFULLGAMEX",
+   "nome": "Resident Evil Village PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01284_00": {
+   "titleId": "PPSA01284_00",
+   "productId": "UP9000-PPSA01284_00-RETURNALGAME0001",
+   "nome": "Returnal",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA25164_00": {
+   "titleId": "CUSA25164_00",
+   "productId": "UP0097-CUSA25164_00-1498554604360333",
+   "nome": "Secret Neighbor",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA08126_00": {
+   "titleId": "CUSA08126_00",
+   "productId": "UP4134-CUSA08126_00-OWSOULSTORM00001",
+   "nome": "Oddworld: Soulstorm Enhanced Edition",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01590_00": {
+   "titleId": "PPSA01590_00",
+   "productId": "UP4134-PPSA01590_00-8013847526978797",
+   "nome": "Oddworld: Soulstorm Enhanced Edition",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01902_00": {
+   "titleId": "PPSA01902_00",
+   "productId": "UP4008-PPSA01902_00-MTC0SIEA00000000",
+   "nome": "Monster Truck Championship",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA16081_00": {
+   "titleId": "CUSA16081_00",
+   "productId": "UP0177-CUSA16081_00-TWOPOINTHOSNA000",
+   "nome": "Two Point Hospital™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02114_00": {
+   "titleId": "PPSA02114_00",
+   "productId": "UP4008-PPSA02114_00-WTASIEA000000000",
+   "nome": "Werewolf: The Apocalypse – Earthblood",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA16865_00": {
+   "titleId": "CUSA16865_00",
+   "productId": "UP4008-CUSA16865_00-WTASIEA000000000",
+   "nome": "Werewolf: The Apocalypse – Earthblood",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA20414_00": {
+   "titleId": "CUSA20414_00",
+   "productId": "UP1063-CUSA20414_00-YSIXMONSTRUMNOX0",
+   "nome": "Ys IX: Monstrum Nox",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02408_00": {
+   "titleId": "PPSA02408_00",
+   "productId": "UP2373-PPSA02408_00-THEPEDESTRIAN001",
+   "nome": "The Pedestrian",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA20207_00": {
+   "titleId": "CUSA20207_00",
+   "productId": "UP2680-CUSA20207_00-PHOGS000000000US",
+   "nome": "PHOGS!",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01507_00": {
+   "titleId": "PPSA01507_00",
+   "productId": "UP0001-PPSA01507_00-GAME000000000000",
+   "nome": "Immortals Fenyx Rising™ PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA17744_00": {
+   "titleId": "CUSA17744_00",
+   "productId": "UP4139-CUSA17744_00-EMPIREOFSINNA001",
+   "nome": "Empire of Sin",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01960_00": {
+   "titleId": "PPSA01960_00",
+   "productId": "UP2070-PPSA01960_00-1496629838153595",
+   "nome": "Poker Club PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01491_00": {
+   "titleId": "PPSA01491_00",
+   "productId": "UP0001-PPSA01491_00-GAME000000000000",
+   "nome": "Assassin's Creed Valhalla",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02048_00": {
+   "titleId": "PPSA02048_00",
+   "productId": "UP3509-PPSA02048_00-DEADBYDAYLIGHT00",
+   "nome": "Dead by Daylight PS4® & PS5®",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01342_00": {
+   "titleId": "PPSA01342_00",
+   "productId": "UP9000-PPSA01342_00-DEMONSSOULS00000",
+   "nome": "Demon's Souls",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01861_00": {
+   "titleId": "PPSA01861_00",
+   "productId": "UP0115-PPSA01861_00-MANEATER00000001",
+   "nome": "Maneater PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01411_00": {
+   "titleId": "PPSA01411_00",
+   "productId": "UP9000-PPSA01411_00-MARVELSSMMORALES",
+   "nome": "Marvel's Spider-Man: Miles Morales PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02118_00": {
+   "titleId": "PPSA02118_00",
+   "productId": "UP4176-PPSA02118_00-8840415776217330",
+   "nome": "Observer: System Redux",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01529_00": {
+   "titleId": "PPSA01529_00",
+   "productId": "UP4064-PPSA01529_00-4759077947287005",
+   "nome": "Overcooked! All You Can Eat",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01289_00": {
+   "titleId": "PPSA01289_00",
+   "productId": "UP9000-PPSA01289_00-SACKBOYADVENTURE",
+   "nome": "Sackboy: A Big Adventure PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01446_00": {
+   "titleId": "PPSA01446_00",
+   "productId": "UP4008-PPSA01446_00-WHCBSIEA00000000",
+   "nome": "Warhammer: Chaosbane Slayer Edition",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA01487_00": {
+   "titleId": "PPSA01487_00",
+   "productId": "UP0001-PPSA01487_00-ORWFULLGAME00000",
+   "nome": "Watch Dogs®: Legion PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA09130_00": {
+   "titleId": "CUSA09130_00",
+   "productId": "UP1023-CUSA09130_00-SAKUNA0000000000",
+   "nome": "Sakuna: Of Rice and Ruin",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA18665_00": {
+   "titleId": "CUSA18665_00",
+   "productId": "UP4008-CUSA18665_00-MTC0SIEA00000000",
+   "nome": "Monster Truck Championship",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA20082_00": {
+   "titleId": "CUSA20082_00",
+   "productId": "UP0977-CUSA20082_00-LBWBASEGAME00000",
+   "nome": "Little Big Workshop",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA14889_00": {
+   "titleId": "CUSA14889_00",
+   "productId": "UP0700-CUSA14889_00-TSUBASAMAINGAME0",
+   "nome": "Captain Tsubasa: Rise of New Champions",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA17301_00": {
+   "titleId": "CUSA17301_00",
+   "productId": "UP4040-CUSA17301_00-ACCOMP0000000000",
+   "nome": "Assetto Corsa Competizione",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA07820_00": {
+   "titleId": "CUSA07820_00",
+   "productId": "UP9000-CUSA07820_00-THELASTOFUSPART2",
+   "nome": "The Last of Us Part II",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA11318_00": {
+   "titleId": "CUSA11318_00",
+   "productId": "UP4389-CUSA11318_00-THQNORDUSDESP000",
+   "nome": "Desperados III",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA16084_00": {
+   "titleId": "CUSA16084_00",
+   "productId": "UP2320-CUSA16084_00-WESTOFDEAD000000",
+   "nome": "West of Dead",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA17669_00": {
+   "titleId": "CUSA17669_00",
+   "productId": "UP4064-CUSA17669_00-GOLFWYFRIENDS000",
+   "nome": "Golf With Your Friends",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA14519_00": {
+   "titleId": "CUSA14519_00",
+   "productId": "UP0115-CUSA14519_00-MANEATER00000001",
+   "nome": "Maneater PS4 & PS5",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA15927_00": {
+   "titleId": "CUSA15927_00",
+   "productId": "UP2387-CUSA15927_00-FURYUNLEASHED000",
+   "nome": "Fury Unleashed",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA18449_00": {
+   "titleId": "CUSA18449_00",
+   "productId": "UP4968-CUSA18449_00-STRANDEDDEEPSIEA",
+   "nome": "Stranded Deep",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA07211_00": {
+   "titleId": "CUSA07211_00",
+   "productId": "UP0082-CUSA07211_00-FFVIIREMAKE00000",
+   "nome": "FINAL FANTASY VII REMAKE",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA15507_00": {
+   "titleId": "CUSA15507_00",
+   "productId": "UP4008-CUSA15507_00-OPSIEA0000000000",
+   "nome": "Overpass",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA17416_00": {
+   "titleId": "CUSA17416_00",
+   "productId": "UP0177-CUSA17416_00-PERSONA5RULTIMAT",
+   "nome": "Persona®5 Royal Ultimate Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA16697_00": {
+   "titleId": "CUSA16697_00",
+   "productId": "UP3824-CUSA16697_00-GIGANTOBASEGAME0",
+   "nome": "Gigantosaurus The Game",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA15705_00": {
+   "titleId": "CUSA15705_00",
+   "productId": "UP0977-CUSA15705_00-TAKRBASEGAMEUS00",
+   "nome": "Townsmen - A Kingdom Rebuilt",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA08010_00": {
+   "titleId": "CUSA08010_00",
+   "productId": "UP9000-CUSA08010_00-DREAMS0000000000",
+   "nome": "Dreams™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA17121_00": {
+   "titleId": "CUSA17121_00",
+   "productId": "UP4008-CUSA17121_00-AO2SIEA000000000",
+   "nome": "AO Tennis 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA12583_00": {
+   "titleId": "CUSA12583_00",
+   "productId": "UP4363-CUSA12583_00-ZOMBIEARMY400000",
+   "nome": "Zombie Army 4: Dead War",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA23079_00": {
+   "titleId": "CUSA23079_00",
+   "productId": "UP3971-CUSA23079_00-HONKHONKHONKHONK",
+   "nome": "Untitled Goose Game",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA16694_00": {
+   "titleId": "CUSA16694_00",
+   "productId": "UP3643-CUSA16694_00-GRISPS4SIEA00000",
+   "nome": "GRIS",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA15611_00": {
+   "titleId": "CUSA15611_00",
+   "productId": "UP4008-CUSA15611_00-BEESIEA000000000",
+   "nome": "Bee Simulator",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA11260_00": {
+   "titleId": "CUSA11260_00",
+   "productId": "UP9000-CUSA11260_00-DEATHSTRAND00001",
+   "nome": "DEATH STRANDING",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA14658_00": {
+   "titleId": "CUSA14658_00",
+   "productId": "UP3824-CUSA14658_00-JUMANJIBASEGAME0",
+   "nome": "JUMANJI: The Video Game",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA11227_00": {
+   "titleId": "CUSA11227_00",
+   "productId": "UP9000-CUSA11227_00-MEDIEVILHD000001",
+   "nome": "MediEvil",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA16539_00": {
+   "titleId": "CUSA16539_00",
+   "productId": "UP4293-CUSA16539_00-0000000000000000",
+   "nome": "Cat Quest II",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA15961_00": {
+   "titleId": "CUSA15961_00",
+   "productId": "UP5180-CUSA15961_00-0000000000000000",
+   "nome": "Lonely Mountains: Downhill",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA10862_00": {
+   "titleId": "CUSA10862_00",
+   "productId": "UP4361-CUSA10862_00-CHILDRENOFMORTA0",
+   "nome": "Children of Morta",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA15716_00": {
+   "titleId": "CUSA15716_00",
+   "productId": "UP4361-CUSA15716_00-FROSTPUNKGAME000",
+   "nome": "Frostpunk: Console Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA11834_00": {
+   "titleId": "CUSA11834_00",
+   "productId": "UP9000-CUSA11834_00-CGDIGITALDELUXE0",
+   "nome": "Concrete Genie Digital Deluxe Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA10755_00": {
+   "titleId": "CUSA10755_00",
+   "productId": "UP4029-CUSA10755_00-TRINE4NIGHTMARE0",
+   "nome": "Trine 4: The Nightmare Prince",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA14405_00": {
+   "titleId": "CUSA14405_00",
+   "productId": "UP0001-CUSA14405_00-GRW2SCEANORMAL00",
+   "nome": "Tom Clancy's Ghost Recon® Breakpoint",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA15404_00": {
+   "titleId": "CUSA15404_00",
+   "productId": "UP9000-CUSA15404_00-G2PGTINMAN000001",
+   "nome": "ReadySet Heroes",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA15024_00": {
+   "titleId": "CUSA15024_00",
+   "productId": "UP0101-CUSA15024_00-CONTRAROGUECORPS",
+   "nome": "CONTRA: ROGUE CORPS",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA12564_00": {
+   "titleId": "CUSA12564_00",
+   "productId": "UP4133-CUSA12564_00-0000000THESURGE2",
+   "nome": "The Surge 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA14872_00": {
+   "titleId": "CUSA14872_00",
+   "productId": "UP4008-CUSA14872_00-TRCSIEA000000000",
+   "nome": "FIA European Truck Racing Championship",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA02299_00": {
+   "titleId": "CUSA02299_00",
+   "productId": "UP9000-CUSA02299_00-MARVELSSMGOTY000",
+   "nome": "Marvel's Spider-Man: Game of the Year Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA11655_00": {
+   "titleId": "CUSA11655_00",
+   "productId": "UP9000-CUSA11655_00-ERICA00000000000",
+   "nome": "Erica",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA13583_00": {
+   "titleId": "CUSA13583_00",
+   "productId": "UP4139-CUSA13583_00-AOWPLANETFALL000",
+   "nome": "Age of Wonders: Planetfall",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA13084_00": {
+   "titleId": "CUSA13084_00",
+   "productId": "UP1003-CUSA13084_00-YNGBLD0000000000",
+   "nome": "Wolfenstein: Youngblood",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA14528_00": {
+   "titleId": "CUSA14528_00",
+   "productId": "UP1564-CUSA14528_00-00CARMECHSIM2018",
+   "nome": "Car Mechanic Simulator",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA14503_00": {
+   "titleId": "CUSA14503_00",
+   "productId": "UP0031-CUSA14503_00-VARNIR0000000000",
+   "nome": "Dragon Star Varnir",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA13691_00": {
+   "titleId": "CUSA13691_00",
+   "productId": "UP1056-CUSA13691_00-ATRAINEXPRESS000",
+   "nome": "A-Train Express",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA13072_00": {
+   "titleId": "CUSA13072_00",
+   "productId": "UP4008-CUSA13072_00-WHCBSIEA00000000",
+   "nome": "Warhammer: Chaosbane",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA15930_00": {
+   "titleId": "CUSA15930_00",
+   "productId": "UP0638-CUSA15930_00-FNAFVRHELPWANTED",
+   "nome": "Five Nights at Freddy's: Help Wanted",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA10339_00": {
+   "titleId": "CUSA10339_00",
+   "productId": "UP1003-CUSA10339_00-RAGE02FULLGAME00",
+   "nome": "RAGE 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA12956_00": {
+   "titleId": "CUSA12956_00",
+   "productId": "UP4395-CUSA12956_00-FORTHEKING000001",
+   "nome": "For The King",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA08966_00": {
+   "titleId": "CUSA08966_00",
+   "productId": "UP9000-CUSA08966_00-DAYSGONECOMPLETE",
+   "nome": "Days Gone",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA13283_00": {
+   "titleId": "CUSA13283_00",
+   "productId": "UP3177-CUSA13283_00-EDFIRONRAIN00000",
+   "nome": "EARTH DEFENSE FORCE:IRON RAIN",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA11711_00": {
+   "titleId": "CUSA11711_00",
+   "productId": "UP0001-CUSA11711_00-AC3GAMEPS4000001",
+   "nome": "Assassin's Creed III: Remastered",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA14074_00": {
+   "titleId": "CUSA14074_00",
+   "productId": "UP0001-CUSA14074_00-SPACEJUNKIESGAME",
+   "nome": "Space Junkies",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA12639_00": {
+   "titleId": "CUSA12639_00",
+   "productId": "UP0001-CUSA12639_00-TCTD2BASEGAME001",
+   "nome": "Tom Clancy’s The Division 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA09338_00": {
+   "titleId": "CUSA09338_00",
+   "productId": "UP0001-CUSA09338_00-TWT0001110001110",
+   "nome": "Trials Rising",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA13132_00": {
+   "titleId": "CUSA13132_00",
+   "productId": "UP0031-CUSA13132_00-DEATHENDREQUEST0",
+   "nome": "Death end reQuest",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA13917_00": {
+   "titleId": "CUSA13917_00",
+   "productId": "UP0001-CUSA13917_00-FARCRYBOWMORE000",
+   "nome": "Far Cry New Dawn",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA13595_00": {
+   "titleId": "CUSA13595_00",
+   "productId": "UP4122-CUSA13595_00-VERMINTIDE2000US",
+   "nome": "Warhammer: Vermintide 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA12535_00": {
+   "titleId": "CUSA12535_00",
+   "productId": "UP3177-CUSA12535_00-EDF5MASTERPKG000",
+   "nome": "EARTH DEFENSE FORCE 5",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA13594_00": {
+   "titleId": "CUSA13594_00",
+   "productId": "UP0751-CUSA13594_00-TETRISEFFECT0000",
+   "nome": "Tetris® Effect: Connected",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04730_00": {
+   "titleId": "CUSA04730_00",
+   "productId": "UP4133-CUSA04730_00-CALLOFCTHULHUXXX",
+   "nome": "Call of Cthulhu®",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA10445_00": {
+   "titleId": "CUSA10445_00",
+   "productId": "UP3824-CUSA10445_00-PP10000000000000",
+   "nome": "Paw Patrol: On a Roll!",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA11542_00": {
+   "titleId": "CUSA11542_00",
+   "productId": "UP1018-CUSA11542_00-LEGODCVILLAINS00",
+   "nome": "LEGO® DC Super-Villains",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA06979_00": {
+   "titleId": "CUSA06979_00",
+   "productId": "UP0001-CUSA06979_00-STARLINKBFADIGIT",
+   "nome": "Starlink: Battle For Atlas Digital Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA09311_00": {
+   "titleId": "CUSA09311_00",
+   "productId": "UP0001-CUSA09311_00-GAME000000000000",
+   "nome": "Assassin's Creed® Odyssey",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA12845_00": {
+   "titleId": "CUSA12845_00",
+   "productId": "UP0001-CUSA12845_00-LEGENDARYFISHING",
+   "nome": "Legendary Fishing",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA09609_00": {
+   "titleId": "CUSA09609_00",
+   "productId": "UP0001-CUSA09609_00-TRANSFERENCE0000",
+   "nome": "Transference",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA05869_00": {
+   "titleId": "CUSA05869_00",
+   "productId": "UP4352-CUSA05869_00-NNANODYNEGAME0US",
+   "nome": "Anodyne",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA10938_00": {
+   "titleId": "CUSA10938_00",
+   "productId": "UP0082-CUSA10938_00-SHADOWTOMBRAIDER",
+   "nome": "Shadow of the Tomb Raider",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA10969_00": {
+   "titleId": "CUSA10969_00",
+   "productId": "UP2320-CUSA10969_00-BADNORTHDLGAME01",
+   "nome": "Bad North",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA08141_00": {
+   "titleId": "CUSA08141_00",
+   "productId": "UP2329-CUSA08141_00-1234201622223333",
+   "nome": "Brawlout",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA11071_00": {
+   "titleId": "CUSA11071_00",
+   "productId": "UP3824-CUSA11071_00-ADPOFE0000000001",
+   "nome": "Adventure Time Pirates of the Enchiridion",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA12408_00": {
+   "titleId": "CUSA12408_00",
+   "productId": "UP0001-CUSA12408_00-HSWC0109FGOL7410",
+   "nome": "Hungry Shark® World",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA12058_00": {
+   "titleId": "CUSA12058_00",
+   "productId": "UP4108-CUSA12058_00-HDDBOOT000000001",
+   "nome": "NOBUNAGA'S AMBITION: Taishi",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA08600_00": {
+   "titleId": "CUSA08600_00",
+   "productId": "UP0001-CUSA08600_00-THECREW2SCEA0000",
+   "nome": "The Crew® 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA03293_00": {
+   "titleId": "CUSA03293_00",
+   "productId": "UP4133-CUSA03293_00-000000VAMPYRGAME",
+   "nome": "Vampyr",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA10357_00": {
+   "titleId": "CUSA10357_00",
+   "productId": "UP0001-CUSA10357_00-FARCRY3REMASTER0",
+   "nome": "FARCRY 3 Classic Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA10164_00": {
+   "titleId": "CUSA10164_00",
+   "productId": "UP4361-CUSA10164_00-0000000000000001",
+   "nome": "Moonlighter",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA08344_00": {
+   "titleId": "CUSA08344_00",
+   "productId": "UP9000-CUSA08344_00-DETROIT000000001",
+   "nome": "Detroit: Become Human",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA08982_00": {
+   "titleId": "CUSA08982_00",
+   "productId": "UP4133-CUSA08982_00-SPACEHULKDEATHWI",
+   "nome": "Space Hulk: Deathwing - Enhanced Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA10608_00": {
+   "titleId": "CUSA10608_00",
+   "productId": "UP1850-CUSA10608_00-CONANEXILES00001",
+   "nome": "Conan Exiles",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA07408_00": {
+   "titleId": "CUSA07408_00",
+   "productId": "UP9000-CUSA07408_00-00000000GODOFWAR",
+   "nome": "God of War",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA05904_00": {
+   "titleId": "CUSA05904_00",
+   "productId": "UP0001-CUSA05904_00-FARCRY5GAME00000",
+   "nome": "Far Cry 5",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA10158_00": {
+   "titleId": "CUSA10158_00",
+   "productId": "UP0001-CUSA10158_00-ACRGAMEPS4000001",
+   "nome": "Assassin's Creed Rogue Remastered",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA10448_00": {
+   "titleId": "CUSA10448_00",
+   "productId": "UP4108-CUSA10448_00-EPICGAMENA000000",
+   "nome": "DYNASTY WARRIORS 9",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04768_00": {
+   "titleId": "CUSA04768_00",
+   "productId": "UP0001-CUSA04768_00-SOUTHPARKTSOT001",
+   "nome": "South Park™: The Stick of Truth™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA08034_00": {
+   "titleId": "CUSA08034_00",
+   "productId": "UP9000-CUSA08034_00-SOTC0000000000US",
+   "nome": "SHADOW OF THE COLOSSUS",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA11302_00": {
+   "titleId": "CUSA11302_00",
+   "productId": "UP2120-CUSA11302_00-CELESTEXXCELESTE",
+   "nome": "Celeste",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA10970_00": {
+   "titleId": "CUSA10970_00",
+   "productId": "UP2320-CUSA10970_00-KINGDOMNEWLANDS0",
+   "nome": "Kingdom: New Lands",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA09267_00": {
+   "titleId": "CUSA09267_00",
+   "productId": "UP3864-CUSA09267_00-AHATINTIMEPS4000",
+   "nome": "A Hat in Time",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA10237_00": {
+   "titleId": "CUSA10237_00",
+   "productId": "UP9000-CUSA10237_00-HRZCE00000000000",
+   "nome": "Horizon Zero Dawn: Complete Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA09625_00": {
+   "titleId": "CUSA09625_00",
+   "productId": "UP3824-CUSA09625_00-BEN1000000000000",
+   "nome": "Ben 10",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA09626_00": {
+   "titleId": "CUSA09626_00",
+   "productId": "UP4293-CUSA09626_00-0000000000000000",
+   "nome": "Cat Quest",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA09059_00": {
+   "titleId": "CUSA09059_00",
+   "productId": "UP0001-CUSA09059_00-WHEELOFFORTUNE01",
+   "nome": "Wheel of Fortune®",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA05855_00": {
+   "titleId": "CUSA05855_00",
+   "productId": "UP0001-CUSA05855_00-GAMEACEMPIRE0000",
+   "nome": "Assassin's Creed Origins",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA07384_00": {
+   "titleId": "CUSA07384_00",
+   "productId": "UP1003-CUSA07384_00-COLOSSUSFULLGAME",
+   "nome": "Wolfenstein® II: The New Colossus™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04311_00": {
+   "titleId": "CUSA04311_00",
+   "productId": "UP0001-CUSA04311_00-SOUTHPARKTFBW000",
+   "nome": "South Park™: The Fractured but Whole™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA06166_00": {
+   "titleId": "CUSA06166_00",
+   "productId": "UP1003-CUSA06166_00-PRJGDN0000000000",
+   "nome": "The Evil Within 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA06807_00": {
+   "titleId": "CUSA06807_00",
+   "productId": "UP4389-CUSA06807_00-BATTLECHASERSUS0",
+   "nome": "Battle Chasers: Nightwar",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA08661_00": {
+   "titleId": "CUSA08661_00",
+   "productId": "UP3501-CUSA08661_00-THCOTWBASE000000",
+   "nome": "theHunter: Call of the Wild™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA07739_00": {
+   "titleId": "CUSA07739_00",
+   "productId": "UP1018-CUSA07739_00-LEGONINJAGOMOVIE",
+   "nome": "LEGO® NINJAGO® Movie Video Game",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA08793_00": {
+   "titleId": "CUSA08793_00",
+   "productId": "UP1003-CUSA08793_00-BLKHRT0000000000",
+   "nome": "Dishonored®: Death of the Outsider™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA08565_00": {
+   "titleId": "CUSA08565_00",
+   "productId": "UP1063-CUSA08565_00-YSVIIIGAME000000",
+   "nome": "Ys VIII: Lacrimosa of DANA",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04687_00": {
+   "titleId": "CUSA04687_00",
+   "productId": "UP9000-CUSA04687_00-EVERYBODYSGOLFUS",
+   "nome": "Everybody's Golf",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA07737_00": {
+   "titleId": "CUSA07737_00",
+   "productId": "UP9000-CUSA07737_00-UNCHD4LOSTLEGACY",
+   "nome": "UNCHARTED: The Lost Legacy",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA06548_00": {
+   "titleId": "CUSA06548_00",
+   "productId": "UP4139-CUSA06548_00-CITIESPS4GAME002",
+   "nome": "Cities: Skylines - PlayStation®4 Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA07765_00": {
+   "titleId": "CUSA07765_00",
+   "productId": "UP9000-CUSA07765_00-MATTERFALLUS0001",
+   "nome": "MATTERFALL",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA06362_00": {
+   "titleId": "CUSA06362_00",
+   "productId": "UP2514-CUSA06362_00-EDBASEGAME000000",
+   "nome": "Elite Dangerous",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA06580_00": {
+   "titleId": "CUSA06580_00",
+   "productId": "UP2070-CUSA06580_00-PURECHESSULTRAAA",
+   "nome": "Chess Ultra",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA05617_00": {
+   "titleId": "CUSA05617_00",
+   "productId": "UP3643-CUSA05617_00-SHADOWWARRIOR200",
+   "nome": "Shadow Warrior 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04733_00": {
+   "titleId": "CUSA04733_00",
+   "productId": "UP4133-CUSA04733_00-00000000THESURGE",
+   "nome": "The Surge",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04493_00": {
+   "titleId": "CUSA04493_00",
+   "productId": "UP1003-CUSA04493_00-PREYPS4FULLGAME1",
+   "nome": "Prey",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA06623_00": {
+   "titleId": "CUSA06623_00",
+   "productId": "UP2113-CUSA06623_00-OUTLAST200000000",
+   "nome": "Outlast 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA06549_00": {
+   "titleId": "CUSA06549_00",
+   "productId": "UP1018-CUSA06549_00-LEGOCITYUNDERCOV",
+   "nome": "LEGO® CITY Undercover",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04196_00": {
+   "titleId": "CUSA04196_00",
+   "productId": "UP0151-CUSA04196_00-RAINWORLD0000000",
+   "nome": "Rain World",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA05041_00": {
+   "titleId": "CUSA05041_00",
+   "productId": "UP2060-CUSA05041_00-VIKINGSWOLVESOFM",
+   "nome": "Vikings - Wolves of Midgard",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA02985_00": {
+   "titleId": "CUSA02985_00",
+   "productId": "UP1018-CUSA02985_00-LEGOWORLDS000001",
+   "nome": "LEGO® Worlds",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA02902_00": {
+   "titleId": "CUSA02902_00",
+   "productId": "UP0001-CUSA02902_00-GRWNCSANORMAL000",
+   "nome": "Tom Clancy's Ghost Recon Wildlands",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA07611_00": {
+   "titleId": "CUSA07611_00",
+   "productId": "UP9000-CUSA07611_00-MALICIOUSFUS0001",
+   "nome": "Malicious Fallen",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04220_00": {
+   "titleId": "CUSA04220_00",
+   "productId": "UP4363-CUSA04220_00-SNIPERELITE40000",
+   "nome": "Sniper Elite 4",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA07113_00": {
+   "titleId": "CUSA07113_00",
+   "productId": "UP9000-CUSA07113_00-NIOH000000000000",
+   "nome": "Nioh",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA03694_00": {
+   "titleId": "CUSA03694_00",
+   "productId": "UP9000-CUSA03694_00-GRAVITYRUSH20000",
+   "nome": "Gravity Rush™ 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA03627_00": {
+   "titleId": "CUSA03627_00",
+   "productId": "UP9000-CUSA03627_00-LASTGUARDIANUS00",
+   "nome": "The Last Guardian",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA05323_00": {
+   "titleId": "CUSA05323_00",
+   "productId": "UP0001-CUSA05323_00-WEREWOLVSWTHIN01",
+   "nome": "Werewolves Within™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA05489_00": {
+   "titleId": "CUSA05489_00",
+   "productId": "UP0001-CUSA05489_00-STEEPSCEA0000000",
+   "nome": "STEEP",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA02134_00": {
+   "titleId": "CUSA02134_00",
+   "productId": "UP0115-CUSA02134_00-KFGAME0000000001",
+   "nome": "Killing Floor 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA05008_00": {
+   "titleId": "CUSA05008_00",
+   "productId": "UP0001-CUSA05008_00-ACLEGACYHD000000",
+   "nome": "Assassin’s Creed® The Ezio Collection",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04459_00": {
+   "titleId": "CUSA04459_00",
+   "productId": "UP0001-CUSA04459_00-WD2FULLGAME00000",
+   "nome": "Watch Dogs 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA03642_00": {
+   "titleId": "CUSA03642_00",
+   "productId": "UP1003-CUSA03642_00-DISHONORED2NAMER",
+   "nome": "Dishonored 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04729_00": {
+   "titleId": "CUSA04729_00",
+   "productId": "UP0283-CUSA04729_00-CARTOONNETWORKBR",
+   "nome": "Cartoon Network: Battle Crashers",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04900_00": {
+   "titleId": "CUSA04900_00",
+   "productId": "UP0001-CUSA04900_00-EAGLEFLIGHTGAME0",
+   "nome": "Eagle Flight",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA05794_00": {
+   "titleId": "CUSA05794_00",
+   "productId": "UP0082-CUSA05794_00-RISEOFTOMBRAIDER",
+   "nome": "Rise of the Tomb Raider: 20 Year Celebration",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA06168_00": {
+   "titleId": "CUSA06168_00",
+   "productId": "UP1578-CUSA06168_00-0000000000000001",
+   "nome": "Aragami",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04552_00": {
+   "titleId": "CUSA04552_00",
+   "productId": "UP1001-CUSA04552_00-XCOM200000000000",
+   "nome": "XCOM® 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04962_00": {
+   "titleId": "CUSA04962_00",
+   "productId": "UP4008-CUSA04962_00-MAHJONG000000000",
+   "nome": "Mahjong",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA01799_00": {
+   "titleId": "CUSA01799_00",
+   "productId": "UP0082-CUSA01799_00-DXMANKINDIVIDED0",
+   "nome": "Deus Ex: Mankind Divided",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04047_00": {
+   "titleId": "CUSA04047_00",
+   "productId": "UP4064-CUSA04047_00-WORMSWMD00000000",
+   "nome": "Worms W.M.D",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04193_00": {
+   "titleId": "CUSA04193_00",
+   "productId": "UP9000-CUSA04193_00-BOUNDGAMEUS00001",
+   "nome": "Bound",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA05186_00": {
+   "titleId": "CUSA05186_00",
+   "productId": "UP0999-CUSA05186_00-0TRICKYTOWERSPS4",
+   "nome": "Tricky Towers",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA02108_00": {
+   "titleId": "CUSA02108_00",
+   "productId": "UP0001-CUSA02108_00-RISKGAMEPS400004",
+   "nome": "Risk® Urban Assault",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA03481_00": {
+   "titleId": "CUSA03481_00",
+   "productId": "UP4415-CUSA03481_00-PRISONARCHITECT0",
+   "nome": "Prison Architect: PlayStation®4 Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA03803_00": {
+   "titleId": "CUSA03803_00",
+   "productId": "UP4133-CUSA03803_00-THETECHNOMANCER0",
+   "nome": "The Technomancer",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04198_00": {
+   "titleId": "CUSA04198_00",
+   "productId": "UP0001-CUSA04198_00-TRIALSBDGAME1234",
+   "nome": "Trials of The Blood Dragon",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA02871_00": {
+   "titleId": "CUSA02871_00",
+   "productId": "UP9000-CUSA02871_00-SHADOWOFBEAST0US",
+   "nome": "Shadow of the Beast",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA02085_00": {
+   "titleId": "CUSA02085_00",
+   "productId": "UP1003-CUSA02085_00-DOOMNORTHAMERICA",
+   "nome": "DOOM",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00341_00": {
+   "titleId": "CUSA00341_00",
+   "productId": "UP9000-CUSA00341_00-UNCHARTED0000000",
+   "nome": "UNCHARTED 4: A Thief’s End",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA04181_00": {
+   "titleId": "CUSA04181_00",
+   "productId": "UP9000-CUSA04181_00-ALIENATIONGAMEUS",
+   "nome": "Alienation™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA03008_00": {
+   "titleId": "CUSA03008_00",
+   "productId": "UP0001-CUSA03008_00-TRACKMANIA001000",
+   "nome": "Trackmania Turbo",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA01810_00": {
+   "titleId": "CUSA01810_00",
+   "productId": "UP0001-CUSA01810_00-THEDIVISION00001",
+   "nome": "Tom Clancy’s The Division™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA02799_00": {
+   "titleId": "CUSA02799_00",
+   "productId": "UP1063-CUSA02799_00-TWATHKREVIVAL100",
+   "nome": "The Witch and the Hundred Knight: Revival Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA03352_00": {
+   "titleId": "CUSA03352_00",
+   "productId": "UP0001-CUSA03352_00-PRIMALGAME000001",
+   "nome": "Far Cry® Primal",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA02346_00": {
+   "titleId": "CUSA02346_00",
+   "productId": "UP1082-CUSA02346_00-TRONESCAPEXXXXXX",
+   "nome": "TRON RUN/r",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA01349_00": {
+   "titleId": "CUSA01349_00",
+   "productId": "UP0001-CUSA01349_00-ACCHRONICLESEP03",
+   "nome": "Assassin's Creed Chronicles: Russia",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA03133_00": {
+   "titleId": "CUSA03133_00",
+   "productId": "UP0031-CUSA03133_00-GAME000000000000",
+   "nome": "Megadimension Neptunia VII",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA02107_00": {
+   "titleId": "CUSA02107_00",
+   "productId": "UP1018-CUSA02107_00-LEGOMARVELAVENGE",
+   "nome": "LEGO® Marvel's Avengers",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA01348_00": {
+   "titleId": "CUSA01348_00",
+   "productId": "UP0001-CUSA01348_00-ACCHRONICLESEP02",
+   "nome": "Assassin's Creed Chronicles: India",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA02381_00": {
+   "titleId": "CUSA02381_00",
+   "productId": "UP0224-CUSA02381_00-REBELGALAXY00000",
+   "nome": "Rebel Galaxy",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA02389_00": {
+   "titleId": "CUSA02389_00",
+   "productId": "UP0001-CUSA02389_00-ACVICTORYGAMEPS4",
+   "nome": "Assassin's Creed Syndicate",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA03182_00": {
+   "titleId": "CUSA03182_00",
+   "productId": "UP2060-CUSA03182_00-GRNDAGESMEDIEVAL",
+   "nome": "Grand Ages: Medieval",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA02629_00": {
+   "titleId": "CUSA02629_00",
+   "productId": "UP1063-CUSA02629_00-DISGAEA500000001",
+   "nome": "DISGAEA 5: ALLIANCE OF VENGEANCE",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA01607_00": {
+   "titleId": "CUSA01607_00",
+   "productId": "UP9000-CUSA01607_00-TEARAWAYUNFOLDED",
+   "nome": "Tearaway™ Unfolded",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA03083_00": {
+   "titleId": "CUSA03083_00",
+   "productId": "UP4491-CUSA03083_00-IAMBREAD00000001",
+   "nome": "I am Bread",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00359_00": {
+   "titleId": "CUSA00359_00",
+   "productId": "UP9000-CUSA00359_00-UNTILDAWN0000001",
+   "nome": "Until Dawn™ 2015",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA01886_00": {
+   "titleId": "CUSA01886_00",
+   "productId": "UP0001-CUSA01886_00-ZUNEXTPS4PORT001",
+   "nome": "ZOMBI",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA01513_00": {
+   "titleId": "CUSA01513_00",
+   "productId": "UP1018-CUSA01513_00-LEGOJW0000000001",
+   "nome": "LEGO® Jurassic World™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00132_00": {
+   "titleId": "CUSA00132_00",
+   "productId": "UP1003-CUSA00132_00-GAMECLIENT000000",
+   "nome": "The Elder Scrolls Online (PS4)",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA02421_00": {
+   "titleId": "CUSA02421_00",
+   "productId": "UP4139-CUSA02421_00-MAMA02GP40000003",
+   "nome": "Magicka 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA01540_00": {
+   "titleId": "CUSA01540_00",
+   "productId": "UP1003-CUSA01540_00-WOLFENSTEINBLOOD",
+   "nome": "Wolfenstein: The Old Blood",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA01915_00": {
+   "titleId": "CUSA01915_00",
+   "productId": "UP0031-CUSA01915_00-GAMEOMEGAQUINTET",
+   "nome": "Omega Quintet",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA01216_00": {
+   "titleId": "CUSA01216_00",
+   "productId": "UP2060-CUSA01216_00-00000000TROPICO5",
+   "nome": "Tropico 5",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00900_00": {
+   "titleId": "CUSA00900_00",
+   "productId": "UP9000-CUSA00900_00-BLOODBORNE000000",
+   "nome": "Bloodborne™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA01632_00": {
+   "titleId": "CUSA01632_00",
+   "productId": "UP4108-CUSA01632_00-DW8EMPBOOT000001",
+   "nome": "DYNASTY WARRIORS 8 Empires",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA01627_00": {
+   "titleId": "CUSA01627_00",
+   "productId": "UP4108-CUSA01627_00-DOA5LR0000000000",
+   "nome": "DEAD OR ALIVE 5 Last Round",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00368_00": {
+   "titleId": "CUSA00368_00",
+   "productId": "UP3643-CUSA00368_00-HOTLINEMIAMI2000",
+   "nome": "Hotline Miami 2: Wrong Number",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00496_00": {
+   "titleId": "CUSA00496_00",
+   "productId": "UP0001-CUSA00496_00-FC4GAMEPS4000001",
+   "nome": "Far Cry® 4",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA01225_00": {
+   "titleId": "CUSA01225_00",
+   "productId": "UP0001-CUSA01225_00-RABBIDSINVASION1",
+   "nome": "Rabbids® Invasion",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00663_00": {
+   "titleId": "CUSA00663_00",
+   "productId": "UP0001-CUSA00663_00-AC4GAMEPS4000001",
+   "nome": "Assassin's Creed Unity",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00580_00": {
+   "titleId": "CUSA00580_00",
+   "productId": "UP1018-CUSA00580_00-LEGOBATMANTHREE0",
+   "nome": "LEGO® Batman™ 3: Beyond Gotham",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00740_00": {
+   "titleId": "CUSA00740_00",
+   "productId": "UP4040-CUSA00740_00-TERRARIA00000001",
+   "nome": "Terraria – PlayStation®4 Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00575_00": {
+   "titleId": "CUSA00575_00",
+   "productId": "UP9000-CUSA00575_00-FIRSTLIGHTSHIP00",
+   "nome": "inFAMOUS First Light",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA01037_00": {
+   "titleId": "CUSA01037_00",
+   "productId": "UP4491-CUSA01037_00-SURGEONSIM000001",
+   "nome": "Surgeon Simulator: A&E Anniversary Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00486_00": {
+   "titleId": "CUSA00486_00",
+   "productId": "UP3643-CUSA00486_00-HOTLINEMIAMIPS40",
+   "nome": "Hotline Miami",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00328_00": {
+   "titleId": "CUSA00328_00",
+   "productId": "UP2070-CUSA00328_00-UPUREPOOL0000001",
+   "nome": "Pure Pool",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00571_00": {
+   "titleId": "CUSA00571_00",
+   "productId": "UP9000-CUSA00571_00-ETWPS40000000000",
+   "nome": "Entwined™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00329_00": {
+   "titleId": "CUSA00329_00",
+   "productId": "UP4134-CUSA00329_00-ONNTGAME00000001",
+   "nome": "Oddworld: New 'n' Tasty",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00478_00": {
+   "titleId": "CUSA00478_00",
+   "productId": "UP0001-CUSA00478_00-VALIANTHEARTS001",
+   "nome": "Valiant Hearts: The Great War™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00021_00": {
+   "titleId": "CUSA00021_00",
+   "productId": "UP0001-CUSA00021_00-WATCHDOGS0000000",
+   "nome": "Watch Dogs™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00314_00": {
+   "titleId": "CUSA00314_00",
+   "productId": "UP1003-CUSA00314_00-WOLFENSTEIN00001",
+   "nome": "Wolfenstein: The New Order",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00339_00": {
+   "titleId": "CUSA00339_00",
+   "productId": "UP0001-CUSA00339_00-CHILDOFLIGHT0001",
+   "nome": "Child of Light™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00304_00": {
+   "titleId": "CUSA00304_00",
+   "productId": "UP0001-CUSA00304_00-TRIALSFUSION0001",
+   "nome": "Trials Fusion™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00348_00": {
+   "titleId": "CUSA00348_00",
+   "productId": "UP1018-CUSA00348_00-LEGOHOBBIT000000",
+   "nome": "LEGO® The Hobbit™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00252_00": {
+   "titleId": "CUSA00252_00",
+   "productId": "UP0082-CUSA00252_00-B000000000000261",
+   "nome": "Thief",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00416_00": {
+   "titleId": "CUSA00416_00",
+   "productId": "UP0001-CUSA00416_00-ACBFDLCSPSA00001",
+   "nome": "Assassin's Creed® Freedom Cry",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00069_00": {
+   "titleId": "CUSA00069_00",
+   "productId": "UP0001-CUSA00069_00-RAYMANLEGENDS001",
+   "nome": "Rayman® Legends",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00084_00": {
+   "titleId": "CUSA00084_00",
+   "productId": "UP1018-CUSA00084_00-LEGOMOVIE0000000",
+   "nome": "The LEGO® Movie Videogame",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00107_00": {
+   "titleId": "CUSA00107_00",
+   "productId": "UP0082-CUSA00107_00-000000TOMBRAIDER",
+   "nome": "Tomb Raider: Definitive Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00038_00": {
+   "titleId": "CUSA00038_00",
+   "productId": "UP9000-CUSA00038_00-RESOGUN000000002",
+   "nome": "RESOGUN™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00010_00": {
+   "titleId": "CUSA00010_00",
+   "productId": "UP0001-CUSA00010_00-AC4GAMEPS4000001",
+   "nome": "Assassin’s Creed® IV Black Flag™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00190_00": {
+   "titleId": "CUSA00190_00",
+   "productId": "UP9000-CUSA00190_00-KZ4RELEASE000041",
+   "nome": "Killzone Shadow Fall™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA00068_00": {
+   "titleId": "CUSA00068_00",
+   "productId": "UP9000-CUSA00068_00-KNACK00000000000",
+   "nome": "Knack™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA31556_00": {
+   "titleId": "PPSA31556_00",
+   "productId": "UP9000-PPSA31556_00-SCUS971990000000",
+   "nome": "Ratchet & Clank™",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA28003_00": {
+   "titleId": "PPSA28003_00",
+   "productId": "UP8489-PPSA28003_00-0082415705264156",
+   "nome": "Soul Reaver 2",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA38292_00": {
+   "titleId": "PPSA38292_00",
+   "productId": "EP4062-PPSA38292_00-METRO2033R0PS5WW",
+   "nome": "METRO 2033 Redux",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA38240_00": {
+   "titleId": "PPSA38240_00",
+   "productId": "EP4062-PPSA38240_00-METROLLR000PS5WW",
+   "nome": "METRO Last Light Redux",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA40653_00": {
+   "titleId": "PPSA40653_00",
+   "productId": "EP4062-PPSA40653_00-METRORDXGEN9BDLE",
+   "nome": "METRO Redux",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA38465_00": {
+   "titleId": "PPSA38465_00",
+   "productId": "UP0102-PPSA38465_00-CLASSICDINO20001",
+   "nome": "DINO CRISIS 2",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA38464_00": {
+   "titleId": "PPSA38464_00",
+   "productId": "UP0102-PPSA38464_00-CLASSICMXCM00001",
+   "nome": "Mega Man X: Command Mission",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA38272_00": {
+   "titleId": "PPSA38272_00",
+   "productId": "UP0102-PPSA38272_00-CLASSICONIMUSHA0",
+   "nome": "Onimusha: Dawn of Dreams",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA14421_00": {
+   "titleId": "PPSA14421_00",
+   "productId": "UP1082-PPSA14421_00-0097187703990152",
+   "nome": "Disney's Atlantis: The Lost Empire",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA31935_00": {
+   "titleId": "PPSA31935_00",
+   "productId": "UP1018-PPSA31935_00-PS2EMU00PSIOPSMC",
+   "nome": "Psi-Ops: The Mindgate Conspiracy",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA34548_00": {
+   "titleId": "PPSA34548_00",
+   "productId": "JP0106-PPSA34548_00-GITAROOMAN000000",
+   "nome": "Gitaroo-Man",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA32510_00": {
+   "titleId": "PPSA32510_00",
+   "productId": "UP0700-PPSA32510_00-SLUS004050000000",
+   "nome": "TIME CRISIS PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA23536_00": {
+   "titleId": "PPSA23536_00",
+   "productId": "UP9000-PPSA23536_00-SLUS212920000000",
+   "nome": "Wild Arms™ 4",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA31371_00": {
+   "titleId": "PPSA31371_00",
+   "productId": "UP0700-PPSA31371_00-ULUS101390000000",
+   "nome": "TEKKEN DARK RESURRECTION PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA14383_00": {
+   "titleId": "PPSA14383_00",
+   "productId": "UP1082-PPSA14383_00-0768590071520415",
+   "nome": "Disney•Pixar Wall-E",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA31372_00": {
+   "titleId": "PPSA31372_00",
+   "productId": "UP0700-PPSA31372_00-SCUS943000000000",
+   "nome": "RIDGE RACER PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA31911_00": {
+   "titleId": "PPSA31911_00",
+   "productId": "UP0700-PPSA31911_00-SLUS212160000000",
+   "nome": "SOULCALIBUR III PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA27718_00": {
+   "titleId": "PPSA27718_00",
+   "productId": "UP8489-PPSA27718_00-0618689374962365",
+   "nome": "Tomb Raider: Anniversary PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA31291_00": {
+   "titleId": "PPSA31291_00",
+   "productId": "UP0700-PPSA31291_00-TEKKEN3000000000",
+   "nome": "TEKKEN 3 PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA26226_00": {
+   "titleId": "PPSA26226_00",
+   "productId": "UP8489-PPSA26226_00-0299040093699655",
+   "nome": "Legacy of Kain: Defiance PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07813_00": {
+   "titleId": "PPSA07813_00",
+   "productId": "UP0102-PPSA07813_00-CLASSICRE2000001",
+   "nome": "Resident Evil 2",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07815_00": {
+   "titleId": "PPSA07815_00",
+   "productId": "UP0102-PPSA07815_00-CLASSICRE3000001",
+   "nome": "Resident Evil 3 Nemesis",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07309_00": {
+   "titleId": "PPSA07309_00",
+   "productId": "UP4064-PPSA07309_00-SLUS008880000000",
+   "nome": "Worms Armageddon [PS1 Emulation]",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07307_00": {
+   "titleId": "PPSA07307_00",
+   "productId": "UP4064-PPSA07307_00-SLUS003360000000",
+   "nome": "Worms [PS1 Emulation]",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07311_00": {
+   "titleId": "PPSA07311_00",
+   "productId": "UP4064-PPSA07311_00-SLUS014480000000",
+   "nome": "Worms World Party [PS1 Emulation]",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA27839_00": {
+   "titleId": "PPSA27839_00",
+   "productId": "UP9000-PPSA27839_00-0000000000000000",
+   "nome": "Twisted Metal™ 4",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA27837_00": {
+   "titleId": "PPSA27837_00",
+   "productId": "UP9000-PPSA27837_00-0000000000000000",
+   "nome": "Twisted Metal™ III",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA27664_00": {
+   "titleId": "PPSA27664_00",
+   "productId": "UP8490-PPSA27664_00-0241577075525214",
+   "nome": "Deus Ex: The Conspiracy PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA17121_00": {
+   "titleId": "PPSA17121_00",
+   "productId": "UP0922-PPSA17121_00-SCUS946020000000",
+   "nome": "Myst (PS1)",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA17122_00": {
+   "titleId": "PPSA17122_00",
+   "productId": "UP0922-PPSA17122_00-SLUS005350000000",
+   "nome": "Riven (PS1)",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA27019_00": {
+   "titleId": "PPSA27019_00",
+   "productId": "UP6261-PPSA27019_00-0679710665118767",
+   "nome": "Battle Engine Aquila",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA24515_00": {
+   "titleId": "PPSA24515_00",
+   "productId": "EP4389-PPSA24515_00-EMUPS1ALONEDARK2",
+   "nome": "Alone in the Dark 2 (1996)",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA23796_00": {
+   "titleId": "PPSA23796_00",
+   "productId": "UP9000-PPSA23796_00-SCUS971970000000",
+   "nome": "War of the Monsters",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA08001_00": {
+   "titleId": "PPSA08001_00",
+   "productId": "UP1023-PPSA08001_00-5286966747473913",
+   "nome": "Harvest Moon: Back to Nature",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA26698_00": {
+   "titleId": "PPSA26698_00",
+   "productId": "UP0182-PPSA26698_00-RCT3COMPLETE0001",
+   "nome": "RollerCoaster Tycoon 3 Complete Edition",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA21240_00": {
+   "titleId": "PPSA21240_00",
+   "productId": "UP0506-PPSA21240_00-ARMOREDCORE00000",
+   "nome": "ARMORED CORE",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA21312_00": {
+   "titleId": "PPSA21312_00",
+   "productId": "UP0506-PPSA21312_00-ARMOREDCOREMOA00",
+   "nome": "ARMORED CORE MASTER OF ARENA",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA21308_00": {
+   "titleId": "PPSA21308_00",
+   "productId": "UP0506-PPSA21308_00-ARMOREDCOREPP000",
+   "nome": "ARMORED CORE PROJECT PHANTASMA",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA14378_00": {
+   "titleId": "PPSA14378_00",
+   "productId": "UP1082-PPSA14378_00-0193908117006605",
+   "nome": "Disney•Pixar Up",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA14390_00": {
+   "titleId": "PPSA14390_00",
+   "productId": "UP1082-PPSA14390_00-0215165814942140",
+   "nome": "Herc's Adventures",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07364_00": {
+   "titleId": "PPSA07364_00",
+   "productId": "UP1082-PPSA07364_00-6500186936636096",
+   "nome": "STAR WARS Demolition",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA11163_00": {
+   "titleId": "PPSA11163_00",
+   "productId": "UP9000-PPSA11163_00-UCES003020000000",
+   "nome": "Ape Academy 2",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA06319_00": {
+   "titleId": "PPSA06319_00",
+   "productId": "UP9000-PPSA06319_00-SCUS944230000000",
+   "nome": "Ape Escape",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07123_00": {
+   "titleId": "PPSA07123_00",
+   "productId": "UP9000-PPSA07123_00-UCUS986190000000",
+   "nome": "Ape Escape Academy",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA11127_00": {
+   "titleId": "PPSA11127_00",
+   "productId": "UP9000-PPSA11127_00-UCUS986090000000",
+   "nome": "Ape Escape: On the Loose",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA11137_00": {
+   "titleId": "PPSA11137_00",
+   "productId": "UP9000-PPSA11137_00-ULUS101240000000",
+   "nome": "Blade Dancer: Lineage of Light",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA06795_00": {
+   "titleId": "PPSA06795_00",
+   "productId": "UP9000-PPSA06795_00-NPUG801350000000",
+   "nome": "echochrome",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07546_00": {
+   "titleId": "PPSA07546_00",
+   "productId": "UP9000-PPSA07546_00-NPUG803030000000",
+   "nome": "echoshift",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA13496_00": {
+   "titleId": "PPSA13496_00",
+   "productId": "UP9000-PPSA13496_00-NPUG803210000000",
+   "nome": "Gravity Crash Portable",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA06346_00": {
+   "titleId": "PPSA06346_00",
+   "productId": "UP9000-PPSA06346_00-SCUS941880000000",
+   "nome": "Hot Shots Golf",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA06699_00": {
+   "titleId": "PPSA06699_00",
+   "productId": "UP9000-PPSA06699_00-SCUS944760000000",
+   "nome": "Hot Shots Golf 2",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA06355_00": {
+   "titleId": "PPSA06355_00",
+   "productId": "UP9000-PPSA06355_00-SCUS941810000000",
+   "nome": "I.Q Intelligent Qube",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA16535_00": {
+   "titleId": "PPSA16535_00",
+   "productId": "UP9000-PPSA16535_00-SCUS943090000000",
+   "nome": "Jet Moto",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA06358_00": {
+   "titleId": "PPSA06358_00",
+   "productId": "UP9000-PPSA06358_00-SCUS941030000000",
+   "nome": "Jumping Flash!",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA11141_00": {
+   "titleId": "PPSA11141_00",
+   "productId": "UP9000-PPSA11141_00-UCUS986460000000",
+   "nome": "Killzone: Liberation",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07536_00": {
+   "titleId": "PPSA07536_00",
+   "productId": "UP9000-PPSA07536_00-UCUS986230000000",
+   "nome": "Kingdom of Paradise",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA06352_00": {
+   "titleId": "PPSA06352_00",
+   "productId": "UP9000-PPSA06352_00-SCES020090000000",
+   "nome": "Kurushi™ Final: Mental Blocks",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA06791_00": {
+   "titleId": "PPSA06791_00",
+   "productId": "UP9000-PPSA06791_00-NPUG803180000000",
+   "nome": "LocoRoco Midnight Carnival",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07550_00": {
+   "titleId": "PPSA07550_00",
+   "productId": "UP9000-PPSA07550_00-UCUS986200000000",
+   "nome": "MediEvil Resurrection™",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07556_00": {
+   "titleId": "PPSA07556_00",
+   "productId": "UP9000-PPSA07556_00-NPUG804600000000",
+   "nome": "No Heroes Allowed!",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07588_00": {
+   "titleId": "PPSA07588_00",
+   "productId": "UP9000-PPSA07588_00-0000000000000000",
+   "nome": "Pinball Heroes",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA10609_00": {
+   "titleId": "PPSA10609_00",
+   "productId": "UP9000-PPSA10609_00-UCUS986400000000",
+   "nome": "Pursuit Force",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA08696_00": {
+   "titleId": "PPSA08696_00",
+   "productId": "UP9000-PPSA08696_00-UCUS987030000000",
+   "nome": "Pursuit Force: Extreme Justice",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA06322_00": {
+   "titleId": "PPSA06322_00",
+   "productId": "UP9000-PPSA06322_00-SCUS942400000000",
+   "nome": "Syphon Filter",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA06695_00": {
+   "titleId": "PPSA06695_00",
+   "productId": "UP9000-PPSA06695_00-SCUS944510000000",
+   "nome": "Syphon Filter 2",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA09693_00": {
+   "titleId": "PPSA09693_00",
+   "productId": "UP9000-PPSA09693_00-SCUS946400000000",
+   "nome": "Syphon Filter 3",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA06785_00": {
+   "titleId": "PPSA06785_00",
+   "productId": "UP9000-PPSA06785_00-UCUS986410000000",
+   "nome": "Syphon Filter: Dark Mirror",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA06782_00": {
+   "titleId": "PPSA06782_00",
+   "productId": "UP9000-PPSA06782_00-UCUS986060000000",
+   "nome": "Syphon Filter: Logan's Shadow",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA06702_00": {
+   "titleId": "PPSA06702_00",
+   "productId": "UP9000-PPSA06702_00-SCUS944910000000",
+   "nome": "The Legend of Dragoon",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA16427_00": {
+   "titleId": "PPSA16427_00",
+   "productId": "UP9000-PPSA16427_00-SCUS943040000000",
+   "nome": "Twisted Metal",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA16429_00": {
+   "titleId": "PPSA16429_00",
+   "productId": "UP9000-PPSA16429_00-SCUS943060000000",
+   "nome": "Twisted Metal 2",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA06349_00": {
+   "titleId": "PPSA06349_00",
+   "productId": "UP9000-PPSA06349_00-SCUS946080000000",
+   "nome": "Wild Arms",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA08698_00": {
+   "titleId": "PPSA08698_00",
+   "productId": "UP9000-PPSA08698_00-SCUS944840000000",
+   "nome": "Wild Arms 2",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA23797_00": {
+   "titleId": "PPSA23797_00",
+   "productId": "UP9000-PPSA23797_00-SLUS204630000000",
+   "nome": "Dropship: United Peace Force",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA14322_00": {
+   "titleId": "PPSA14322_00",
+   "productId": "UP9000-PPSA14322_00-UCUS987510000000",
+   "nome": "Patapon 3",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA14388_00": {
+   "titleId": "PPSA14388_00",
+   "productId": "UP1082-PPSA14388_00-0064394372965033",
+   "nome": "Indiana Jones and the Staff of Kings",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA19048_00": {
+   "titleId": "PPSA19048_00",
+   "productId": "UP9000-PPSA19048_00-SCUS945640000000",
+   "nome": "MediEvil II",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA23221_00": {
+   "titleId": "PPSA23221_00",
+   "productId": "JP0700-PPSA23221_00-MAINGAME00000000",
+   "nome": "FREEDOM WARS Remastered PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA20928_00": {
+   "titleId": "PPSA20928_00",
+   "productId": "UP9000-PPSA20928_00-SCUS971240000000",
+   "nome": "Jak and Daxter™: The Precursor Legacy",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA22287_00": {
+   "titleId": "PPSA22287_00",
+   "productId": "UP9000-PPSA22287_00-SCUS973160000000",
+   "nome": "Sly 2: Band of Thieves™",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA22288_00": {
+   "titleId": "PPSA22288_00",
+   "productId": "UP9000-PPSA22288_00-SCUS974640000000",
+   "nome": "Sly 3: Honor Among Thieves™",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07811_00": {
+   "titleId": "PPSA07811_00",
+   "productId": "UP0102-PPSA07811_00-CLASSICREDC00001",
+   "nome": "Resident Evil Director’s Cut",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA24268_00": {
+   "titleId": "PPSA24268_00",
+   "productId": "UP8489-PPSA24268_00-0200966777747783",
+   "nome": "Blood Omen 2: Legacy of Kain",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA24270_00": {
+   "titleId": "PPSA24270_00",
+   "productId": "UP8489-PPSA24270_00-0499283180274839",
+   "nome": "Blood Omen: Legacy of Kain",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA25646_00": {
+   "titleId": "PPSA25646_00",
+   "productId": "UP7818-PPSA25646_00-0489727546626150",
+   "nome": "Tetris® Forever",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07831_00": {
+   "titleId": "PPSA07831_00",
+   "productId": "UP0102-PPSA07831_00-CLASSICDINO00001",
+   "nome": "Dino Crisis",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA22947_00": {
+   "titleId": "PPSA22947_00",
+   "productId": "UP9000-PPSA22947_00-SCUS973550000000",
+   "nome": "Siren",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA22948_00": {
+   "titleId": "PPSA22948_00",
+   "productId": "UP9000-PPSA22948_00-SLUS203750000000",
+   "nome": "Mister Mosquito",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA14319_00": {
+   "titleId": "PPSA14319_00",
+   "productId": "UP9000-PPSA14319_00-UCUS986970000000",
+   "nome": "Secret Agent Clank",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA23535_00": {
+   "titleId": "PPSA23535_00",
+   "productId": "UP9000-PPSA23535_00-SLUS203840000000",
+   "nome": "SkyGunner",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA23799_00": {
+   "titleId": "PPSA23799_00",
+   "productId": "EP4062-PPSA23799_00-TIMESPLITTERSONE",
+   "nome": "TimeSplitters",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA23801_00": {
+   "titleId": "PPSA23801_00",
+   "productId": "EP4062-PPSA23801_00-TIMESPLITTERSTWO",
+   "nome": "TimeSplitters 2",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA23847_00": {
+   "titleId": "PPSA23847_00",
+   "productId": "EP4062-PPSA23847_00-TIMESPLITTERS3FP",
+   "nome": "TimeSplitters: Future Perfect",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA13995_00": {
+   "titleId": "PPSA13995_00",
+   "productId": "UP9000-PPSA13995_00-UCUS987000000000",
+   "nome": "Jeanne d'Arc",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA14431_00": {
+   "titleId": "PPSA14431_00",
+   "productId": "UP9000-PPSA14431_00-UCUS986330000000",
+   "nome": "Ratchet & Clank: Size Matters",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA23124_00": {
+   "titleId": "PPSA23124_00",
+   "productId": "UP4389-PPSA23124_00-EMUPS2SUMMONER00",
+   "nome": "Summoner PS2 Emulation (2000)",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA09695_00": {
+   "titleId": "PPSA09695_00",
+   "productId": "UP9000-PPSA09695_00-NPUG803290000000",
+   "nome": "Daxter",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA21974_00": {
+   "titleId": "PPSA21974_00",
+   "productId": "UP9000-PPSA21974_00-SLUS209930000000",
+   "nome": "Ghosthunter",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA14300_00": {
+   "titleId": "PPSA14300_00",
+   "productId": "UP1082-PPSA14300_00-0804842924824650",
+   "nome": "LEGO Star Wars II: The Original Trilogy",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07921_00": {
+   "titleId": "PPSA07921_00",
+   "productId": "UP4134-PPSA07921_00-2212383801625379",
+   "nome": "Oddworld: Abe's Exoddus (PS1 Emulation)",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07919_00": {
+   "titleId": "PPSA07919_00",
+   "productId": "UP4134-PPSA07919_00-1473768658870460",
+   "nome": "Oddworld: Abe's Oddysee (PS1 Emulation)",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA21300_00": {
+   "titleId": "PPSA21300_00",
+   "productId": "UP9000-PPSA21300_00-SCUS971980000000",
+   "nome": "Sly Cooper™ and the Thievius Raccoonus",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA22453_00": {
+   "titleId": "PPSA22453_00",
+   "productId": "UP8489-PPSA22453_00-0217126708396262",
+   "nome": "Tomb Raider: Legend",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA21985_00": {
+   "titleId": "PPSA21985_00",
+   "productId": "UP1082-PPSA21985_00-0384550355606536",
+   "nome": "STAR WARS The Clone Wars",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA14435_00": {
+   "titleId": "PPSA14435_00",
+   "productId": "UP9000-PPSA14435_00-SCUS945080000000",
+   "nome": "2Xtreme",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA15806_00": {
+   "titleId": "PPSA15806_00",
+   "productId": "UP9000-PPSA15806_00-SLUS005440000000",
+   "nome": "G-Police",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA16239_00": {
+   "titleId": "PPSA16239_00",
+   "productId": "UP4064-PPSA16239_00-0865341241660737",
+   "nome": "Worms Pinball [PS1 Emulation]",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA18070_00": {
+   "titleId": "PPSA18070_00",
+   "productId": "UP4389-PPSA18070_00-AITDNEWNIGHTMARE",
+   "nome": "Alone in the Dark: The New Nightmare (2001)",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA15811_00": {
+   "titleId": "PPSA15811_00",
+   "productId": "UP9000-PPSA15811_00-SCUS942270000000",
+   "nome": "MediEvil",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07366_00": {
+   "titleId": "PPSA07366_00",
+   "productId": "UP1082-PPSA07366_00-5997104624035590",
+   "nome": "STAR WARS Rebel Assault II - The Hidden Empire",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA18836_00": {
+   "titleId": "PPSA18836_00",
+   "productId": "UP9000-PPSA18836_00-SCUS943560000000",
+   "nome": "Cool Boarders",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07715_00": {
+   "titleId": "PPSA07715_00",
+   "productId": "UP0700-PPSA07715_00-GODEATERBURST000",
+   "nome": "GODS EATER BURST PS4® & PS5®",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA14325_00": {
+   "titleId": "PPSA14325_00",
+   "productId": "UP9000-PPSA14325_00-NPUG803300000000",
+   "nome": "Jak and Daxter: The Lost Frontier",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA17995_00": {
+   "titleId": "PPSA17995_00",
+   "productId": "UP9000-PPSA17995_00-SCES010450000000",
+   "nome": "Jet Moto 2",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA06788_00": {
+   "titleId": "PPSA06788_00",
+   "productId": "UP9000-PPSA06788_00-UCUS986680000000",
+   "nome": "Resistance: Retribution",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA14448_00": {
+   "titleId": "PPSA14448_00",
+   "productId": "UP9000-PPSA14448_00-SCUS943080000000",
+   "nome": "Rally Cross",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07336_00": {
+   "titleId": "PPSA07336_00",
+   "productId": "UP1082-PPSA07336_00-6684300313937060",
+   "nome": "STAR WARS Episode I - The Phantom Menace",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA14358_00": {
+   "titleId": "PPSA14358_00",
+   "productId": "UP1082-PPSA14358_00-0724668029168071",
+   "nome": "Thrillville",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA14360_00": {
+   "titleId": "PPSA14360_00",
+   "productId": "UP1082-PPSA14360_00-0645898243839752",
+   "nome": "Thrillville: Off the Rails",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA43159_00": {
+   "titleId": "CUSA43159_00",
+   "productId": "UP8745-CUSA43159_00-0291383562913011",
+   "nome": "Grandia",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07707_00": {
+   "titleId": "PPSA07707_00",
+   "productId": "UP0700-PPSA07707_00-TEKKEN6000000000",
+   "nome": "Tekken 6  PS4® & PS5®",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA33244_00": {
+   "titleId": "CUSA33244_00",
+   "productId": "UP4064-CUSA33244_00-SLUS003360000000",
+   "nome": "Worms [PS1 Emulation]",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07699_00": {
+   "titleId": "PPSA07699_00",
+   "productId": "UP0700-PPSA07699_00-SLUS007970000000",
+   "nome": "R4 RIDGE RACER TYPE 4® PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07695_00": {
+   "titleId": "PPSA07695_00",
+   "productId": "UP0700-PPSA07695_00-RIDGERACER200000",
+   "nome": "Ridge Racer 2 PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07135_00": {
+   "titleId": "PPSA07135_00",
+   "productId": "UP9000-PPSA07135_00-NPUG802210000000",
+   "nome": "Super Stardust Portable",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07719_00": {
+   "titleId": "PPSA07719_00",
+   "productId": "UP0700-PPSA07719_00-MRDRILLER0000000",
+   "nome": "Mr. Driller PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:PPSA07703_00": {
+   "titleId": "PPSA07703_00",
+   "productId": "UP0700-PPSA07703_00-TEKKEN2000000000",
+   "nome": "TEKKEN2 PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA33246_00": {
+   "titleId": "CUSA33246_00",
+   "productId": "UP4064-CUSA33246_00-SLUS008880000000",
+   "nome": "Worms Armageddon [PS1 Emulation]",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA33248_00": {
+   "titleId": "CUSA33248_00",
+   "productId": "UP4064-CUSA33248_00-SLUS014480000000",
+   "nome": "Worms World Party [PS1 Emulation]",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA08218_00": {
+   "titleId": "CUSA08218_00",
+   "productId": "UP3643-CUSA08218_00-0000000000000SSC",
+   "nome": "Serious Sam Collection",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA18659_00": {
+   "titleId": "CUSA18659_00",
+   "productId": "UP4291-CUSA18659_00-CRYSISREMASTERED",
+   "nome": "Crysis Remastered",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA16287_00": {
+   "titleId": "CUSA16287_00",
+   "productId": "UP1003-CUSA16287_00-DOOM64X199700000",
+   "nome": "DOOM 64",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA07321_00": {
+   "titleId": "CUSA07321_00",
+   "productId": "UP9000-CUSA07321_00-UCES011770000001",
+   "nome": "Patapon 2 Remastered",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA15594_00": {
+   "titleId": "CUSA15594_00",
+   "productId": "UP1003-CUSA15594_00-DOOM199300000000",
+   "nome": "DOOM (1993)",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA16286_00": {
+   "titleId": "CUSA16286_00",
+   "productId": "UP1003-CUSA16286_00-DOOM030000000000",
+   "nome": "DOOM 3",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA15595_00": {
+   "titleId": "CUSA15595_00",
+   "productId": "UP1003-CUSA15595_00-DOOMTWO199400000",
+   "nome": "DOOM II (Classic)",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA14355_00": {
+   "titleId": "CUSA14355_00",
+   "productId": "UP2038-CUSA14355_00-RTYPEDIMENSIONSA",
+   "nome": "R-Type Dimensions EX",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA11624_00": {
+   "titleId": "CUSA11624_00",
+   "productId": "UP0751-CUSA11624_00-LUMINESREMASTERE",
+   "nome": "LUMINES REMASTERED",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA08957_00": {
+   "titleId": "CUSA08957_00",
+   "productId": "UP4389-CUSA08957_00-THERAVENUS000001",
+   "nome": "The Raven Remastered",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA06091_00": {
+   "titleId": "CUSA06091_00",
+   "productId": "UP9000-CUSA06091_00-UCUS987310000001",
+   "nome": "LocoRoco™ 2 Remastered",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA07841_00": {
+   "titleId": "CUSA07841_00",
+   "productId": "UP9000-CUSA07841_00-SCUS973300000001",
+   "nome": "Jak 3",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA07840_00": {
+   "titleId": "CUSA07840_00",
+   "productId": "UP9000-CUSA07840_00-SCUS972650000001",
+   "nome": "Jak II",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA07842_00": {
+   "titleId": "CUSA07842_00",
+   "productId": "UP9000-CUSA07842_00-SCUS974290000001",
+   "nome": "Jak X: Combat Racing",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA07476_00": {
+   "titleId": "CUSA07476_00",
+   "productId": "UP4008-CUSA07476_00-OUTCAST000000000",
+   "nome": "Outcast - Second Contact",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA06171_00": {
+   "titleId": "CUSA06171_00",
+   "productId": "UP9000-CUSA06171_00-UCUS987110000001",
+   "nome": "Patapon™ Remastered",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA07389_00": {
+   "titleId": "CUSA07389_00",
+   "productId": "UP4389-CUSA07389_00-LOCKSQUESTUS0001",
+   "nome": "Lock's Quest",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA06090_00": {
+   "titleId": "CUSA06090_00",
+   "productId": "UP9000-CUSA06090_00-UCUS986620000001",
+   "nome": "LocoRoco™ Remastered",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA06000_00": {
+   "titleId": "CUSA06000_00",
+   "productId": "UP0576-CUSA06000_00-GAROUMOW00000001",
+   "nome": "GAROU: MARK OF THE WOLVES™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA06100_00": {
+   "titleId": "CUSA06100_00",
+   "productId": "UP0182-CUSA06100_00-FLASHBACK000VOL1",
+   "nome": "Atari Flashback Classics Vol. 1",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA06099_00": {
+   "titleId": "CUSA06099_00",
+   "productId": "UP0182-CUSA06099_00-FLASHBACK000VOL2",
+   "nome": "Atari Flashback Classics Vol. 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA04045_00": {
+   "titleId": "CUSA04045_00",
+   "productId": "UP1468-CUSA04045_00-0000000000000000",
+   "nome": "Mount & Blade: Warband",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA02193_00": {
+   "titleId": "CUSA02193_00",
+   "productId": "UP9000-CUSA02193_00-SCUS976100000001",
+   "nome": "Hot Shots® Tennis",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA04798_00": {
+   "titleId": "CUSA04798_00",
+   "productId": "UP1642-CUSA04798_00-SLUS211960000001",
+   "nome": "INDIGO PROPHECY",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA02194_00": {
+   "titleId": "CUSA02194_00",
+   "productId": "UP9000-CUSA02194_00-SCES508850000001",
+   "nome": "Ape Escape™ 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA01728_00": {
+   "titleId": "CUSA01728_00",
+   "productId": "UP9000-CUSA01728_00-SCUS971110000001",
+   "nome": "Dark Cloud™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA02035_00": {
+   "titleId": "CUSA02035_00",
+   "productId": "UP9000-CUSA02035_00-SCUS971420000001",
+   "nome": "Primal™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA02195_00": {
+   "titleId": "CUSA02195_00",
+   "productId": "UP9000-CUSA02195_00-SCUS974900000001",
+   "nome": "Rogue Galaxy™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA04169_00": {
+   "titleId": "CUSA04169_00",
+   "productId": "UP0576-CUSA04169_00-LASTBLADE20THEME",
+   "nome": "THE LAST BLADE 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA01725_00": {
+   "titleId": "CUSA01725_00",
+   "productId": "UP9000-CUSA01725_00-SCUS971320000001",
+   "nome": "Kinetica™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA02197_00": {
+   "titleId": "CUSA02197_00",
+   "productId": "UP9000-CUSA02197_00-SCUS972030000001",
+   "nome": "Wild Arms™ 3",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA02199_00": {
+   "titleId": "CUSA02199_00",
+   "productId": "UP9000-CUSA02199_00-SCUS971290000001",
+   "nome": "OKAGE: Shadow King",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA01730_00": {
+   "titleId": "CUSA01730_00",
+   "productId": "UP9000-CUSA01730_00-SCUS974160000001",
+   "nome": "Rise of the Kasai™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA02533_00": {
+   "titleId": "CUSA02533_00",
+   "productId": "UP9000-CUSA02533_00-HRPS400000000001",
+   "nome": "Heavy Rain",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA03443_00": {
+   "titleId": "CUSA03443_00",
+   "productId": "UP2005-CUSA03443_00-RAINBOWMOON00001",
+   "nome": "Rainbow Moon",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA01130_00": {
+   "titleId": "CUSA01130_00",
+   "productId": "UP9000-CUSA01130_00-GRAVITYRUSHHD000",
+   "nome": "Gravity Rush™ Remastered",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA02037_00": {
+   "titleId": "CUSA02037_00",
+   "productId": "UP9000-CUSA02037_00-SCUS972130000001",
+   "nome": "Dark Cloud™ 2",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA03472_00": {
+   "titleId": "CUSA03472_00",
+   "productId": "UP1082-CUSA03472_00-SLUS204200000001",
+   "nome": "STAR WARS: Bounty Hunter (Classic, 2002)",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA03473_00": {
+   "titleId": "CUSA03473_00",
+   "productId": "UP1082-CUSA03473_00-SLUS202930000001",
+   "nome": "STAR WARS: Jedi Starfighter",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA03474_00": {
+   "titleId": "CUSA03474_00",
+   "productId": "UP1082-CUSA03474_00-SLUS202680000001",
+   "nome": "Star Wars™: Racer Revenge™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA02205_00": {
+   "titleId": "CUSA02205_00",
+   "productId": "UP9000-CUSA02205_00-SCUS972310000001",
+   "nome": "Arc The Lad: Twilight of the Spirits™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA01555_00": {
+   "titleId": "CUSA01555_00",
+   "productId": "UP9000-CUSA01555_00-SCUS971670000001",
+   "nome": "PaRappa The Rapper 2™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA01724_00": {
+   "titleId": "CUSA01724_00",
+   "productId": "UP9000-CUSA01724_00-SCUS971050000001",
+   "nome": "FantaVision™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA01729_00": {
+   "titleId": "CUSA01729_00",
+   "productId": "UP9000-CUSA01729_00-SCUS971400000001",
+   "nome": "The Mark of Kri™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA00495_00": {
+   "titleId": "CUSA00495_00",
+   "productId": "UP9000-CUSA00495_00-GBEYONDTWO000001",
+   "nome": "BEYOND: Two Souls™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA02320_00": {
+   "titleId": "CUSA02320_00",
+   "productId": "UP9000-CUSA02320_00-UNCHARTEDTRILOGY",
+   "nome": "UNCHARTED™ The Nathan Drake Collection",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA02218_00": {
+   "titleId": "CUSA02218_00",
+   "productId": "UP1003-CUSA02218_00-DISHONOREDGAMENA",
+   "nome": "Dishonored® Definitive Edition",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA01623_00": {
+   "titleId": "CUSA01623_00",
+   "productId": "UP9000-CUSA01623_00-0000GODOFWAR3PS4",
+   "nome": "God of War III Remastered",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA00553_00": {
+   "titleId": "CUSA00553_00",
+   "productId": "UP9000-CUSA00553_00-THELASTOFUS00000",
+   "nome": "The Last of Us: Left Behind Stand Alone",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA01280_00": {
+   "titleId": "CUSA01280_00",
+   "productId": "UP2135-CUSA01280_00-QBERTREBOOTEDPS4",
+   "nome": "Q*Bert: Rebooted",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA00552_00": {
+   "titleId": "CUSA00552_00",
+   "productId": "UP9000-CUSA00552_00-THELASTOFUS00000",
+   "nome": "The Last Of Us™ Remastered",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "classicos:CUSA00057_00": {
+   "titleId": "CUSA00057_00",
+   "productId": "UP0102-CUSA00057_00-STRUSHG4TRIAL001",
+   "nome": "STRIDER",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "classicos",
+   "rotuloLoja": "Premium",
+   "desde": "2026-12-19"
+  },
+  "mensal:CUSA40994_00": {
+   "titleId": "CUSA40994_00",
+   "productId": "UP1192-CUSA40994_00-AMNESIATHEBUNKER",
+   "nome": "Amnesia: The Bunker",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "mensal",
+   "rotuloLoja": "Essential",
+   "desde": "2026-12-19"
+  },
+  "mensal:PPSA08587_00": {
+   "titleId": "PPSA08587_00",
+   "productId": "UP0700-PPSA08587_00-DRAGONBALLXV2002",
+   "nome": "DRAGON BALL XENOVERSE 2 PS4 & PS5",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "mensal",
+   "rotuloLoja": "Essential",
+   "desde": "2026-12-19"
+  },
+  "mensal:PPSA18010_00": {
+   "titleId": "PPSA18010_00",
+   "productId": "UP0002-PPSA18010_00-TH34RSTNDBUNDL01",
+   "nome": "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "mensal",
+   "rotuloLoja": "Essential",
+   "desde": "2026-12-19"
+  }
+ }
+}
