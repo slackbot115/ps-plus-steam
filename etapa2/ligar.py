@@ -6,6 +6,7 @@ from rapidfuzz import fuzz
 
 EDICOES = r"(standard|deluxe|digital|definitive|complete|gold|ultimate|enhanced|anniversary|game of the year|goty|director'?s cut|cross-gen|console|remastered collection|legacy|special|premium)"
 RUIDO = [
+    r"\((ps1|ps2|ps3|psp|ps one)\)",
     r"\(playstation plus\)", r"\bfor ps[45]\b", r"\bps4\s*(&|and|e)\s*ps5\b", r"\bps5\s*(&|and|e)\s*ps4\b",
     r"\bplaystation\s*[45]?\s*edition\b", r"\bps[45]\s*edition\b", r"\bps[45]\b", r"\bplaystation\s*(4|5|vr2?)\b",
     rf"\b{EDICOES}\s*(edition|edicao|version)\b", r"\b(edition|version)\b$",

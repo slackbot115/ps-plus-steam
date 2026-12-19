@@ -1,0 +1,802 @@
+[
+ {
+  "pos": 1,
+  "nome": "Mount & Blade: Warband",
+  "status": "ligado",
+  "appidScript": 48700,
+  "appidCerto": 48700,
+  "nota": ""
+ },
+ {
+  "pos": 2,
+  "nome": "Cat Quest",
+  "status": "ligado",
+  "appidScript": 593280,
+  "appidCerto": 593280,
+  "nota": ""
+ },
+ {
+  "pos": 3,
+  "nome": "Primal™",
+  "status": "nao_ligado",
+  "appidScript": 2350270,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 4,
+  "nome": "Blood Omen 2: Legacy of Kain",
+  "status": "ligado",
+  "appidScript": 242960,
+  "appidCerto": 242960,
+  "nota": ""
+ },
+ {
+  "pos": 5,
+  "nome": "Syphon Filter: Dark Mirror",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 6,
+  "nome": "Assassin's Creed® Odyssey",
+  "status": "ligado",
+  "appidScript": 812140,
+  "appidCerto": 812140,
+  "nota": ""
+ },
+ {
+  "pos": 7,
+  "nome": "Ghosthunter",
+  "status": "ligado",
+  "appidScript": 1715830,
+  "appidCerto": null,
+  "nota": "Ghosthunter de PS2 nao esta na Steam; 1715830 e um party game de 2021 com nome parecido"
+ },
+ {
+  "pos": 8,
+  "nome": "The Settlers®: New Allies",
+  "status": "ligado",
+  "appidScript": 2750080,
+  "appidCerto": 2750080,
+  "nota": ""
+ },
+ {
+  "pos": 9,
+  "nome": "PAW Patrol Mighty Pups Save Adventure Bay",
+  "status": "ligado",
+  "appidScript": 1374990,
+  "appidCerto": 1374990,
+  "nota": ""
+ },
+ {
+  "pos": 10,
+  "nome": "Tom Clancy’s Rainbow Six® Extraction PS4 & PS5",
+  "status": "ligado",
+  "appidScript": 2379390,
+  "appidCerto": 2379390,
+  "nota": ""
+ },
+ {
+  "pos": 11,
+  "nome": "Gravity Rush™ 2",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 12,
+  "nome": "Riven (PS1)",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": 63610,
+  "nota": "Riven (1997) na Steam; o sufixo (PS1) atrapalhou a busca"
+ },
+ {
+  "pos": 13,
+  "nome": "God of War III Remastered",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 14,
+  "nome": "Gitaroo-Man",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 15,
+  "nome": "Killzone: Liberation",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 16,
+  "nome": "Thrillville",
+  "status": "nao_ligado",
+  "appidScript": 6080,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 17,
+  "nome": "Five Nights at Freddy's: Help Wanted 2",
+  "status": "ligado",
+  "appidScript": 2287520,
+  "appidCerto": 2287520,
+  "nota": ""
+ },
+ {
+  "pos": 18,
+  "nome": "The Crew® 2",
+  "status": "ligado",
+  "appidScript": 646910,
+  "appidCerto": 646910,
+  "nota": ""
+ },
+ {
+  "pos": 19,
+  "nome": "The Last Of Us™ Remastered ",
+  "status": "duvida",
+  "appidScript": 2531310,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 20,
+  "nome": "Ghost of Tsushima DIRECTOR’S CUT (PlayStation Plus)",
+  "status": "ligado",
+  "appidScript": 2215430,
+  "appidCerto": 2215430,
+  "nota": ""
+ },
+ {
+  "pos": 21,
+  "nome": "Worms W.M.D",
+  "status": "ligado",
+  "appidScript": 327030,
+  "appidCerto": 327030,
+  "nota": ""
+ },
+ {
+  "pos": 22,
+  "nome": "AO Tennis 2",
+  "status": "ligado",
+  "appidScript": 1072500,
+  "appidCerto": 1072500,
+  "nota": ""
+ },
+ {
+  "pos": 23,
+  "nome": "Ratchet & Clank: Rift Apart",
+  "status": "ligado",
+  "appidScript": 1895880,
+  "appidCerto": 1895880,
+  "nota": ""
+ },
+ {
+  "pos": 24,
+  "nome": "TIME CRISIS PS4 & PS5",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 25,
+  "nome": "Trials Rising",
+  "status": "ligado",
+  "appidScript": 641080,
+  "appidCerto": 641080,
+  "nota": ""
+ },
+ {
+  "pos": 26,
+  "nome": "Chess Ultra",
+  "status": "ligado",
+  "appidScript": 518060,
+  "appidCerto": 518060,
+  "nota": ""
+ },
+ {
+  "pos": 27,
+  "nome": "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition",
+  "status": "ligado",
+  "appidScript": 2545710,
+  "appidCerto": 2545710,
+  "nota": ""
+ },
+ {
+  "pos": 28,
+  "nome": "Hotline Miami",
+  "status": "ligado",
+  "appidScript": 219150,
+  "appidCerto": 219150,
+  "nota": ""
+ },
+ {
+  "pos": 29,
+  "nome": "Rise of the Kasai™",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 30,
+  "nome": "STAR WARS Demolition",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 31,
+  "nome": "Eldest Souls",
+  "status": "ligado",
+  "appidScript": 1108590,
+  "appidCerto": 1108590,
+  "nota": ""
+ },
+ {
+  "pos": 32,
+  "nome": "Twisted Metal™ 4",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 33,
+  "nome": "Mystic Pillars X Kantara",
+  "status": "ligado",
+  "appidScript": 1197030,
+  "appidCerto": 1197030,
+  "nota": ""
+ },
+ {
+  "pos": 34,
+  "nome": "Sword of the Sea",
+  "status": "ligado",
+  "appidScript": 2453160,
+  "appidCerto": 2453160,
+  "nota": ""
+ },
+ {
+  "pos": 35,
+  "nome": "MotoGP™26",
+  "status": "ligado",
+  "appidScript": 3875050,
+  "appidCerto": 3875050,
+  "nota": ""
+ },
+ {
+  "pos": 36,
+  "nome": "Assassin's Creed Unity",
+  "status": "ligado",
+  "appidScript": 289650,
+  "appidCerto": 289650,
+  "nota": ""
+ },
+ {
+  "pos": 37,
+  "nome": "Ridge Racer 2 PS4 & PS5",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 38,
+  "nome": "Prince of Persia The Lost Crown",
+  "status": "ligado",
+  "appidScript": 2751000,
+  "appidCerto": 2751000,
+  "nota": ""
+ },
+ {
+  "pos": 39,
+  "nome": "Crusader Kings III",
+  "status": "ligado",
+  "appidScript": 1158310,
+  "appidCerto": 1158310,
+  "nota": ""
+ },
+ {
+  "pos": 40,
+  "nome": "The Witch and the Hundred Knight: Revival Edition",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 41,
+  "nome": "Killzone Shadow Fall™",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 42,
+  "nome": "Legendary Fishing",
+  "status": "nao_ligado",
+  "appidScript": 3473650,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 43,
+  "nome": "Jak and Daxter: The Lost Frontier",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 44,
+  "nome": "Flintlock: The Siege of Dawn",
+  "status": "ligado",
+  "appidScript": 1832040,
+  "appidCerto": 1832040,
+  "nota": ""
+ },
+ {
+  "pos": 45,
+  "nome": "TEKKEN 3 PS4 & PS5",
+  "status": "nao_ligado",
+  "appidScript": 4129110,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 46,
+  "nome": "Still Wakes the Deep",
+  "status": "ligado",
+  "appidScript": 1622910,
+  "appidCerto": 1622910,
+  "nota": ""
+ },
+ {
+  "pos": 47,
+  "nome": "Gigantosaurus The Game",
+  "status": "ligado",
+  "appidScript": 1177020,
+  "appidCerto": 1177020,
+  "nota": ""
+ },
+ {
+  "pos": 48,
+  "nome": "Wild Arms 2",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 49,
+  "nome": "Starlink: Battle For Atlas Digital Edition",
+  "status": "ligado",
+  "appidScript": 950050,
+  "appidCerto": 950050,
+  "nota": ""
+ },
+ {
+  "pos": 50,
+  "nome": "Tekken 6  PS4® & PS5®",
+  "status": "nao_ligado",
+  "appidScript": 878462,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 51,
+  "nome": "Daxter",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 52,
+  "nome": "Elite Dangerous",
+  "status": "ligado",
+  "appidScript": 359320,
+  "appidCerto": 359320,
+  "nota": ""
+ },
+ {
+  "pos": 53,
+  "nome": "TEKKEN DARK RESURRECTION PS4 & PS5",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 54,
+  "nome": "Kingdom Come: Deliverance",
+  "status": "ligado",
+  "appidScript": 379430,
+  "appidCerto": 379430,
+  "nota": ""
+ },
+ {
+  "pos": 55,
+  "nome": "Anno 1800",
+  "status": "ligado",
+  "appidScript": 916440,
+  "appidCerto": 916440,
+  "nota": ""
+ },
+ {
+  "pos": 56,
+  "nome": "SkyGunner",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 57,
+  "nome": "Darkest Dungeon II PS4 & PS5",
+  "status": "ligado",
+  "appidScript": 1940340,
+  "appidCerto": 1940340,
+  "nota": ""
+ },
+ {
+  "pos": 58,
+  "nome": "The Exit 8",
+  "status": "ligado",
+  "appidScript": 2653790,
+  "appidCerto": 2653790,
+  "nota": ""
+ },
+ {
+  "pos": 59,
+  "nome": "Dungeons of Hinterberg",
+  "status": "ligado",
+  "appidScript": 1983260,
+  "appidCerto": 1983260,
+  "nota": ""
+ },
+ {
+  "pos": 60,
+  "nome": "Destiny 2: Legacy Collection (2025)",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": 1085660,
+  "nota": "Legacy Collection e um pacote de DLC; o selo deve ir para Destiny 2"
+ },
+ {
+  "pos": 61,
+  "nome": "ASTRO BOT",
+  "status": "nao_ligado",
+  "appidScript": 2232520,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 62,
+  "nome": "Planet Coaster 2",
+  "status": "ligado",
+  "appidScript": 2688950,
+  "appidCerto": 2688950,
+  "nota": ""
+ },
+ {
+  "pos": 63,
+  "nome": "Magicka 2",
+  "status": "ligado",
+  "appidScript": 238370,
+  "appidCerto": 238370,
+  "nota": ""
+ },
+ {
+  "pos": 64,
+  "nome": "Roguebook",
+  "status": "ligado",
+  "appidScript": 1076200,
+  "appidCerto": 1076200,
+  "nota": ""
+ },
+ {
+  "pos": 65,
+  "nome": "Neva",
+  "status": "ligado",
+  "appidScript": 2420660,
+  "appidCerto": 2420660,
+  "nota": ""
+ },
+ {
+  "pos": 66,
+  "nome": "Twisted Metal™ III",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 67,
+  "nome": "Dragon Star Varnir",
+  "status": "ligado",
+  "appidScript": 1062040,
+  "appidCerto": 1062040,
+  "nota": ""
+ },
+ {
+  "pos": 68,
+  "nome": "LEGO® Marvel's Avengers",
+  "status": "ligado",
+  "appidScript": 405310,
+  "appidCerto": 405310,
+  "nota": ""
+ },
+ {
+  "pos": 69,
+  "nome": "The Alters",
+  "status": "ligado",
+  "appidScript": 1601570,
+  "appidCerto": 1601570,
+  "nota": ""
+ },
+ {
+  "pos": 70,
+  "nome": "Assassin’s Creed® The Ezio Collection",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 71,
+  "nome": "Undertale",
+  "status": "ligado",
+  "appidScript": 391540,
+  "appidCerto": 391540,
+  "nota": ""
+ },
+ {
+  "pos": 72,
+  "nome": "Zombie Army 4: Dead War",
+  "status": "ligado",
+  "appidScript": 694280,
+  "appidCerto": 694280,
+  "nota": ""
+ },
+ {
+  "pos": 73,
+  "nome": "Dreams™",
+  "status": "nao_ligado",
+  "appidScript": 1010670,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 74,
+  "nome": "Stellaris: Console Edition PS5",
+  "status": "ligado",
+  "appidScript": 281990,
+  "appidCerto": 281990,
+  "nota": ""
+ },
+ {
+  "pos": 75,
+  "nome": "Ape Academy 2",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 76,
+  "nome": "The Last of Us: Left Behind Stand Alone",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 77,
+  "nome": "Immortals Fenyx Rising™ PS4 & PS5",
+  "status": "ligado",
+  "appidScript": 2221920,
+  "appidCerto": 2221920,
+  "nota": ""
+ },
+ {
+  "pos": 78,
+  "nome": "Assassin's Creed Syndicate",
+  "status": "ligado",
+  "appidScript": 368500,
+  "appidCerto": 368500,
+  "nota": ""
+ },
+ {
+  "pos": 79,
+  "nome": "Like a Dragon: Infinite Wealth PS4 & PS5",
+  "status": "ligado",
+  "appidScript": 2072450,
+  "appidCerto": 2072450,
+  "nota": ""
+ },
+ {
+  "pos": 80,
+  "nome": "Raji: An Ancient Epic",
+  "status": "ligado",
+  "appidScript": 730390,
+  "appidCerto": 730390,
+  "nota": ""
+ },
+ {
+  "pos": 81,
+  "nome": "Citizen Sleeper 2: Starward Vector",
+  "status": "ligado",
+  "appidScript": 2442460,
+  "appidCerto": 2442460,
+  "nota": ""
+ },
+ {
+  "pos": 82,
+  "nome": "WRC Generations – The FIA WRC Official Game",
+  "status": "ligado",
+  "appidScript": 1953520,
+  "appidCerto": 1953520,
+  "nota": ""
+ },
+ {
+  "pos": 83,
+  "nome": "Sniper Elite 4",
+  "status": "ligado",
+  "appidScript": 312660,
+  "appidCerto": 312660,
+  "nota": ""
+ },
+ {
+  "pos": 84,
+  "nome": "A-Train Express",
+  "status": "nao_ligado",
+  "appidScript": 3359200,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 85,
+  "nome": "R-Type Dimensions EX",
+  "status": "ligado",
+  "appidScript": 928390,
+  "appidCerto": 928390,
+  "nota": ""
+ },
+ {
+  "pos": 86,
+  "nome": "Cartoon Network: Battle Crashers",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 87,
+  "nome": "MONOPOLY Madness",
+  "status": "ligado",
+  "appidScript": 2383760,
+  "appidCerto": 2383760,
+  "nota": ""
+ },
+ {
+  "pos": 88,
+  "nome": "LEGO® Worlds",
+  "status": "ligado",
+  "appidScript": 332310,
+  "appidCerto": 332310,
+  "nota": ""
+ },
+ {
+  "pos": 89,
+  "nome": "Syphon Filter 3",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 90,
+  "nome": "The Last of Us™ Part I",
+  "status": "ligado",
+  "appidScript": 1888930,
+  "appidCerto": 1888930,
+  "nota": ""
+ },
+ {
+  "pos": 91,
+  "nome": "PHOGS!",
+  "status": "ligado",
+  "appidScript": 850320,
+  "appidCerto": 850320,
+  "nota": ""
+ },
+ {
+  "pos": 92,
+  "nome": "Outcast - Second Contact",
+  "status": "ligado",
+  "appidScript": 618970,
+  "appidCerto": 618970,
+  "nota": ""
+ },
+ {
+  "pos": 93,
+  "nome": "South Park™: The Stick of Truth™",
+  "status": "ligado",
+  "appidScript": 213670,
+  "appidCerto": 213670,
+  "nota": ""
+ },
+ {
+  "pos": 94,
+  "nome": "Wild Arms™ 3",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": null,
+  "nota": ""
+ },
+ {
+  "pos": 95,
+  "nome": "Blasphemous 2",
+  "status": "ligado",
+  "appidScript": 2114740,
+  "appidCerto": 2114740,
+  "nota": ""
+ },
+ {
+  "pos": 96,
+  "nome": "Surgeon Simulator: A&E Anniversary Edition",
+  "status": "sem_resultado",
+  "appidScript": null,
+  "appidCerto": 233720,
+  "nota": "Surgeon Simulator na Steam; 'A&E Anniversary Edition' atrapalhou a busca"
+ },
+ {
+  "pos": 97,
+  "nome": "Date Everything!",
+  "status": "ligado",
+  "appidScript": 2201320,
+  "appidCerto": 2201320,
+  "nota": ""
+ },
+ {
+  "pos": 98,
+  "nome": "STORY OF SEASONS: A Wonderful life",
+  "status": "ligado",
+  "appidScript": 2111170,
+  "appidCerto": 2111170,
+  "nota": ""
+ },
+ {
+  "pos": 99,
+  "nome": "Tom Clancy's Ghost Recon Wildlands",
+  "status": "ligado",
+  "appidScript": 460930,
+  "appidCerto": 460930,
+  "nota": ""
+ },
+ {
+  "pos": 100,
+  "nome": "Poppy Playtime: Chapter 2",
+  "status": "ligado",
+  "appidScript": 1817490,
+  "appidCerto": 1817490,
+  "nota": ""
+ }
+]

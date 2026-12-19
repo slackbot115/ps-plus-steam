@@ -1,0 +1,8368 @@
+[
+ {
+  "titleId": "PPSA36332_00",
+  "nome": "Mycopunk",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3643-PPSA36332_00-0420289286760563",
+  "normalizado": "mycopunk",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 3247750,
+  "nomeSteam": "Mycopunk"
+ },
+ {
+  "titleId": "PPSA30932_00",
+  "nome": "Fallout 76 PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1003-PPSA30932_00-PROJECTSYMES0000",
+  "normalizado": "fallout 76",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1151340,
+  "nomeSteam": "Fallout 76"
+ },
+ {
+  "titleId": "PPSA34114_00",
+  "nome": "RuneScape: Dragonwilds",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP5300-PPSA34114_00-0779566544583078",
+  "normalizado": "runescape dragonwilds",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1374490,
+  "nomeSteam": "RuneScape: Dragonwilds"
+ },
+ {
+  "titleId": "CUSA00078_00",
+  "nome": "Dying Light",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1018-CUSA00078_00-DL1BASEPSPLUS000",
+  "normalizado": "dying light",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 239140,
+  "nomeSteam": "Dying Light"
+ },
+ {
+  "titleId": "PPSA22500_00",
+  "nome": "Black Desert",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4162-PPSA22500_00-0558223561392206",
+  "normalizado": "black desert",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 582660,
+  "nomeSteam": "Black Desert"
+ },
+ {
+  "titleId": "PPSA32557_00",
+  "nome": "MotoGP™26",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP4356-PPSA32557_00-MOTOGP26FULLGAME",
+  "normalizado": "motogp26",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 3875050,
+  "nomeSteam": "MotoGP™26"
+ },
+ {
+  "titleId": "PPSA35090_00",
+  "nome": "Hello Neighbor",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0097-PPSA35090_00-HNREMASTERED0000",
+  "normalizado": "hello neighbor",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 521890,
+  "nomeSteam": "Hello Neighbor"
+ },
+ {
+  "titleId": "PPSA34299_00",
+  "nome": "WWE 2K26 Standard Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1001-PPSA34299_00-WWE2K26000000000",
+  "normalizado": "wwe 2k26",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 3717070,
+  "nomeSteam": "WWE 2K26"
+ },
+ {
+  "titleId": "PPSA28731_00",
+  "nome": "Kingdom Come: Deliverance",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP4062-PPSA28731_00-0405812491993057",
+  "normalizado": "kingdom come deliverance",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 379430,
+  "nomeSteam": "Kingdom Come: Deliverance"
+ },
+ {
+  "titleId": "PPSA34970_00",
+  "nome": "Hollow Knight Voidheart Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1822-PPSA34970_00-HOLLOWKNIGHTPS50",
+  "normalizado": "hollow knight voidheart",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA28801_00",
+  "nome": "Skate Story",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3643-PPSA28801_00-0903988917779220",
+  "normalizado": "skate story",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1263240,
+  "nomeSteam": "Skate Story"
+ },
+ {
+  "titleId": "PPSA27622_00",
+  "nome": "ASTRONEER",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2467-PPSA27622_00-ASTRONEER0000000",
+  "normalizado": "astroneer",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 361420,
+  "nomeSteam": "ASTRONEER"
+ },
+ {
+  "titleId": "PPSA28053_00",
+  "nome": "Cricket 26 - The Official Game of the Ashes",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP6665-PPSA28053_00-C260000000000000",
+  "normalizado": "cricket 26 the official game of the ashes",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 3468650,
+  "nomeSteam": "Cricket 26 - The Official Game of the Ashes"
+ },
+ {
+  "titleId": "PPSA30658_00",
+  "nome": "The Long Dark PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2982-PPSA30658_00-TLDRKFULLGAMEPS5",
+  "normalizado": "the long dark",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 305620,
+  "nomeSteam": "The Long Dark"
+ },
+ {
+  "titleId": "PPSA27597_00",
+  "nome": "Stellaris: Console Edition PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4139-PPSA27597_00-STELLARISBASEPS5",
+  "normalizado": "stellaris",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 281990,
+  "nomeSteam": "Stellaris"
+ },
+ {
+  "titleId": "PPSA28854_00",
+  "nome": "Totally Reliable Delivery Service",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UB0821-PPSA28854_00-TOTALLYRELIABLE1",
+  "normalizado": "totally reliable delivery service",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1011670,
+  "nomeSteam": "Totally Reliable Delivery Service"
+ },
+ {
+  "titleId": "PPSA31872_00",
+  "nome": "BALL x PIT",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3643-PPSA31872_00-0512776704708419",
+  "normalizado": "ball x pit",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2062430,
+  "nomeSteam": "BALL x PIT"
+ },
+ {
+  "titleId": "PPSA17456_00",
+  "nome": "Firefighting Simulator: Ignite",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP2430-PPSA17456_00-0206793519245545",
+  "normalizado": "firefighting simulator ignite",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1669480,
+  "nomeSteam": "Firefighting Simulator: Ignite"
+ },
+ {
+  "titleId": "PPSA09259_00",
+  "nome": "Hell is Us",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP6665-PPSA09259_00-HIU0000000000000",
+  "normalizado": "hell is us",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1620730,
+  "nomeSteam": "Hell is Us"
+ },
+ {
+  "titleId": "PPSA16211_00",
+  "nome": "Metal Eden",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP4062-PPSA16211_00-METALEDENPS5SIEE",
+  "normalizado": "metal eden",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 990380,
+  "nomeSteam": "METAL EDEN"
+ },
+ {
+  "titleId": "PPSA28155_00",
+  "nome": "The Rogue Prince of Persia™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP0001-PPSA28155_00-ROGUEPOPWWR00000",
+  "normalizado": "the rogue prince of persia",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2717880,
+  "nomeSteam": "The Rogue Prince of Persia"
+ },
+ {
+  "titleId": "PPSA25344_00",
+  "nome": "Sword of the Sea",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP0292-PPSA25344_00-0946238103518617",
+  "normalizado": "sword of the sea",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2453160,
+  "nomeSteam": "Sword of the Sea"
+ },
+ {
+  "titleId": "PPSA25636_00",
+  "nome": "Echoes of the End: Enhanced Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP4062-PPSA25636_00-ECHOESOFTHEEND25",
+  "normalizado": "echoes of the end",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2821610,
+  "nomeSteam": "Echoes of the End: Enhanced Edition"
+ },
+ {
+  "titleId": "PPSA14251_00",
+  "nome": "Mafia: The Old Country",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1001-PPSA14251_00-00000NEROPS5SIEA",
+  "normalizado": "mafia the old country",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1941540,
+  "nomeSteam": "Mafia: The Old Country"
+ },
+ {
+  "titleId": "PPSA28002_00",
+  "nome": "NINJA GAIDEN: Ragebound",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP1470-PPSA28002_00-NINJAGAIDENRBPS5",
+  "normalizado": "ninja gaiden ragebound",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2542120,
+  "nomeSteam": "NINJA GAIDEN: Ragebound"
+ },
+ {
+  "titleId": "PPSA26012_00",
+  "nome": "Abiotic Factor",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP3495-PPSA26012_00-0867930864684348",
+  "normalizado": "abiotic factor",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 427410,
+  "nomeSteam": "Abiotic Factor"
+ },
+ {
+  "titleId": "PPSA02409_00",
+  "nome": "Destiny 2: Legacy Collection (2025)",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0002-PPSA02409_00-D2Y8LEGACYBDL001",
+  "normalizado": "destiny 2 legacy collection 2025",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA02015_00",
+  "nome": "DEATH STRANDING 2: ON THE BEACH",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "JP9000-PPSA02015_00-DS2OTB0000000001",
+  "normalizado": "death stranding 2 on the beach",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 3280350,
+  "nomeSteam": "DEATH STRANDING 2: ON THE BEACH"
+ },
+ {
+  "titleId": "PPSA25944_00",
+  "nome": "FBC: Firebreak",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP5291-PPSA25944_00-064838567952FBCF",
+  "normalizado": "fbc firebreak",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2272540,
+  "nomeSteam": "FBC: Firebreak"
+ },
+ {
+  "titleId": "PPSA22788_00",
+  "nome": "Date Everything!",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP4064-PPSA22788_00-0687926157599588",
+  "normalizado": "date everything",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2201320,
+  "nomeSteam": "Date Everything!"
+ },
+ {
+  "titleId": "PPSA16033_00",
+  "nome": "The Alters",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP4361-PPSA16033_00-0158231446437401",
+  "normalizado": "the alters",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1601570,
+  "nomeSteam": "The Alters"
+ },
+ {
+  "titleId": "PPSA01396_00",
+  "nome": "Tom Clancy's Rainbow Six Siege - Elite Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-PPSA01396_00-RB6SIEGEELITEY10",
+  "normalizado": "tom clancys rainbow six siege elite",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA26312_00",
+  "nome": "Blades of Fire",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4040-PPSA26312_00-0000BLADESOFFIRE",
+  "normalizado": "blades of fire",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2091020,
+  "nomeSteam": "Blades of Fire"
+ },
+ {
+  "titleId": "PPSA24602_00",
+  "nome": "S.T.A.L.K.E.R.: Legends of the Zone Trilogy PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UB0046-PPSA24602_00-0388055963388374",
+  "normalizado": "s t a l k e r legends of the zone trilogy",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA24864_00",
+  "nome": "The Midnight Walk",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP2907-PPSA24864_00-0657719756865376",
+  "normalizado": "the midnight walk",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2863640,
+  "nomeSteam": "The Midnight Walk"
+ },
+ {
+  "titleId": "PPSA25009_00",
+  "nome": "Blue Prince",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP2187-PPSA25009_00-BLUEPRINCE000000",
+  "normalizado": "blue prince",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1569580,
+  "nomeSteam": "Blue Prince"
+ },
+ {
+  "titleId": "PPSA20435_00",
+  "nome": "Monster Energy Supercross 25 - The Official Video Game",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP4356-PPSA20435_00-SUPERCROSS25GAME",
+  "normalizado": "monster energy supercross 25 the official video game",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2581370,
+  "nomeSteam": "Monster Energy Supercross 25 - The Official Video Game"
+ },
+ {
+  "titleId": "PPSA15493_00",
+  "nome": "Atomfall PS4™ & PS5™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4363-PPSA15493_00-ATOMFALLBASEGAME",
+  "normalizado": "atomfall",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 801800,
+  "nomeSteam": "Atomfall"
+ },
+ {
+  "titleId": "PPSA13408_00",
+  "nome": "Dungeons of Hinterberg",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4395-PPSA13408_00-DUNGEONSOFHPS5US",
+  "normalizado": "dungeons of hinterberg",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1983260,
+  "nomeSteam": "Dungeons of Hinterberg"
+ },
+ {
+  "titleId": "PPSA19769_00",
+  "nome": "Two Point Museum",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP0177-PPSA19769_00-TWOPOINTMUSEUM00",
+  "normalizado": "two point museum",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2185060,
+  "nomeSteam": "Two Point Museum"
+ },
+ {
+  "titleId": "PPSA24478_00",
+  "nome": "Like a Dragon: Pirate Yakuza in Hawaii PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "JP0177-PPSA24478_00-MAINGAME00000000",
+  "normalizado": "like a dragon pirate yakuza in hawaii",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 3061810,
+  "nomeSteam": "Like a Dragon: Pirate Yakuza in Hawaii"
+ },
+ {
+  "titleId": "PPSA16349_00",
+  "nome": "Rugby 25",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP6665-PPSA16349_00-R250000000000000",
+  "normalizado": "rugby 25",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2340870,
+  "nomeSteam": "Rugby 25"
+ },
+ {
+  "titleId": "PPSA25843_00",
+  "nome": "WARRIORS: Abyss",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4108-PPSA25843_00-WARRIORSABYSS000",
+  "normalizado": "warriors abyss",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 3178350,
+  "nomeSteam": "WARRIORS: Abyss"
+ },
+ {
+  "titleId": "PPSA21705_00",
+  "nome": "Kingdom Come: Deliverance II",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2047-PPSA21705_00-KCD2MAINGAMEDSUS",
+  "normalizado": "kingdom come deliverance ii",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1771300,
+  "nomeSteam": "Kingdom Come: Deliverance II"
+ },
+ {
+  "titleId": "PPSA23616_00",
+  "nome": "Citizen Sleeper 2: Starward Vector",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP8921-PPSA23616_00-CITIZENSLEEPER20",
+  "normalizado": "citizen sleeper 2 starward vector",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2442460,
+  "nomeSteam": "Citizen Sleeper 2: Starward Vector"
+ },
+ {
+  "titleId": "PPSA17232_00",
+  "nome": "Sniper Elite: Resistance PS4™ & PS5™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4363-PPSA17232_00-SNIPERELITERES00",
+  "normalizado": "sniper elite resistance",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2169200,
+  "nomeSteam": "Sniper Elite: Resistance"
+ },
+ {
+  "titleId": "PPSA15972_00",
+  "nome": "DYNASTY WARRIORS: ORIGINS",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "JP0106-PPSA15972_00-DWORIGINSGAME000",
+  "normalizado": "dynasty warriors origins",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2384580,
+  "nomeSteam": "DYNASTY WARRIORS: ORIGINS"
+ },
+ {
+  "titleId": "PPSA24590_00",
+  "nome": "Biped",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6007-PPSA24590_00-0607604799725823",
+  "normalizado": "biped",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1071870,
+  "nomeSteam": "Biped"
+ },
+ {
+  "titleId": "CUSA45165_00",
+  "nome": "Mighty Morphin Power Rangers: Rita's Rewind",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP7818-CUSA45165_00-0153621143952723",
+  "outrosTitleIds": [
+   "PPSA18528_00"
+  ],
+  "normalizado": "mighty morphin power rangers ritas rewind",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2816870,
+  "nomeSteam": "Mighty Morphin Power Rangers: Rita's Rewind"
+ },
+ {
+  "titleId": "PPSA13245_00",
+  "nome": "The Thaumaturge",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP4361-PPSA13245_00-THETHAUMATURGE00",
+  "normalizado": "the thaumaturge",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1684350,
+  "nomeSteam": "The Thaumaturge"
+ },
+ {
+  "titleId": "PPSA25703_00",
+  "nome": "Snow Bros. Wonderland",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6026-PPSA25703_00-SNOWBROSWL000000",
+  "normalizado": "snow bros wonderland",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 3214870,
+  "nomeSteam": "Snow Bros. Wonderland"
+ },
+ {
+  "titleId": "PPSA20612_00",
+  "nome": "DRAGON QUEST III HD-2D Remake",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0082-PPSA20612_00-00000000000000NA",
+  "normalizado": "dragon quest iii hd 2d remake",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2701660,
+  "nomeSteam": "DRAGON QUEST III HD-2D Remake"
+ },
+ {
+  "titleId": "PPSA14632_00",
+  "nome": "LEGO® Horizon Adventures™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP9000-PPSA14632_00-LEGOHZNADVENTURE",
+  "normalizado": "lego horizon adventures",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2428810,
+  "nomeSteam": "LEGO® Horizon Adventures™"
+ },
+ {
+  "titleId": "PPSA19644_00",
+  "nome": "Farming Simulator 25",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP4399-PPSA19644_00-FARMSIMULAT25PS5",
+  "normalizado": "farming simulator 25",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2300320,
+  "nomeSteam": "Farming Simulator 25"
+ },
+ {
+  "titleId": "PPSA21951_00",
+  "nome": "Slitterhead",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP7515-PPSA21951_00-0340824062504240",
+  "normalizado": "slitterhead",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2631250,
+  "nomeSteam": "Slitterhead"
+ },
+ {
+  "titleId": "PPSA19633_00",
+  "nome": "Planet Coaster 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP2377-PPSA19633_00-PLANETCOASTER200",
+  "normalizado": "planet coaster 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2688950,
+  "nomeSteam": "Planet Coaster 2"
+ },
+ {
+  "titleId": "PPSA13428_00",
+  "nome": "Horizon Zero Dawn™ Remastered",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA13428_00-HORIZONREMASTER1",
+  "normalizado": "horizon zero dawn remastered",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2561580,
+  "nomeSteam": "Horizon Zero Dawn™ Remastered"
+ },
+ {
+  "titleId": "PPSA16105_00",
+  "nome": "Life is Strange: Double Exposure",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0082-PPSA16105_00-0460099951583879",
+  "normalizado": "life is strange double exposure",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1874000,
+  "nomeSteam": "Life is Strange: Double Exposure"
+ },
+ {
+  "titleId": "PPSA17597_00",
+  "nome": "SONIC X SHADOW GENERATIONS PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0177-PPSA17597_00-SONICXSHADOWGENE",
+  "normalizado": "sonic x shadow generations",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2513280,
+  "nomeSteam": "SONIC X SHADOW GENERATIONS"
+ },
+ {
+  "titleId": "CUSA45567_00",
+  "nome": "Crow Country",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6093-CUSA45567_00-0160994265024834",
+  "outrosTitleIds": [
+   "PPSA19067_00"
+  ],
+  "normalizado": "crow country",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1996010,
+  "nomeSteam": "Crow Country"
+ },
+ {
+  "titleId": "PPSA19006_00",
+  "nome": "A Quiet Place: The Road Ahead",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6856-PPSA19006_00-AQPBASEGAME00000",
+  "normalizado": "a quiet place the road ahead",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2233120,
+  "nomeSteam": "A Quiet Place: The Road Ahead"
+ },
+ {
+  "titleId": "PPSA16785_00",
+  "nome": "Neva",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3643-PPSA16785_00-0524521320023310",
+  "normalizado": "neva",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2420660,
+  "nomeSteam": "Neva"
+ },
+ {
+  "titleId": "PPSA15421_00",
+  "nome": "Until Dawn™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP9000-PPSA15421_00-FULLGAME00000001",
+  "normalizado": "until dawn",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2172010,
+  "nomeSteam": "Until Dawn™"
+ },
+ {
+  "titleId": "PPSA17419_00",
+  "nome": "NEW MONOPOLY®",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP0001-PPSA17419_00-GAME000000000000",
+  "normalizado": "new monopoly",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2929170,
+  "nomeSteam": "NEW MONOPOLY®"
+ },
+ {
+  "titleId": "CUSA47693_00",
+  "nome": "Poppy Playtime: Chapter 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP8103-CUSA47693_00-0734550977773698",
+  "outrosTitleIds": [
+   "PPSA21631_00"
+  ],
+  "normalizado": "poppy playtime chapter 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1817490,
+  "nomeSteam": "Poppy Playtime - Chapter 2"
+ },
+ {
+  "titleId": "PPSA21480_00",
+  "nome": "Broken Sword - Shadow of the Templars: Reforged",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4456-PPSA21480_00-0379307469449570",
+  "normalizado": "broken sword shadow of the templars reforged",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2544110,
+  "nomeSteam": "Broken Sword - Shadow of the Templars: Reforged"
+ },
+ {
+  "titleId": "PPSA19157_00",
+  "nome": "Enotria: The Last Song Standard Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP7782-PPSA19157_00-0997729108798940",
+  "normalizado": "enotria the last song",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2102450,
+  "nomeSteam": "Enotria: The Last Song"
+ },
+ {
+  "titleId": "PPSA23364_00",
+  "nome": "Train Sim World® 5: Standard Edition PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP2866-PPSA23364_00-TSW5STANDARDEDIT",
+  "normalizado": "train sim world 5",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2967990,
+  "nomeSteam": "Train Sim World® 5"
+ },
+ {
+  "titleId": "PPSA05965_00",
+  "nome": "Test Drive Unlimited Solar Crown",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EP6665-PPSA05965_00-TDUSC00000000000",
+  "normalizado": "test drive unlimited solar crown",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1249970,
+  "nomeSteam": "Test Drive Unlimited Solar Crown"
+ },
+ {
+  "titleId": "PPSA04452_00",
+  "nome": "Warhammer 40,000: Space Marine 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4133-PPSA04452_00-SPACEMARINESII00",
+  "normalizado": "warhammer 40 000 space marine 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2183900,
+  "nomeSteam": "Warhammer 40,000: Space Marine 2"
+ },
+ {
+  "titleId": "PPSA21564_00",
+  "nome": "ASTRO BOT",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA21564_00-0000000000000000",
+  "normalizado": "astro bot",
+  "status": "nao_ligado",
+  "score": 36.0,
+  "appid": 2232520,
+  "nomeSteam": "Sackboy™: A Big Adventure - ASTRO BOT Costume"
+ },
+ {
+  "titleId": "PPSA16163_00",
+  "nome": "The Casting of Frank Stone™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4939-PPSA16163_00-0802015519316336",
+  "normalizado": "the casting of frank stone",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2223840,
+  "nomeSteam": "The Casting of Frank Stone™"
+ },
+ {
+  "titleId": "PPSA08261_00",
+  "nome": "Star Wars Outlaws",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-PPSA08261_00-GAME000000000000",
+  "normalizado": "star wars outlaws",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2842040,
+  "nomeSteam": "Star Wars Outlaws"
+ },
+ {
+  "titleId": "CUSA43179_00",
+  "nome": "Umamusume: Pretty Derby – Party Dash",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP5460-CUSA43179_00-UMAMUSUMEUS10000",
+  "normalizado": "umamusume pretty derby party dash",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2313020,
+  "nomeSteam": "Umamusume: Pretty Derby - Party Dash"
+ },
+ {
+  "titleId": "PPSA21703_00",
+  "nome": "Vampire Survivors",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "EB0324-PPSA21703_00-0027916840515656",
+  "normalizado": "vampire survivors",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1794680,
+  "nomeSteam": "Vampire Survivors"
+ },
+ {
+  "titleId": "PPSA16160_00",
+  "nome": "Monster Jam™ Showdown PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1981-PPSA16160_00-MONSTERJAMGAME00",
+  "normalizado": "monster jam showdown",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2350280,
+  "nomeSteam": "Monster Jam™ Showdown"
+ },
+ {
+  "titleId": "PPSA23276_00",
+  "nome": "The Exit 8",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "JP0122-PPSA23276_00-0712963327800940",
+  "normalizado": "the exit 8",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2653790,
+  "nomeSteam": "The Exit 8"
+ },
+ {
+  "titleId": "PPSA15065_00",
+  "nome": "Cat Quest III",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP7581-PPSA15065_00-CQ300000000PS5US",
+  "normalizado": "cat quest iii",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2305840,
+  "nomeSteam": "Cat Quest III"
+ },
+ {
+  "titleId": "PPSA03390_00",
+  "nome": "Atlas Fallen: Reign of Sand",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4133-PPSA03390_00-AFREIGNOFSANDEE0",
+  "normalizado": "atlas fallen reign of sand",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1230530,
+  "nomeSteam": "Atlas Fallen: Reign Of Sand"
+ },
+ {
+  "titleId": "PPSA21237_00",
+  "nome": "Monster Train",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1050-PPSA21237_00-0150826995025525",
+  "normalizado": "monster train",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1102190,
+  "nomeSteam": "Monster Train"
+ },
+ {
+  "titleId": "PPSA21130_00",
+  "nome": "CONSCRIPT: Director's Cut",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4064-PPSA21130_00-CONSCRIPT0000000",
+  "normalizado": "conscript directors cut",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1286990,
+  "nomeSteam": "CONSCRIPT: Director’s Cut"
+ },
+ {
+  "titleId": "PPSA07382_00",
+  "nome": "Flintlock: The Siege of Dawn",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP7581-PPSA07382_00-FLINTLOCK00PS5US",
+  "normalizado": "flintlock the siege of dawn",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1832040,
+  "nomeSteam": "Flintlock: The Siege of Dawn"
+ },
+ {
+  "titleId": "PPSA19590_00",
+  "nome": "Darkest Dungeon II PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2619-PPSA19590_00-0191103846959805",
+  "normalizado": "darkest dungeon ii",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1940340,
+  "nomeSteam": "Darkest Dungeon® II"
+ },
+ {
+  "titleId": "PPSA21628_00",
+  "nome": "Green Hell",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6469-PPSA21628_00-0233386470989011",
+  "normalizado": "green hell",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 815370,
+  "nomeSteam": "Green Hell"
+ },
+ {
+  "titleId": "PPSA07906_00",
+  "nome": "Still Wakes the Deep",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP7076-PPSA07906_00-STILLWAKES00DEEP",
+  "normalizado": "still wakes the deep",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1622910,
+  "nomeSteam": "Still Wakes the Deep"
+ },
+ {
+  "titleId": "CUSA43543_00",
+  "nome": "Monster Hunter Stories",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0102-CUSA43543_00-FULLGAME00000001",
+  "normalizado": "monster hunter stories",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2356560,
+  "nomeSteam": "Monster Hunter Stories"
+ },
+ {
+  "titleId": "CUSA43546_00",
+  "nome": "Monster Hunter Stories 2: Wings of Ruin",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0102-CUSA43546_00-FULLGAME00000001",
+  "normalizado": "monster hunter stories 2 wings of ruin",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1277400,
+  "nomeSteam": "Monster Hunter Stories 2: Wings of Ruin"
+ },
+ {
+  "titleId": "PPSA16263_00",
+  "nome": "V Rising",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0779-PPSA16263_00-0000000000000001",
+  "normalizado": "v rising",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1604030,
+  "nomeSteam": "V Rising"
+ },
+ {
+  "titleId": "PPSA16215_00",
+  "nome": "INDIKA",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4361-PPSA16215_00-0000000000INDIKA",
+  "normalizado": "indika",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1373960,
+  "nomeSteam": "INDIKA"
+ },
+ {
+  "titleId": "PPSA20422_00",
+  "nome": "Another Crab’s Treasure",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP7131-PPSA20422_00-ANOTHERCRABS4US5",
+  "normalizado": "another crabs treasure",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1887840,
+  "nomeSteam": "Another Crab's Treasure"
+ },
+ {
+  "titleId": "PPSA09016_00",
+  "nome": "Fallout 4",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1003-PPSA09016_00-FALLOUT4FULLGAME",
+  "normalizado": "fallout 4",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 377160,
+  "nomeSteam": "Fallout 4"
+ },
+ {
+  "titleId": "PPSA04721_00",
+  "nome": "Eiyuden Chronicle: Hundred Heroes",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4040-PPSA04721_00-EIYUDENHEROESPS5",
+  "normalizado": "eiyuden chronicle hundred heroes",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1658280,
+  "nomeSteam": "Eiyuden Chronicle: Hundred Heroes"
+ },
+ {
+  "titleId": "PPSA21946_00",
+  "nome": "Raji: An Ancient Epic",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4989-PPSA21946_00-0159294138060851",
+  "normalizado": "raji an ancient epic",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 730390,
+  "nomeSteam": "Raji: An Ancient Epic"
+ },
+ {
+  "titleId": "PPSA15869_00",
+  "nome": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6007-PPSA15869_00-0598507980022830",
+  "normalizado": "pathfinder wrath of the righteous",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1184370,
+  "nomeSteam": "Pathfinder: Wrath of the Righteous - Enhanced Edition"
+ },
+ {
+  "titleId": "PPSA18027_00",
+  "nome": "Planet Zoo",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2514-PPSA18027_00-PLANETZOOOOOOOOO",
+  "normalizado": "planet zoo",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 703080,
+  "nomeSteam": "Planet Zoo"
+ },
+ {
+  "titleId": "PPSA04539_00",
+  "nome": "Rise of the Ronin™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA04539_00-RONINFULLGAME001",
+  "normalizado": "rise of the ronin",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1340990,
+  "nomeSteam": "Rise of the Ronin"
+ },
+ {
+  "titleId": "PPSA17923_00",
+  "nome": "Mystic Pillars X Kantara",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "JP8033-PPSA17923_00-0217731891666937",
+  "normalizado": "mystic pillars x kantara",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1197030,
+  "nomeSteam": "Mystic Pillars X Kantara"
+ },
+ {
+  "titleId": "CUSA05218_00",
+  "nome": "FOR HONOR",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA05218_00-FHSTAN0000000000",
+  "normalizado": "for honor",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 304390,
+  "nomeSteam": "FOR HONOR™"
+ },
+ {
+  "titleId": "PPSA17818_00",
+  "nome": "As Dusk Falls PS4® & PS5®",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4633-PPSA17818_00-0075138244833922",
+  "normalizado": "as dusk falls",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1341820,
+  "nomeSteam": "As Dusk Falls"
+ },
+ {
+  "titleId": "PPSA17423_00",
+  "nome": "Expeditions: A MudRunner Game (PS4 & PS5)",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4133-PPSA17423_00-SNOWRUNNEREXPEDI",
+  "normalizado": "expeditions a mudrunner game",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2477340,
+  "nomeSteam": "Expeditions: A MudRunner Game"
+ },
+ {
+  "titleId": "PPSA11115_00",
+  "nome": "Bang-On Balls: Chronicles",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6963-PPSA11115_00-BANGONBALLSPS5US",
+  "outrosTitleIds": [
+   "CUSA37846_00"
+  ],
+  "normalizado": "bang on balls chronicles",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1227650,
+  "nomeSteam": "Bang-On Balls: Chronicles"
+ },
+ {
+  "titleId": "PPSA10965_00",
+  "nome": "Pacific Drive",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6850-PPSA10965_00-00000000000PS5US",
+  "normalizado": "pacific drive",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1458140,
+  "nomeSteam": "Pacific Drive"
+ },
+ {
+  "titleId": "PPSA02202_00",
+  "nome": "Skull and Bones",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-PPSA02202_00-GAME000000000000",
+  "normalizado": "skull and bones",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2853730,
+  "nomeSteam": "Skull and Bones"
+ },
+ {
+  "titleId": "PPSA17847_00",
+  "nome": "A Little to the Left PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP7076-PPSA17847_00-ALITTLETOTHELEFT",
+  "normalizado": "a little to the left",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1629520,
+  "nomeSteam": "A Little to the Left"
+ },
+ {
+  "titleId": "PPSA14231_00",
+  "nome": "PlateUp!",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP5634-PPSA14231_00-0599385207460473",
+  "normalizado": "plateup",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1599600,
+  "nomeSteam": "PlateUp!"
+ },
+ {
+  "titleId": "PPSA10054_00",
+  "nome": "Banishers: Ghosts of New Eden",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4133-PPSA10054_00-NEWWORLDGAME0000",
+  "normalizado": "banishers ghosts of new eden",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1493640,
+  "nomeSteam": "Banishers: Ghosts of New Eden"
+ },
+ {
+  "titleId": "PPSA01413_00",
+  "nome": "HELLDIVERS™ 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA01413_00-HELLDIVERS200000",
+  "normalizado": "helldivers 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 553850,
+  "nomeSteam": "HELLDIVERS™ 2"
+ },
+ {
+  "titleId": "PPSA09742_00",
+  "nome": "Insurgency: Sandstorm [PS4 & PS5]",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4133-PPSA09742_00-INSURGENCYSANDST",
+  "normalizado": "insurgency sandstorm",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 581320,
+  "nomeSteam": "Insurgency: Sandstorm"
+ },
+ {
+  "titleId": "PPSA06435_00",
+  "nome": "Like a Dragon: Infinite Wealth PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0177-PPSA06435_00-LIKEADRAGON80000",
+  "normalizado": "like a dragon infinite wealth",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2072450,
+  "nomeSteam": "Like a Dragon: Infinite Wealth"
+ },
+ {
+  "titleId": "PPSA10662_00",
+  "nome": "The Last of Us™ Part II Remastered",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA10662_00-THELASTOFUSPART2",
+  "normalizado": "the last of us part ii remastered",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2531310,
+  "nomeSteam": "The Last of Us™ Part II Remastered"
+ },
+ {
+  "titleId": "PPSA10067_00",
+  "nome": "Prince of Persia The Lost Crown",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-PPSA10067_00-MEMSTDED00000000",
+  "normalizado": "prince of persia the lost crown",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2751000,
+  "nomeSteam": "Prince of Persia The Lost Crown"
+ },
+ {
+  "titleId": "PPSA18454_00",
+  "nome": "Poppy Playtime: Chapter 1",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP8103-PPSA18454_00-0936750542714392",
+  "outrosTitleIds": [
+   "CUSA45274_00"
+  ],
+  "normalizado": "poppy playtime chapter 1",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA18886_00",
+  "nome": "Five Nights at Freddy's: Help Wanted 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0638-PPSA18886_00-FNAFHELPWANTEDP2",
+  "normalizado": "five nights at freddys help wanted 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2287520,
+  "nomeSteam": "Five Nights at Freddy's: Help Wanted 2"
+ },
+ {
+  "titleId": "PPSA16602_00",
+  "nome": "Granblue Fantasy Versus: Rising Standard Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP5460-PPSA16602_00-GBVSRSTD00000001",
+  "normalizado": "granblue fantasy versus rising",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2157560,
+  "nomeSteam": "Granblue Fantasy Versus: Rising"
+ },
+ {
+  "titleId": "PPSA01576_00",
+  "nome": "Avatar: Frontiers of Pandora™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-PPSA01576_00-AVATAR2GAME00001",
+  "normalizado": "avatar frontiers of pandora",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2840770,
+  "nomeSteam": "Avatar: Frontiers of Pandora™"
+ },
+ {
+  "titleId": "PPSA16617_00",
+  "nome": "The Lord of the Rings: Return to Moria™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP7583-PPSA16617_00-0214089695784057",
+  "normalizado": "the lord of the rings return to moria",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2933130,
+  "nomeSteam": "The Lord of the Rings: Return to Moria™"
+ },
+ {
+  "titleId": "PPSA18328_00",
+  "nome": "Five Nights at Freddy's: Help Wanted - Full Time Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0638-PPSA18328_00-0008371569751518",
+  "normalizado": "five nights at freddys help wanted full time",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA09955_00",
+  "nome": "Bluey: The Videogame",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3824-PPSA09955_00-BUEYBASEGAME0001",
+  "normalizado": "bluey the videogame",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2078350,
+  "nomeSteam": "Bluey: The Videogame"
+ },
+ {
+  "titleId": "PPSA17225_00",
+  "nome": "Coral Island",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3864-PPSA17225_00-CORALISLANDPS5NA",
+  "normalizado": "coral island",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1158160,
+  "nomeSteam": "Coral Island"
+ },
+ {
+  "titleId": "PPSA06425_00",
+  "nome": "The Invincible",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6520-PPSA06425_00-8440883895336757",
+  "normalizado": "the invincible",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 731040,
+  "nomeSteam": "The Invincible"
+ },
+ {
+  "titleId": "PPSA07056_00",
+  "nome": "Coffee Talk",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP5258-PPSA07056_00-5059957550022516",
+  "normalizado": "coffee talk",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 914800,
+  "nomeSteam": "Coffee Talk"
+ },
+ {
+  "titleId": "PPSA09682_00",
+  "nome": "Hotline Miami",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3643-PPSA09682_00-4803096615716929",
+  "outrosTitleIds": [
+   "CUSA00486_00"
+  ],
+  "normalizado": "hotline miami",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 219150,
+  "nomeSteam": "Hotline Miami"
+ },
+ {
+  "titleId": "PPSA11355_00",
+  "nome": "Hotline Miami 2: Wrong Number",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3643-PPSA11355_00-3716880328179244",
+  "outrosTitleIds": [
+   "CUSA00368_00"
+  ],
+  "normalizado": "hotline miami 2 wrong number",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 274170,
+  "nomeSteam": "Hotline Miami 2: Wrong Number"
+ },
+ {
+  "titleId": "PPSA03016_00",
+  "nome": "Marvel’s Spider-Man 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA03016_00-MARVELSPIDERMAN2",
+  "normalizado": "marvels spider man 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2651280,
+  "nomeSteam": "Marvel's Spider-Man 2"
+ },
+ {
+  "titleId": "PPSA06416_00",
+  "nome": "Wizard with a Gun",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3643-PPSA06416_00-7992194873723757",
+  "normalizado": "wizard with a gun",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1150530,
+  "nomeSteam": "Wizard with a Gun"
+ },
+ {
+  "titleId": "PPSA08876_00",
+  "nome": "ENDLESS™ Dungeon - Definitive Edition PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0177-PPSA08876_00-ENDLESSDELUXENA0",
+  "normalizado": "endless dungeon",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1485590,
+  "nomeSteam": "ENDLESS Dungeon™ - Definitive Edition"
+ },
+ {
+  "titleId": "PPSA09850_00",
+  "nome": "Overpass 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6665-PPSA09850_00-OP20000000000000",
+  "normalizado": "overpass 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1830630,
+  "nomeSteam": "Overpass 2"
+ },
+ {
+  "titleId": "PPSA15317_00",
+  "nome": "UNO®",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-PPSA15317_00-UBSFTUNOSTANDARD",
+  "normalizado": "uno",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 470220,
+  "nomeSteam": "UNO"
+ },
+ {
+  "titleId": "PPSA07230_00",
+  "nome": "Assassin's Creed® Mirage",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-PPSA07230_00-EDITIONSTANDARD0",
+  "normalizado": "assassins creed mirage",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 3035570,
+  "nomeSteam": "Assassin's Creed Mirage"
+ },
+ {
+  "titleId": "PPSA15350_00",
+  "nome": "Trepang2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4064-PPSA15350_00-TREPANG200000000",
+  "normalizado": "trepang2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1164940,
+  "nomeSteam": "Trepang2"
+ },
+ {
+  "titleId": "PPSA07421_00",
+  "nome": "Fate/Samurai Remnant(PS4 & PS5)",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4108-PPSA07421_00-GAME000000000000",
+  "normalizado": "fate samurai remnant",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1902690,
+  "nomeSteam": "Fate/Samurai Remnant"
+ },
+ {
+  "titleId": "PPSA09189_00",
+  "nome": "PAW Patrol World",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3824-PPSA09189_00-0884984015825227",
+  "normalizado": "paw patrol world",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1952520,
+  "nomeSteam": "PAW Patrol World"
+ },
+ {
+  "titleId": "PPSA02794_00",
+  "nome": "Tales of ARISE - Beyond the Dawn Edition PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0700-PPSA02794_00-BTDEDITION000000",
+  "normalizado": "tales of arise beyond the dawn edition",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07570_00",
+  "nome": "Mortal Kombat™ 1",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1018-PPSA07570_00-MKONE00000000000",
+  "normalizado": "mortal kombat 1",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1971870,
+  "nomeSteam": "Mortal Kombat 1"
+ },
+ {
+  "titleId": "CUSA26571_00",
+  "nome": "The Crew Motorfest",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA26571_00-THECREWORL000000",
+  "normalizado": "the crew motorfest",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2698940,
+  "nomeSteam": "The Crew Motorfest"
+ },
+ {
+  "titleId": "PPSA02838_00",
+  "nome": "The Crew Motorfest Cross-Gen Bundle",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-PPSA02838_00-THECREWORL000000",
+  "normalizado": "the crew motorfest cross gen bundle",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA09546_00",
+  "nome": "You Suck at Parking®",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6287-PPSA09546_00-6666642723851637",
+  "normalizado": "you suck at parking",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 837880,
+  "nomeSteam": "You Suck at Parking® - Complete Edition"
+ },
+ {
+  "titleId": "PPSA08056_00",
+  "nome": "Under The Waves",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1642-PPSA08056_00-SUB0000000000001",
+  "normalizado": "under the waves",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1975440,
+  "nomeSteam": "Under The Waves"
+ },
+ {
+  "titleId": "PPSA13580_00",
+  "nome": "Blasphemous 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4064-PPSA13580_00-BLASPHEMOUS20000",
+  "normalizado": "blasphemous 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2114740,
+  "nomeSteam": "Blasphemous 2"
+ },
+ {
+  "titleId": "PPSA06380_00",
+  "nome": "HUMANKIND™ PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0177-PPSA06380_00-HUMANKINDNA00000",
+  "normalizado": "humankind",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1124300,
+  "nomeSteam": "HUMANKIND™"
+ },
+ {
+  "titleId": "PPSA13225_00",
+  "nome": "Venba",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP7535-PPSA13225_00-0504102613892231",
+  "normalizado": "venba",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1491670,
+  "nomeSteam": "Venba"
+ },
+ {
+  "titleId": "CUSA08801_00",
+  "nome": "Undertale",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3893-CUSA08801_00-0414152186658084",
+  "normalizado": "undertale",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 391540,
+  "nomeSteam": "Undertale"
+ },
+ {
+  "titleId": "CUSA42180_00",
+  "nome": "MORDHAU",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6686-CUSA42180_00-0640934531538601",
+  "outrosTitleIds": [
+   "PPSA07432_00"
+  ],
+  "normalizado": "mordhau",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 629760,
+  "nomeSteam": "MORDHAU"
+ },
+ {
+  "titleId": "PPSA08499_00",
+  "nome": "Rain World",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3385-PPSA08499_00-RAINWORLDNAPS500",
+  "outrosTitleIds": [
+   "CUSA04196_00"
+  ],
+  "normalizado": "rain world",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 312520,
+  "nomeSteam": "Rain World"
+ },
+ {
+  "titleId": "PPSA15552_00",
+  "nome": "Dead Cells (PS4® & PS5®)",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4016-PPSA15552_00-DEADCELLSPS5SIEA",
+  "normalizado": "dead cells",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 588650,
+  "nomeSteam": "Dead Cells"
+ },
+ {
+  "titleId": "PPSA11540_00",
+  "nome": "STORY OF SEASONS: A Wonderful life",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1023-PPSA11540_00-WONDERFULLIFE000",
+  "normalizado": "story of seasons a wonderful life",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2111170,
+  "nomeSteam": "STORY OF SEASONS: A Wonderful Life"
+ },
+ {
+  "titleId": "PPSA10664_00",
+  "nome": "FINAL FANTASY XVI",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0082-PPSA10664_00-FF16SIEA00000002",
+  "normalizado": "final fantasy xvi",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2515020,
+  "nomeSteam": "FINAL FANTASY XVI"
+ },
+ {
+  "titleId": "PPSA06381_00",
+  "nome": "Crime Boss: Rockay City",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4040-PPSA06381_00-UPSIEACAREXBEARX",
+  "normalizado": "crime boss rockay city",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2933080,
+  "nomeSteam": "Crime Boss: Rockay City"
+ },
+ {
+  "titleId": "PPSA09523_00",
+  "nome": "Killer Frequency",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4064-PPSA09523_00-KILLERFREQUENCY0",
+  "normalizado": "killer frequency",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1903620,
+  "nomeSteam": "Killer Frequency"
+ },
+ {
+  "titleId": "PPSA06775_00",
+  "nome": "Bus Simulator 21 Next Stop",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2565-PPSA06775_00-CESD663890000000",
+  "normalizado": "bus simulator 21 next stop",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 976590,
+  "nomeSteam": "Bus Simulator 21 Next Stop"
+ },
+ {
+  "titleId": "CUSA14150_00",
+  "nome": "HUMANITY",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0751-CUSA14150_00-HUMANITYGAME0000",
+  "outrosTitleIds": [
+   "PPSA03771_00"
+  ],
+  "normalizado": "humanity",
+  "status": "duvida",
+  "score": 84.2,
+  "appid": 2357950,
+  "nomeSteam": "Q2 HUMANITY"
+ },
+ {
+  "titleId": "PPSA03080_00",
+  "nome": "Tin Hearts",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4382-PPSA03080_00-TINHEARTS0000000",
+  "normalizado": "tin hearts",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1831700,
+  "nomeSteam": "Tin Hearts"
+ },
+ {
+  "titleId": "PPSA08252_00",
+  "nome": "Space Engineers PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6922-PPSA08252_00-1309870747195329",
+  "normalizado": "space engineers",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 244850,
+  "nomeSteam": "Space Engineers"
+ },
+ {
+  "titleId": "CUSA12824_00",
+  "nome": "Hogwarts Legacy PS4 Version",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1018-CUSA12824_00-HOGWARTSLEGACY01",
+  "outrosTitleIds": [
+   "PPSA01593_00"
+  ],
+  "normalizado": "hogwarts",
+  "status": "nao_ligado",
+  "score": 69.6,
+  "appid": 990080,
+  "nomeSteam": "Hogwarts Legacy"
+ },
+ {
+  "titleId": "PPSA01467_00",
+  "nome": "Marvel's Spider-Man Remastered",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA01467_00-MARVELSSPIDERMAN",
+  "normalizado": "marvels spider man remastered",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1817070,
+  "nomeSteam": "Marvel’s Spider-Man Remastered"
+ },
+ {
+  "titleId": "PPSA09425_00",
+  "nome": "Bramble: The Mountain King",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1260-PPSA09425_00-0863551605945340",
+  "normalizado": "bramble the mountain king",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1623940,
+  "nomeSteam": "Bramble: The Mountain King"
+ },
+ {
+  "titleId": "PPSA07052_00",
+  "nome": "Coffee Talk Episode 2: Hibiscus & Butterfly",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP5258-PPSA07052_00-2240926562133962",
+  "normalizado": "coffee talk episode 2 hibiscus and butterfly",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1663220,
+  "nomeSteam": "Coffee Talk Episode 2: Hibiscus & Butterfly"
+ },
+ {
+  "titleId": "PPSA13630_00",
+  "nome": "Citizen Sleeper",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP5480-PPSA13630_00-CITIZENSLEEPER00",
+  "normalizado": "citizen sleeper",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1578650,
+  "nomeSteam": "Citizen Sleeper"
+ },
+ {
+  "titleId": "PPSA09077_00",
+  "nome": "DREDGE",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4064-PPSA09077_00-0441220012296936",
+  "normalizado": "dredge",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1562430,
+  "nomeSteam": "DREDGE"
+ },
+ {
+  "titleId": "PPSA08520_00",
+  "nome": "Atelier Ryza 3: Alchemist of the End & the Secret Key (PS4 & PS5)",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4108-PPSA08520_00-RYZA300000MASTER",
+  "normalizado": "atelier ryza 3 alchemist of the end and the secret key",
+  "status": "ligado",
+  "score": 97.3,
+  "appid": 3365050,
+  "nomeSteam": "Atelier Ryza 3: Alchemist of the End & the Secret Key DX"
+ },
+ {
+  "titleId": "CUSA18990_00",
+  "nome": "The Settlers®: New Allies",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA18990_00-UBISOFTSETTLERSR",
+  "normalizado": "the settlers new allies",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2750080,
+  "nomeSteam": "The Settlers: New Allies"
+ },
+ {
+  "titleId": "PPSA04716_00",
+  "nome": "Anno 1800",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-PPSA04716_00-ANNO1800PS000000",
+  "normalizado": "anno 1800",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 916440,
+  "nomeSteam": "Anno 1800"
+ },
+ {
+  "titleId": "PPSA08772_00",
+  "nome": "Wo Long: Fallen Dynasty (PS4 & PS5)",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4108-PPSA08772_00-WOLONG0000000000",
+  "normalizado": "wo long fallen dynasty",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1448440,
+  "nomeSteam": "Wo Long: Fallen Dynasty"
+ },
+ {
+  "titleId": "PPSA02856_00",
+  "nome": "SEASON: A letter to the future PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3901-PPSA02856_00-SEASONGAMEPS5NA0",
+  "normalizado": "season a letter to the future",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 695330,
+  "nomeSteam": "SEASON: A letter to the future"
+ },
+ {
+  "titleId": "CUSA29140_00",
+  "nome": "ODDBALLERS",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA29140_00-GAME000000000000",
+  "normalizado": "oddballers",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1064070,
+  "nomeSteam": "OddBallers"
+ },
+ {
+  "titleId": "PPSA05424_00",
+  "nome": "World War Z: Year 1 Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6856-PPSA05424_00-WWZGAME000000PS5",
+  "outrosTitleIds": [
+   "CUSA14046_00"
+  ],
+  "normalizado": "world war z year 1",
+  "status": "duvida",
+  "score": 81.8,
+  "appid": 2243210,
+  "nomeSteam": "World War Z: Year 1 Upgrade"
+ },
+ {
+  "titleId": "PPSA12230_00",
+  "nome": "A Space for the Unbound",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP5258-PPSA12230_00-6374691671740551",
+  "outrosTitleIds": [
+   "CUSA39156_00"
+  ],
+  "normalizado": "a space for the unbound",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1201270,
+  "nomeSteam": "A Space for the Unbound"
+ },
+ {
+  "titleId": "PPSA09803_00",
+  "nome": "GRIS | PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3643-PPSA09803_00-0213898888783272",
+  "outrosTitleIds": [
+   "CUSA16694_00"
+  ],
+  "normalizado": "gris",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 683320,
+  "nomeSteam": "GRIS"
+ },
+ {
+  "titleId": "PPSA02777_00",
+  "nome": "Syberia - The World Before",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1475-PPSA02777_00-SYBERIA4PS5000US",
+  "normalizado": "syberia the world before",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1410640,
+  "nomeSteam": "Syberia: The World Before"
+ },
+ {
+  "titleId": "PPSA05830_00",
+  "nome": "Police Simulator: Patrol Officers",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2565-PPSA05830_00-6357358955359147",
+  "normalizado": "police simulator patrol officers",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 997010,
+  "nomeSteam": "Police Simulator: Patrol Officers"
+ },
+ {
+  "titleId": "CUSA34384_00",
+  "nome": "God of War Ragnarök",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA34384_00-GOWRAGNAROK00000",
+  "outrosTitleIds": [
+   "PPSA08329_00"
+  ],
+  "normalizado": "god of war ragnarok",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2322010,
+  "nomeSteam": "God of War Ragnarök"
+ },
+ {
+  "titleId": "PPSA10122_00",
+  "nome": "Return to Monkey Island",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3643-PPSA10122_00-RTMIPS5SIEA00000",
+  "normalizado": "return to monkey island",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2060130,
+  "nomeSteam": "Return to Monkey Island"
+ },
+ {
+  "titleId": "PPSA07580_00",
+  "nome": "WRC Generations – The FIA WRC Official Game",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6665-PPSA07580_00-WRCG000000000000",
+  "normalizado": "wrc generations the fia wrc official game",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1953520,
+  "nomeSteam": "WRC Generations – The FIA WRC Official Game"
+ },
+ {
+  "titleId": "PPSA05109_00",
+  "nome": "Persona 5 Royal",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0177-PPSA05109_00-P5RGAME000000000",
+  "normalizado": "persona 5 royal",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1687950,
+  "nomeSteam": "Persona 5 Royal"
+ },
+ {
+  "titleId": "PPSA07576_00",
+  "nome": "No More Heroes 3",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1023-PPSA07576_00-NOMOREHEROES3002",
+  "normalizado": "no more heroes 3",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1744330,
+  "nomeSteam": "No More Heroes 3"
+ },
+ {
+  "titleId": "PPSA05520_00",
+  "nome": "PAW Patrol: Grand Prix",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3824-PPSA05520_00-PAWRACER00000003",
+  "normalizado": "paw patrol grand prix",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1770490,
+  "nomeSteam": "PAW Patrol: Grand Prix"
+ },
+ {
+  "titleId": "PPSA08358_00",
+  "nome": "Ben 10: Power Trip",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3824-PPSA08358_00-6955715158927034",
+  "normalizado": "ben 10 power trip",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1063040,
+  "nomeSteam": "Ben 10: Power Trip"
+ },
+ {
+  "titleId": "PPSA08353_00",
+  "nome": "Ice Age: Scrat's Nutty Adventure",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3824-PPSA08353_00-7202971474897046",
+  "normalizado": "ice age scrats nutty adventure",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 751060,
+  "nomeSteam": "Ice Age Scrat's Nutty Adventure"
+ },
+ {
+  "titleId": "PPSA06511_00",
+  "nome": "Session: Skate Sim",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6665-PPSA06511_00-SSSG000000000000",
+  "normalizado": "session skate sim",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 861650,
+  "nomeSteam": "Session: Skate Sim"
+ },
+ {
+  "titleId": "PPSA04379_00",
+  "nome": "Construction Simulator",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2565-PPSA04379_00-8001017598364664",
+  "normalizado": "construction simulator",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1273400,
+  "nomeSteam": "Construction Simulator"
+ },
+ {
+  "titleId": "PPSA03396_00",
+  "nome": "The Last of Us™ Part I",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA03396_00-THELASTOFUSPART1",
+  "normalizado": "the last of us part i",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1888930,
+  "nomeSteam": "The Last of Us™ Part I"
+ },
+ {
+  "titleId": "PPSA08026_00",
+  "nome": "PAW Patrol Mighty Pups Save Adventure Bay",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3824-PPSA08026_00-7603130782011854",
+  "normalizado": "paw patrol mighty pups save adventure bay",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1374990,
+  "nomeSteam": "PAW Patrol Mighty Pups Save Adventure Bay"
+ },
+ {
+  "titleId": "PPSA08024_00",
+  "nome": "PAW Patrol The Movie: Adventure City Calls",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3824-PPSA08024_00-3138616344796179",
+  "normalizado": "paw patrol the movie adventure city calls",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1434310,
+  "nomeSteam": "PAW Patrol The Movie: Adventure City Calls"
+ },
+ {
+  "titleId": "PPSA05214_00",
+  "nome": "Thymesia",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4064-PPSA05214_00-0984199900323554",
+  "normalizado": "thymesia",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1343240,
+  "nomeSteam": "Thymesia"
+ },
+ {
+  "titleId": "PPSA03663_00",
+  "nome": "Arcade Paradise PS4™ & PS5™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4382-PPSA03663_00-ARCADEPARADISEP5",
+  "normalizado": "arcade paradise",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1388870,
+  "nomeSteam": "Arcade Paradise"
+ },
+ {
+  "titleId": "PPSA03645_00",
+  "nome": "Two Point Campus",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0177-PPSA03645_00-CAMPUSNA00000000",
+  "normalizado": "two point campus",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1649080,
+  "nomeSteam": "Two Point Campus"
+ },
+ {
+  "titleId": "CUSA31885_00",
+  "nome": "STORY OF SEASONS: Pioneers of Olive Town",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1023-CUSA31885_00-ZERO000000000000",
+  "normalizado": "story of seasons pioneers of olive town",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1392960,
+  "nomeSteam": "STORY OF SEASONS: Pioneers of Olive Town"
+ },
+ {
+  "titleId": "CUSA27237_00",
+  "nome": "Rabbids®: Party of Legends",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA27237_00-GAME000000000000",
+  "normalizado": "rabbids party of legends",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA04137_00",
+  "nome": "Deliver Us The Moon PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4382-PPSA04137_00-DUTMPS5000000000",
+  "normalizado": "deliver us the moon",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 428660,
+  "nomeSteam": "Deliver Us The Moon"
+ },
+ {
+  "titleId": "PPSA04579_00",
+  "nome": "The Gardens Between",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4266-PPSA04579_00-GARDENSBETWEEN00",
+  "normalizado": "the gardens between",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 600990,
+  "nomeSteam": "The Gardens Between"
+ },
+ {
+  "titleId": "PPSA05030_00",
+  "nome": "Ghost of Tsushima DIRECTOR’S CUT (PlayStation Plus)",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA05030_00-GHOSTDCPS5PSPLUS",
+  "normalizado": "ghost of tsushima directors cut",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2215430,
+  "nomeSteam": "Ghost of Tsushima DIRECTOR'S CUT"
+ },
+ {
+  "titleId": "PPSA05755_00",
+  "nome": "Orcs Must Die! 3 PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2184-PPSA05755_00-ORCSMUSTDIE3PS5V",
+  "normalizado": "orcs must die 3",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1522820,
+  "nomeSteam": "Orcs Must Die! 3"
+ },
+ {
+  "titleId": "CUSA34563_00",
+  "nome": "Assassin’s Creed® Chronicles: China",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA34563_00-ACCCSIEAFULLGAME",
+  "normalizado": "assassins creed chronicles china",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 354380,
+  "nomeSteam": "Assassin’s Creed® Chronicles: China"
+ },
+ {
+  "titleId": "PPSA01685_00",
+  "nome": "Sniper Elite 5 PS4™ & PS5™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4363-PPSA01685_00-SNIPERELITE50000",
+  "normalizado": "sniper elite 5",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1029690,
+  "nomeSteam": "Sniper Elite 5"
+ },
+ {
+  "titleId": "PPSA06929_00",
+  "nome": "DEADCRAFT",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1023-PPSA06929_00-DEADCRAFTPS50002",
+  "normalizado": "deadcraft",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1702260,
+  "nomeSteam": "DEADCRAFT"
+ },
+ {
+  "titleId": "PPSA04293_00",
+  "nome": "Salt and Sacrifice",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0613-PPSA04293_00-6980832032208657",
+  "normalizado": "salt and sacrifice",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1437400,
+  "nomeSteam": "Salt and Sacrifice"
+ },
+ {
+  "titleId": "PPSA05103_00",
+  "nome": "This War of Mine: Final Cut",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4361-PPSA05103_00-TWOMFINALCUT0001",
+  "normalizado": "this war of mine final cut",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA04747_00",
+  "nome": "Chernobylite Complete Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP5580-PPSA04747_00-CHERNOBYLPS5SIEA",
+  "outrosTitleIds": [
+   "CUSA28036_00"
+  ],
+  "normalizado": "chernobylite",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1016800,
+  "nomeSteam": "Chernobylite Complete Edition"
+ },
+ {
+  "titleId": "PPSA02307_00",
+  "nome": "Crusader Kings III",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4139-PPSA02307_00-TTL0000000000001",
+  "normalizado": "crusader kings iii",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1158310,
+  "nomeSteam": "Crusader Kings III"
+ },
+ {
+  "titleId": "PPSA05925_00",
+  "nome": "ANNO: Mutationem Collector's Edition PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6305-PPSA05925_00-7779893283764094",
+  "normalizado": "anno mutationem collectors edition",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA05045_00",
+  "nome": "Hotel Transylvania: Scary-Tale Adventures",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3824-PPSA05045_00-0455247049774329",
+  "normalizado": "hotel transylvania scary tale adventures",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1433500,
+  "nomeSteam": "Hotel Transylvania: Scary-Tale Adventures"
+ },
+ {
+  "titleId": "PPSA03766_00",
+  "nome": "FAR: Changing Tides PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2514-PPSA03766_00-FARCHANGINGTIDES",
+  "normalizado": "far changing tides",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1570010,
+  "nomeSteam": "FAR: Changing Tides"
+ },
+ {
+  "titleId": "CUSA24282_00",
+  "nome": "Roguebook",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4008-CUSA24282_00-RBK0000000000000",
+  "outrosTitleIds": [
+   "PPSA02077_00"
+  ],
+  "normalizado": "roguebook",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1076200,
+  "nomeSteam": "Roguebook"
+ },
+ {
+  "titleId": "PPSA03847_00",
+  "nome": "Assetto Corsa Competizione",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4040-PPSA03847_00-ACCOMPPS50000000",
+  "outrosTitleIds": [
+   "CUSA17301_00"
+  ],
+  "normalizado": "assetto corsa competizione",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 805550,
+  "nomeSteam": "Assetto Corsa Competizione"
+ },
+ {
+  "titleId": "PPSA04072_00",
+  "nome": "Horizon Forbidden West™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA04072_00-FORBIDDENWESTPS5",
+  "outrosTitleIds": [
+   "CUSA28561_00"
+  ],
+  "normalizado": "horizon forbidden west",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2420110,
+  "nomeSteam": "Horizon Forbidden West™ Complete Edition"
+ },
+ {
+  "titleId": "PPSA03974_00",
+  "nome": "Cyberpunk 2077",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4497-PPSA03974_00-0000000000000CP1",
+  "normalizado": "cyberpunk 2077",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1091500,
+  "nomeSteam": "Cyberpunk 2077"
+ },
+ {
+  "titleId": "PPSA02261_00",
+  "nome": "Dying Light 2 Stay Human PS4&PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3050-PPSA02261_00-DL2GAME0000000US",
+  "normalizado": "dying light 2 stay human",
+  "status": "duvida",
+  "score": 84.2,
+  "appid": 534380,
+  "nomeSteam": "Dying Light 2 Stay Human: Reloaded Edition"
+ },
+ {
+  "titleId": "PPSA05389_00",
+  "nome": "UNCHARTED: Legacy of Thieves Collection",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA05389_00-UNCHARTED4R00000",
+  "normalizado": "uncharted legacy of thieves collection",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1659420,
+  "nomeSteam": "UNCHARTED™: Legacy of Thieves Collection"
+ },
+ {
+  "titleId": "PPSA04038_00",
+  "nome": "PJ Masks: Heroes of the Night",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3824-PPSA04038_00-2121734462208482",
+  "normalizado": "pj masks heroes of the night",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1635600,
+  "nomeSteam": "PJ MASKS: HEROES OF THE NIGHT"
+ },
+ {
+  "titleId": "PPSA01518_00",
+  "nome": "Tom Clancy’s Rainbow Six® Extraction PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-PPSA01518_00-STANDARDEDITION0",
+  "normalizado": "tom clancys rainbow six extraction",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2379390,
+  "nomeSteam": "Tom Clancy’s Rainbow Six® Extraction"
+ },
+ {
+  "titleId": "PPSA03705_00",
+  "nome": "My Friend Peppa Pig",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3824-PPSA03705_00-8652666117318371",
+  "normalizado": "my friend peppa pig",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1635590,
+  "nomeSteam": "My Friend Peppa Pig"
+ },
+ {
+  "titleId": "CUSA29007_00",
+  "nome": "Far Cry® 3 Blood Dragon Classic Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA29007_00-FC3BDMASTERPS400",
+  "normalizado": "far cry 3 blood dragon classic",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA26329_00",
+  "nome": "MONOPOLY Madness",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA26329_00-MONOPOLYGAME0000",
+  "normalizado": "monopoly madness",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2383760,
+  "nomeSteam": "Monopoly Madness"
+ },
+ {
+  "titleId": "CUSA27918_00",
+  "nome": "Rune Factory 4 Special",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1023-CUSA27918_00-RUNEFACTORY4SP00",
+  "normalizado": "rune factory 4 special",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1580240,
+  "nomeSteam": "Rune Factory 4 Special"
+ },
+ {
+  "titleId": "CUSA11952_00",
+  "nome": "Stick Fight: The Game",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3456-CUSA11952_00-STICKFIGHTGAME00",
+  "normalizado": "stick fight the game",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 674940,
+  "nomeSteam": "Stick Fight: The Game"
+ },
+ {
+  "titleId": "CUSA15501_00",
+  "nome": "Surviving the Aftermath",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4139-CUSA15501_00-STA0000000000000",
+  "normalizado": "surviving the aftermath",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 684450,
+  "nomeSteam": "Surviving the Aftermath"
+ },
+ {
+  "titleId": "PPSA03746_00",
+  "nome": "The Elder Scrolls V: Skyrim Special Edition - PS5 & PS4",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1003-PPSA03746_00-TESVSKYRIM000000",
+  "normalizado": "the elder scrolls v skyrim",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 489830,
+  "nomeSteam": "The Elder Scrolls V: Skyrim Special Edition"
+ },
+ {
+  "titleId": "PPSA01374_00",
+  "nome": "Riders Republic™ PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-PPSA01374_00-MADSTANDARTED000",
+  "normalizado": "riders republic",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2290180,
+  "nomeSteam": "Riders Republic"
+ },
+ {
+  "titleId": "PPSA03217_00",
+  "nome": "Tails Noir",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2320-PPSA03217_00-BACKBONEOPS5SIEA",
+  "normalizado": "tails noir",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 865610,
+  "nomeSteam": "Tails Noir"
+ },
+ {
+  "titleId": "CUSA26005_00",
+  "nome": "STORY OF SEASONS: Friends of Mineral Town",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1023-CUSA26005_00-0000000000000000",
+  "normalizado": "story of seasons friends of mineral town",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 978780,
+  "nomeSteam": "STORY OF SEASONS: Friends of Mineral Town"
+ },
+ {
+  "titleId": "PPSA01748_00",
+  "nome": "Marvel's Guardians of the Galaxy PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0082-PPSA01748_00-DXM0000000000001",
+  "normalizado": "marvels guardians of the galaxy",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1088850,
+  "nomeSteam": "Marvel's Guardians of the Galaxy"
+ },
+ {
+  "titleId": "PPSA01695_00",
+  "nome": "Back 4 Blood: Standard Edition PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1018-PPSA01695_00-BACK4BLOOD000000",
+  "normalizado": "back 4 blood",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 924970,
+  "nomeSteam": "Back 4 Blood"
+ },
+ {
+  "titleId": "PPSA01876_00",
+  "nome": "FARCRY 6",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-PPSA01876_00-FC6EDSTANDARD000",
+  "normalizado": "farcry 6",
+  "status": "ligado",
+  "score": 94.1,
+  "appid": 2369390,
+  "nomeSteam": "Far Cry® 6"
+ },
+ {
+  "titleId": "PPSA03686_00",
+  "nome": "art of rally",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1622-PPSA03686_00-0251614333719849",
+  "normalizado": "art of rally",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 550320,
+  "nomeSteam": "art of rally"
+ },
+ {
+  "titleId": "PPSA02422_00",
+  "nome": "Hell Let Loose",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4064-PPSA02422_00-1775940659903345",
+  "normalizado": "hell let loose",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 686810,
+  "nomeSteam": "Hell Let Loose"
+ },
+ {
+  "titleId": "CUSA27480_00",
+  "nome": "MELTY BLOOD: TYPE LUMINA",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2772-CUSA27480_00-MBTL000000000000",
+  "normalizado": "melty blood type lumina",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1372280,
+  "nomeSteam": "MELTY BLOOD: TYPE LUMINA"
+ },
+ {
+  "titleId": "PPSA01969_00",
+  "nome": "DEATH STRANDING DIRECTOR’S CUT",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA01969_00-DEATHSTRANDINGUS",
+  "normalizado": "death stranding directors cut",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1850570,
+  "nomeSteam": "DEATH STRANDING DIRECTOR'S CUT"
+ },
+ {
+  "titleId": "CUSA25172_00",
+  "nome": "Embr",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4395-CUSA25172_00-EMBRPS4GAMEUS000",
+  "normalizado": "embr",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1062830,
+  "nomeSteam": "Embr"
+ },
+ {
+  "titleId": "CUSA20360_00",
+  "nome": "Pile Up! Box by Box",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0977-CUSA20360_00-9781553436378311",
+  "normalizado": "pile up box by box",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1109820,
+  "nomeSteam": "Pile Up! Box by Box"
+ },
+ {
+  "titleId": "PPSA04049_00",
+  "nome": "Eldest Souls",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6965-PPSA04049_00-7687793675498205",
+  "normalizado": "eldest souls",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1108590,
+  "nomeSteam": "Eldest Souls"
+ },
+ {
+  "titleId": "PPSA03026_00",
+  "nome": "The Forgotten City",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1309-PPSA03026_00-THEFORGOTTENCITY",
+  "normalizado": "the forgotten city",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 874260,
+  "nomeSteam": "The Forgotten City"
+ },
+ {
+  "titleId": "CUSA24099_00",
+  "nome": "SAMURAI WARRIORS 5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4108-CUSA24099_00-ORIGINGAME000000",
+  "normalizado": "samurai warriors 5",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1591530,
+  "nomeSteam": "SAMURAI WARRIORS 5"
+ },
+ {
+  "titleId": "PPSA01981_00",
+  "nome": "DOOM Eternal Standard Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1003-PPSA01981_00-DOOMETERNALBUNDL",
+  "normalizado": "doom eternal",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 782330,
+  "nomeSteam": "DOOM Eternal"
+ },
+ {
+  "titleId": "PPSA02431_00",
+  "nome": "Human: Fall Flat PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4395-PPSA02431_00-HFFGAME000000PS5",
+  "normalizado": "human fall flat",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 477160,
+  "nomeSteam": "Human Fall Flat"
+ },
+ {
+  "titleId": "PPSA02395_00",
+  "nome": "Metro Exodus",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2047-PPSA02395_00-METROEXODUS0GEN9",
+  "normalizado": "metro exodus",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 412020,
+  "nomeSteam": "Metro Exodus"
+ },
+ {
+  "titleId": "PPSA02017_00",
+  "nome": "The Elder Scrolls Online (PS5)",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1003-PPSA02017_00-OSPREYGAMECLIENT",
+  "outrosTitleIds": [
+   "CUSA00132_00"
+  ],
+  "normalizado": "the elder scrolls online",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 306130,
+  "nomeSteam": "The Elder Scrolls® Online"
+ },
+ {
+  "titleId": "PPSA01473_00",
+  "nome": "Ratchet & Clank: Rift Apart",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA01473_00-RATCHETCLANKRIFT",
+  "normalizado": "ratchet and clank rift apart",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1895880,
+  "nomeSteam": "Ratchet & Clank: Rift Apart"
+ },
+ {
+  "titleId": "PPSA01903_00",
+  "nome": "FINAL FANTASY VII REMAKE INTERGRADE",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0082-PPSA01903_00-5827003902180177",
+  "normalizado": "final fantasy vii remake intergrade",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1462040,
+  "nomeSteam": "FINAL FANTASY VII REMAKE INTERGRADE"
+ },
+ {
+  "titleId": "CUSA26546_00",
+  "nome": "Green Hell PS4 + PS5 Free Upgrade",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP6469-CUSA26546_00-2081545448677124",
+  "normalizado": "green hell free upgrade",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA02183_00",
+  "nome": "Chivalry 2 PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0115-PPSA02183_00-3211965506283656",
+  "normalizado": "chivalry 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1824220,
+  "nomeSteam": "Chivalry 2"
+ },
+ {
+  "titleId": "CUSA24376_00",
+  "nome": "EARTH DEFENSE FORCE:WORLD BROTHERS",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3177-CUSA24376_00-EDFWORLDBROTHER0",
+  "normalizado": "earth defense force world brothers",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1497950,
+  "nomeSteam": "EARTH DEFENSE FORCE: WORLD BROTHERS"
+ },
+ {
+  "titleId": "CUSA19500_00",
+  "nome": "Mass Effect™ Legendary Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0006-CUSA19500_00-METR000000000000",
+  "normalizado": "mass effect legendary",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1328670,
+  "nomeSteam": "Mass Effect™ Legendary Edition"
+ },
+ {
+  "titleId": "PPSA01545_00",
+  "nome": "Call of The Sea",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2320-PPSA01545_00-CALLOFTHESEA0000",
+  "normalizado": "call of the sea",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1042490,
+  "nomeSteam": "Call of the Sea"
+ },
+ {
+  "titleId": "PPSA01556_00",
+  "nome": "Resident Evil Village PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0102-PPSA01556_00-VILLAGEFULLGAMEX",
+  "normalizado": "resident evil village",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1196590,
+  "nomeSteam": "Resident Evil Village"
+ },
+ {
+  "titleId": "PPSA01284_00",
+  "nome": "Returnal",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA01284_00-RETURNALGAME0001",
+  "normalizado": "returnal",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1649240,
+  "nomeSteam": "Returnal™"
+ },
+ {
+  "titleId": "CUSA25164_00",
+  "nome": "Secret Neighbor",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0097-CUSA25164_00-1498554604360333",
+  "normalizado": "secret neighbor",
+  "status": "nao_ligado",
+  "score": 52.6,
+  "appid": 859570,
+  "nomeSteam": "Secret Neighbor: Hello Neighbor Multiplayer"
+ },
+ {
+  "titleId": "CUSA08126_00",
+  "nome": "Oddworld: Soulstorm Enhanced Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4134-CUSA08126_00-OWSOULSTORM00001",
+  "outrosTitleIds": [
+   "PPSA01590_00"
+  ],
+  "normalizado": "oddworld soulstorm",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 619390,
+  "nomeSteam": "Oddworld: Soulstorm Enhanced Edition"
+ },
+ {
+  "titleId": "PPSA01902_00",
+  "nome": "Monster Truck Championship",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4008-PPSA01902_00-MTC0SIEA00000000",
+  "outrosTitleIds": [
+   "CUSA18665_00"
+  ],
+  "normalizado": "monster truck championship",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1209360,
+  "nomeSteam": "Monster Truck Championship"
+ },
+ {
+  "titleId": "CUSA16081_00",
+  "nome": "Two Point Hospital: JUMBO Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0177-CUSA16081_00-8982731268567377",
+  "normalizado": "two point hospital jumbo",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA02114_00",
+  "nome": "Werewolf: The Apocalypse – Earthblood",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4008-PPSA02114_00-WTASIEA000000000",
+  "outrosTitleIds": [
+   "CUSA16865_00"
+  ],
+  "normalizado": "werewolf the apocalypse earthblood",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 679110,
+  "nomeSteam": "Werewolf: The Apocalypse - Earthblood"
+ },
+ {
+  "titleId": "CUSA20414_00",
+  "nome": "Ys IX: Monstrum Nox",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1063-CUSA20414_00-YSIXMONSTRUMNOX0",
+  "normalizado": "ys ix monstrum nox",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1351630,
+  "nomeSteam": "Ys IX: Monstrum Nox"
+ },
+ {
+  "titleId": "PPSA02408_00",
+  "nome": "The Pedestrian",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2373-PPSA02408_00-THEPEDESTRIAN001",
+  "normalizado": "the pedestrian",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 466630,
+  "nomeSteam": "The Pedestrian"
+ },
+ {
+  "titleId": "CUSA20207_00",
+  "nome": "PHOGS!",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2680-CUSA20207_00-PHOGS000000000US",
+  "normalizado": "phogs",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 850320,
+  "nomeSteam": "PHOGS!"
+ },
+ {
+  "titleId": "PPSA01507_00",
+  "nome": "Immortals Fenyx Rising™ PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-PPSA01507_00-GAME000000000000",
+  "normalizado": "immortals fenyx rising",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2221920,
+  "nomeSteam": "Immortals Fenyx Rising"
+ },
+ {
+  "titleId": "CUSA17744_00",
+  "nome": "Empire of Sin",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4139-CUSA17744_00-EMPIREOFSINNA001",
+  "normalizado": "empire of sin",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 604540,
+  "nomeSteam": "Empire of Sin"
+ },
+ {
+  "titleId": "PPSA01960_00",
+  "nome": "Poker Club PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2070-PPSA01960_00-1496629838153595",
+  "normalizado": "poker club",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1174460,
+  "nomeSteam": "Poker Club"
+ },
+ {
+  "titleId": "PPSA01491_00",
+  "nome": "Assassin's Creed Valhalla",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-PPSA01491_00-GAME000000000000",
+  "normalizado": "assassins creed valhalla",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2208920,
+  "nomeSteam": "Assassin's Creed Valhalla"
+ },
+ {
+  "titleId": "PPSA02048_00",
+  "nome": "Dead by Daylight PS4® & PS5®",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3509-PPSA02048_00-DEADBYDAYLIGHT00",
+  "normalizado": "dead by daylight",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 381210,
+  "nomeSteam": "Dead by Daylight"
+ },
+ {
+  "titleId": "PPSA01342_00",
+  "nome": "Demon's Souls",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA01342_00-DEMONSSOULS00000",
+  "normalizado": "demons souls",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA01861_00",
+  "nome": "Maneater PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0115-PPSA01861_00-MANEATER00000001",
+  "outrosTitleIds": [
+   "CUSA14519_00"
+  ],
+  "normalizado": "maneater",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 629820,
+  "nomeSteam": "Maneater"
+ },
+ {
+  "titleId": "PPSA01411_00",
+  "nome": "Marvel's Spider-Man: Miles Morales PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA01411_00-MARVELSSMMORALES",
+  "normalizado": "marvels spider man miles morales",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1817190,
+  "nomeSteam": "Marvel’s Spider-Man: Miles Morales"
+ },
+ {
+  "titleId": "PPSA02118_00",
+  "nome": "Observer: System Redux",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4176-PPSA02118_00-8840415776217330",
+  "normalizado": "observer system redux",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1386900,
+  "nomeSteam": "Observer: System Redux"
+ },
+ {
+  "titleId": "PPSA01529_00",
+  "nome": "Overcooked! All You Can Eat",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4064-PPSA01529_00-4759077947287005",
+  "normalizado": "overcooked all you can eat",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1243830,
+  "nomeSteam": "Overcooked! All You Can Eat"
+ },
+ {
+  "titleId": "PPSA01289_00",
+  "nome": "Sackboy: A Big Adventure PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-PPSA01289_00-SACKBOYADVENTURE",
+  "normalizado": "sackboy a big adventure",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1599660,
+  "nomeSteam": "Sackboy™: A Big Adventure"
+ },
+ {
+  "titleId": "PPSA01446_00",
+  "nome": "Warhammer: Chaosbane Slayer Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4008-PPSA01446_00-WHCBSIEA00000000",
+  "normalizado": "warhammer chaosbane slayer",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA01487_00",
+  "nome": "Watch Dogs®: Legion PS4 & PS5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-PPSA01487_00-ORWFULLGAME00000",
+  "normalizado": "watch dogs legion",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2239550,
+  "nomeSteam": "Watch Dogs®: Legion"
+ },
+ {
+  "titleId": "CUSA09130_00",
+  "nome": "Sakuna: Of Rice and Ruin",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1023-CUSA09130_00-SAKUNA0000000000",
+  "normalizado": "sakuna of rice and ruin",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1356670,
+  "nomeSteam": "Sakuna: Of Rice and Ruin"
+ },
+ {
+  "titleId": "CUSA20082_00",
+  "nome": "Little Big Workshop",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0977-CUSA20082_00-LBWBASEGAME00000",
+  "normalizado": "little big workshop",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 574720,
+  "nomeSteam": "Little Big Workshop"
+ },
+ {
+  "titleId": "CUSA14889_00",
+  "nome": "Captain Tsubasa: Rise of New Champions",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0700-CUSA14889_00-TSUBASAMAINGAME0",
+  "normalizado": "captain tsubasa rise of new champions",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1163550,
+  "nomeSteam": "Captain Tsubasa: Rise of New Champions"
+ },
+ {
+  "titleId": "CUSA07820_00",
+  "nome": "The Last of Us Part II",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA07820_00-THELASTOFUSPART2",
+  "normalizado": "the last of us part ii",
+  "status": "duvida",
+  "score": 80.0,
+  "appid": 2531310,
+  "nomeSteam": "The Last of Us™ Part II Remastered"
+ },
+ {
+  "titleId": "CUSA11318_00",
+  "nome": "Desperados III",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4389-CUSA11318_00-THQNORDUSDESP000",
+  "normalizado": "desperados iii",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 610370,
+  "nomeSteam": "Desperados III"
+ },
+ {
+  "titleId": "CUSA16084_00",
+  "nome": "West of Dead",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2320-CUSA16084_00-WESTOFDEAD000000",
+  "normalizado": "west of dead",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1016790,
+  "nomeSteam": "West of Dead"
+ },
+ {
+  "titleId": "CUSA17669_00",
+  "nome": "Golf With Your Friends",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4064-CUSA17669_00-GOLFWYFRIENDS000",
+  "normalizado": "golf with your friends",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 431240,
+  "nomeSteam": "Golf With Your Friends"
+ },
+ {
+  "titleId": "CUSA15927_00",
+  "nome": "Fury Unleashed",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2387-CUSA15927_00-FURYUNLEASHED000",
+  "normalizado": "fury unleashed",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 465200,
+  "nomeSteam": "Fury Unleashed"
+ },
+ {
+  "titleId": "CUSA18449_00",
+  "nome": "Stranded Deep",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4968-CUSA18449_00-STRANDEDDEEPSIEA",
+  "normalizado": "stranded deep",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 313120,
+  "nomeSteam": "Stranded Deep"
+ },
+ {
+  "titleId": "CUSA07211_00",
+  "nome": "FINAL FANTASY VII REMAKE",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0082-CUSA07211_00-FFVIIREMAKE00000",
+  "normalizado": "final fantasy vii remake",
+  "status": "duvida",
+  "score": 81.4,
+  "appid": 1462040,
+  "nomeSteam": "FINAL FANTASY VII REMAKE INTERGRADE"
+ },
+ {
+  "titleId": "CUSA15507_00",
+  "nome": "Overpass",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4008-CUSA15507_00-OPSIEA0000000000",
+  "normalizado": "overpass",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 970840,
+  "nomeSteam": "OVERPASS™"
+ },
+ {
+  "titleId": "CUSA17416_00",
+  "nome": "Persona®5 Royal Ultimate Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0177-CUSA17416_00-PERSONA5RULTIMAT",
+  "normalizado": "persona5 royal",
+  "status": "ligado",
+  "score": 96.6,
+  "appid": 1687950,
+  "nomeSteam": "Persona 5 Royal"
+ },
+ {
+  "titleId": "CUSA16697_00",
+  "nome": "Gigantosaurus The Game",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3824-CUSA16697_00-GIGANTOBASEGAME0",
+  "normalizado": "gigantosaurus the game",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1177020,
+  "nomeSteam": "Gigantosaurus The Game"
+ },
+ {
+  "titleId": "CUSA15705_00",
+  "nome": "Townsmen - A Kingdom Rebuilt",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0977-CUSA15705_00-TAKRBASEGAMEUS00",
+  "normalizado": "townsmen a kingdom rebuilt",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 938380,
+  "nomeSteam": "Townsmen - A Kingdom Rebuilt"
+ },
+ {
+  "titleId": "CUSA08010_00",
+  "nome": "Dreams™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA08010_00-DREAMS0000000000",
+  "normalizado": "dreams",
+  "status": "nao_ligado",
+  "score": 60.0,
+  "appid": 1010670,
+  "nomeSteam": "Dungeon Dreams"
+ },
+ {
+  "titleId": "CUSA17121_00",
+  "nome": "AO Tennis 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4008-CUSA17121_00-AO2SIEA000000000",
+  "normalizado": "ao tennis 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1072500,
+  "nomeSteam": "AO Tennis 2"
+ },
+ {
+  "titleId": "CUSA12583_00",
+  "nome": "Zombie Army 4: Dead War",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4363-CUSA12583_00-ZOMBIEARMY400000",
+  "normalizado": "zombie army 4 dead war",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 694280,
+  "nomeSteam": "Zombie Army 4: Dead War"
+ },
+ {
+  "titleId": "CUSA23079_00",
+  "nome": "Untitled Goose Game",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3971-CUSA23079_00-HONKHONKHONKHONK",
+  "normalizado": "untitled goose game",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 837470,
+  "nomeSteam": "Untitled Goose Game"
+ },
+ {
+  "titleId": "CUSA15611_00",
+  "nome": "Bee Simulator",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4008-CUSA15611_00-BEESIEA000000000",
+  "normalizado": "bee simulator",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 914750,
+  "nomeSteam": "Bee Simulator"
+ },
+ {
+  "titleId": "CUSA11260_00",
+  "nome": "DEATH STRANDING",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA11260_00-DEATHSTRAND00001",
+  "normalizado": "death stranding",
+  "status": "nao_ligado",
+  "score": 68.2,
+  "appid": 1850570,
+  "nomeSteam": "DEATH STRANDING DIRECTOR'S CUT"
+ },
+ {
+  "titleId": "CUSA14658_00",
+  "nome": "JUMANJI: The Video Game",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3824-CUSA14658_00-JUMANJIBASEGAME0",
+  "normalizado": "jumanji the video game",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 896950,
+  "nomeSteam": "JUMANJI: The Video Game"
+ },
+ {
+  "titleId": "CUSA11227_00",
+  "nome": "MediEvil",
+  "niveis": [
+   "classicos",
+   "extra"
+  ],
+  "productId": "UP9000-CUSA11227_00-MEDIEVILHD000001",
+  "outrosTitleIds": [
+   "PPSA15811_00"
+  ],
+  "normalizado": "medievil",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA16539_00",
+  "nome": "Cat Quest II",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4293-CUSA16539_00-0000000000000000",
+  "normalizado": "cat quest ii",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 914710,
+  "nomeSteam": "Cat Quest II"
+ },
+ {
+  "titleId": "CUSA15961_00",
+  "nome": "Lonely Mountains: Downhill",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP5180-CUSA15961_00-0000000000000000",
+  "normalizado": "lonely mountains downhill",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 711540,
+  "nomeSteam": "Lonely Mountains: Downhill"
+ },
+ {
+  "titleId": "CUSA10862_00",
+  "nome": "Children of Morta",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4361-CUSA10862_00-CHILDRENOFMORTA0",
+  "normalizado": "children of morta",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 330020,
+  "nomeSteam": "Children of Morta"
+ },
+ {
+  "titleId": "CUSA15716_00",
+  "nome": "Frostpunk: Console Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4361-CUSA15716_00-FROSTPUNKGAME000",
+  "normalizado": "frostpunk",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 323190,
+  "nomeSteam": "Frostpunk"
+ },
+ {
+  "titleId": "CUSA11834_00",
+  "nome": "Concrete Genie",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA11834_00-CONCRETEGENIE000",
+  "normalizado": "concrete genie",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA10755_00",
+  "nome": "Trine 4: The Nightmare Prince",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4029-CUSA10755_00-TRINE4NIGHTMARE0",
+  "normalizado": "trine 4 the nightmare prince",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 690640,
+  "nomeSteam": "Trine 4: The Nightmare Prince"
+ },
+ {
+  "titleId": "CUSA14405_00",
+  "nome": "Tom Clancy's Ghost Recon® Breakpoint",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA14405_00-GRW2SCEANORMAL00",
+  "normalizado": "tom clancys ghost recon breakpoint",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2231380,
+  "nomeSteam": "Tom Clancy's Ghost Recon® Breakpoint"
+ },
+ {
+  "titleId": "CUSA15404_00",
+  "nome": "ReadySet Heroes",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA15404_00-G2PGTINMAN000001",
+  "normalizado": "readyset heroes",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA15024_00",
+  "nome": "CONTRA: ROGUE CORPS",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0101-CUSA15024_00-CONTRAROGUECORPS",
+  "normalizado": "contra rogue corps",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1020540,
+  "nomeSteam": "CONTRA: ROGUE CORPS"
+ },
+ {
+  "titleId": "CUSA12564_00",
+  "nome": "The Surge 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4133-CUSA12564_00-0000000THESURGE2",
+  "normalizado": "the surge 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 644830,
+  "nomeSteam": "The Surge 2"
+ },
+ {
+  "titleId": "CUSA14872_00",
+  "nome": "FIA European Truck Racing Championship",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4008-CUSA14872_00-TRCSIEA000000000",
+  "normalizado": "fia european truck racing championship",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 940580,
+  "nomeSteam": "FIA European Truck Racing Championship"
+ },
+ {
+  "titleId": "CUSA02299_00",
+  "nome": "Marvel's Spider-Man: Game of the Year Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA02299_00-MARVELSSMGOTY000",
+  "normalizado": "marvels spider man",
+  "status": "ligado",
+  "score": 94.7,
+  "appid": 2651280,
+  "nomeSteam": "Marvel's Spider-Man 2"
+ },
+ {
+  "titleId": "CUSA11655_00",
+  "nome": "Erica",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA11655_00-ERICA00000000000",
+  "normalizado": "erica",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1514930,
+  "nomeSteam": "Erica"
+ },
+ {
+  "titleId": "CUSA13583_00",
+  "nome": "Age of Wonders: Planetfall",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4139-CUSA13583_00-AOWPLANETFALL000",
+  "normalizado": "age of wonders planetfall",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 718850,
+  "nomeSteam": "Age of Wonders: Planetfall"
+ },
+ {
+  "titleId": "CUSA13084_00",
+  "nome": "Wolfenstein: Youngblood",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1003-CUSA13084_00-YNGBLD0000000000",
+  "normalizado": "wolfenstein youngblood",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1056960,
+  "nomeSteam": "Wolfenstein: Youngblood"
+ },
+ {
+  "titleId": "CUSA14528_00",
+  "nome": "Car Mechanic Simulator",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1564-CUSA14528_00-00CARMECHSIM2018",
+  "normalizado": "car mechanic simulator",
+  "status": "duvida",
+  "score": 89.8,
+  "appid": 1190000,
+  "nomeSteam": "Car Mechanic Simulator 2021"
+ },
+ {
+  "titleId": "CUSA14503_00",
+  "nome": "Dragon Star Varnir",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0031-CUSA14503_00-VARNIR0000000000",
+  "normalizado": "dragon star varnir",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1062040,
+  "nomeSteam": "Dragon Star Varnir"
+ },
+ {
+  "titleId": "CUSA13691_00",
+  "nome": "A-Train Express",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1056-CUSA13691_00-ATRAINEXPRESS000",
+  "normalizado": "a train express",
+  "status": "nao_ligado",
+  "score": 58.8,
+  "appid": 3359200,
+  "nomeSteam": "All Aboard! The Train Defense Express"
+ },
+ {
+  "titleId": "CUSA13072_00",
+  "nome": "Warhammer: Chaosbane",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4008-CUSA13072_00-WHCBSIEA00000000",
+  "normalizado": "warhammer chaosbane",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 774241,
+  "nomeSteam": "Warhammer: Chaosbane"
+ },
+ {
+  "titleId": "CUSA15930_00",
+  "nome": "Five Nights at Freddy's: Help Wanted",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0638-CUSA15930_00-FNAFVRHELPWANTED",
+  "normalizado": "five nights at freddys help wanted",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 732690,
+  "nomeSteam": "FIVE NIGHTS AT FREDDY'S: HELP WANTED"
+ },
+ {
+  "titleId": "CUSA10339_00",
+  "nome": "RAGE 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1003-CUSA10339_00-RAGE02FULLGAME00",
+  "normalizado": "rage 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 548570,
+  "nomeSteam": "RAGE 2"
+ },
+ {
+  "titleId": "CUSA12956_00",
+  "nome": "For The King",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4395-CUSA12956_00-FORTHEKING000001",
+  "normalizado": "for the king",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 527230,
+  "nomeSteam": "For The King"
+ },
+ {
+  "titleId": "CUSA08966_00",
+  "nome": "Days Gone",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA08966_00-DAYSGONECOMPLETE",
+  "normalizado": "days gone",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1259420,
+  "nomeSteam": "Days Gone"
+ },
+ {
+  "titleId": "CUSA13283_00",
+  "nome": "EARTH DEFENSE FORCE:IRON RAIN",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3177-CUSA13283_00-EDFIRONRAIN00000",
+  "normalizado": "earth defense force iron rain",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1039890,
+  "nomeSteam": "EARTH DEFENSE FORCE: IRON RAIN"
+ },
+ {
+  "titleId": "CUSA11711_00",
+  "nome": "Assassin's Creed III: Remastered",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA11711_00-AC3GAMEPS4000001",
+  "normalizado": "assassins creed iii remastered",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 911400,
+  "nomeSteam": "Assassin's Creed® III Remastered"
+ },
+ {
+  "titleId": "CUSA14074_00",
+  "nome": "Space Junkies",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA14074_00-SPACEJUNKIESGAME",
+  "normalizado": "space junkies",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA12639_00",
+  "nome": "Tom Clancy’s The Division 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA12639_00-TCTD2BASEGAME001",
+  "normalizado": "tom clancys the division 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2221490,
+  "nomeSteam": "Tom Clancy’s The Division® 2"
+ },
+ {
+  "titleId": "CUSA09338_00",
+  "nome": "Trials Rising",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA09338_00-TWT0001110001110",
+  "normalizado": "trials rising",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 641080,
+  "nomeSteam": "Trials® Rising"
+ },
+ {
+  "titleId": "CUSA13132_00",
+  "nome": "Death end reQuest",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0031-CUSA13132_00-DEATHENDREQUEST0",
+  "normalizado": "death end request",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA13917_00",
+  "nome": "Far Cry New Dawn",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA13917_00-FARCRYBOWMORE000",
+  "normalizado": "far cry new dawn",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 939960,
+  "nomeSteam": "Far Cry® New Dawn"
+ },
+ {
+  "titleId": "CUSA13595_00",
+  "nome": "Warhammer: Vermintide 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4122-CUSA13595_00-VERMINTIDE2000US",
+  "normalizado": "warhammer vermintide 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 552500,
+  "nomeSteam": "Warhammer: Vermintide 2"
+ },
+ {
+  "titleId": "CUSA12535_00",
+  "nome": "EARTH DEFENSE FORCE 5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3177-CUSA12535_00-EDF5MASTERPKG000",
+  "normalizado": "earth defense force 5",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1007040,
+  "nomeSteam": "EARTH DEFENSE FORCE 5"
+ },
+ {
+  "titleId": "CUSA13594_00",
+  "nome": "Tetris® Effect: Connected",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0751-CUSA13594_00-TETRISEFFECT0000",
+  "normalizado": "tetris effect connected",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1003590,
+  "nomeSteam": "Tetris® Effect: Connected"
+ },
+ {
+  "titleId": "CUSA04730_00",
+  "nome": "Call of Cthulhu®",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4133-CUSA04730_00-CALLOFCTHULHUXXX",
+  "normalizado": "call of cthulhu",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 399810,
+  "nomeSteam": "Call of Cthulhu®"
+ },
+ {
+  "titleId": "CUSA10445_00",
+  "nome": "Paw Patrol: On a Roll!",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3824-CUSA10445_00-PP10000000000000",
+  "normalizado": "paw patrol on a roll",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 758730,
+  "nomeSteam": "Paw Patrol: On A Roll!"
+ },
+ {
+  "titleId": "CUSA11542_00",
+  "nome": "LEGO® DC Super-Villains",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1018-CUSA11542_00-LEGODCVILLAINS00",
+  "normalizado": "lego dc super villains",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 829110,
+  "nomeSteam": "LEGO® DC Super-Villains"
+ },
+ {
+  "titleId": "CUSA06979_00",
+  "nome": "Starlink: Battle For Atlas Digital Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA06979_00-STARLINKBFADIGIT",
+  "normalizado": "starlink battle for atlas",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 950050,
+  "nomeSteam": "Starlink: Battle for Atlas"
+ },
+ {
+  "titleId": "CUSA09311_00",
+  "nome": "Assassin's Creed® Odyssey",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA09311_00-GAME000000000000",
+  "normalizado": "assassins creed odyssey",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 812140,
+  "nomeSteam": "Assassin's Creed® Odyssey"
+ },
+ {
+  "titleId": "CUSA12845_00",
+  "nome": "Legendary Fishing",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA12845_00-LEGENDARYFISHING",
+  "normalizado": "legendary fishing",
+  "status": "nao_ligado",
+  "score": 47.1,
+  "appid": 3473650,
+  "nomeSteam": "Nice Day for Fishing - Legendary DLC"
+ },
+ {
+  "titleId": "CUSA09609_00",
+  "nome": "Transference",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA09609_00-TRANSFERENCE0000",
+  "normalizado": "transference",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 647570,
+  "nomeSteam": "Transference™"
+ },
+ {
+  "titleId": "CUSA05869_00",
+  "nome": "Anodyne",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4352-CUSA05869_00-NNANODYNEGAME0US",
+  "normalizado": "anodyne",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 234900,
+  "nomeSteam": "Anodyne"
+ },
+ {
+  "titleId": "CUSA10938_00",
+  "nome": "Shadow of the Tomb Raider",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0082-CUSA10938_00-SHADOWTOMBRAIDER",
+  "normalizado": "shadow of the tomb raider",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 750920,
+  "nomeSteam": "Shadow of the Tomb Raider: Definitive Edition"
+ },
+ {
+  "titleId": "CUSA10969_00",
+  "nome": "Bad North",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2320-CUSA10969_00-BADNORTHDLGAME01",
+  "normalizado": "bad north",
+  "status": "nao_ligado",
+  "score": 78.3,
+  "appid": 1138840,
+  "nomeSteam": "Bad North Demo"
+ },
+ {
+  "titleId": "CUSA08141_00",
+  "nome": "Brawlout",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2329-CUSA08141_00-1234201622223333",
+  "normalizado": "brawlout",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 263720,
+  "nomeSteam": "Brawlout"
+ },
+ {
+  "titleId": "CUSA11071_00",
+  "nome": "Adventure Time Pirates of the Enchiridion",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3824-CUSA11071_00-ADPOFE0000000001",
+  "normalizado": "adventure time pirates of the enchiridion",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 728240,
+  "nomeSteam": "Adventure Time: Pirates of the Enchiridion"
+ },
+ {
+  "titleId": "CUSA12408_00",
+  "nome": "Hungry Shark® World",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA12408_00-HSWC0109FGOL7410",
+  "normalizado": "hungry shark world",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA12058_00",
+  "nome": "NOBUNAGA'S AMBITION: Taishi",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4108-CUSA12058_00-HDDBOOT000000001",
+  "normalizado": "nobunagas ambition taishi",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 628890,
+  "nomeSteam": "NOBUNAGA'S AMBITION: Taishi"
+ },
+ {
+  "titleId": "CUSA08600_00",
+  "nome": "The Crew® 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA08600_00-THECREW2SCEA0000",
+  "normalizado": "the crew 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 646910,
+  "nomeSteam": "The Crew™ 2"
+ },
+ {
+  "titleId": "CUSA03293_00",
+  "nome": "Vampyr",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4133-CUSA03293_00-000000VAMPYRGAME",
+  "normalizado": "vampyr",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 427290,
+  "nomeSteam": "Vampyr"
+ },
+ {
+  "titleId": "CUSA10357_00",
+  "nome": "FARCRY 3 Classic Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA10357_00-FARCRY3REMASTER0",
+  "normalizado": "farcry 3 classic",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA10164_00",
+  "nome": "Moonlighter",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4361-CUSA10164_00-0000000000000001",
+  "normalizado": "moonlighter",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 606150,
+  "nomeSteam": "Moonlighter"
+ },
+ {
+  "titleId": "CUSA08344_00",
+  "nome": "Detroit: Become Human",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA08344_00-DETROIT000000001",
+  "normalizado": "detroit become human",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1222140,
+  "nomeSteam": "Detroit: Become Human"
+ },
+ {
+  "titleId": "CUSA08982_00",
+  "nome": "Space Hulk: Deathwing - Enhanced Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4133-CUSA08982_00-SPACEHULKDEATHWI",
+  "normalizado": "space hulk deathwing",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 816090,
+  "nomeSteam": "Space Hulk: Deathwing Enhanced Edition"
+ },
+ {
+  "titleId": "CUSA10608_00",
+  "nome": "Conan Exiles",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1850-CUSA10608_00-CONANEXILES00001",
+  "normalizado": "conan exiles",
+  "status": "nao_ligado",
+  "score": 72.7,
+  "appid": 440900,
+  "nomeSteam": "Conan Exiles Enhanced"
+ },
+ {
+  "titleId": "CUSA07408_00",
+  "nome": "God of War",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA07408_00-00000000GODOFWAR",
+  "normalizado": "god of war",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1593500,
+  "nomeSteam": "God of War"
+ },
+ {
+  "titleId": "CUSA05904_00",
+  "nome": "Far Cry 5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA05904_00-FARCRY5GAME00000",
+  "normalizado": "far cry 5",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 552520,
+  "nomeSteam": "Far Cry® 5"
+ },
+ {
+  "titleId": "CUSA10158_00",
+  "nome": "Assassin's Creed Rogue Remastered",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA10158_00-ACRGAMEPS4000001",
+  "normalizado": "assassins creed rogue remastered",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA10448_00",
+  "nome": "DYNASTY WARRIORS 9",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4108-CUSA10448_00-EPICGAMENA000000",
+  "normalizado": "dynasty warriors 9",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 730310,
+  "nomeSteam": "DYNASTY WARRIORS 9"
+ },
+ {
+  "titleId": "CUSA04768_00",
+  "nome": "South Park™: The Stick of Truth™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA04768_00-SOUTHPARKTSOT001",
+  "normalizado": "south park the stick of truth",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 213670,
+  "nomeSteam": "South Park™: The Stick of Truth™"
+ },
+ {
+  "titleId": "CUSA08034_00",
+  "nome": "SHADOW OF THE COLOSSUS",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA08034_00-SOTC0000000000US",
+  "normalizado": "shadow of the colossus",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA11302_00",
+  "nome": "Celeste",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2120-CUSA11302_00-CELESTEXXCELESTE",
+  "normalizado": "celeste",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 504230,
+  "nomeSteam": "Celeste"
+ },
+ {
+  "titleId": "CUSA10970_00",
+  "nome": "Kingdom: New Lands",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2320-CUSA10970_00-KINGDOMNEWLANDS0",
+  "normalizado": "kingdom new lands",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 496300,
+  "nomeSteam": "Kingdom: New Lands"
+ },
+ {
+  "titleId": "CUSA09267_00",
+  "nome": "A Hat in Time",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3864-CUSA09267_00-AHATINTIMEPS4000",
+  "normalizado": "a hat in time",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 253230,
+  "nomeSteam": "A Hat in Time"
+ },
+ {
+  "titleId": "CUSA10237_00",
+  "nome": "Horizon Zero Dawn: Complete Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA10237_00-HRZCE00000000000",
+  "normalizado": "horizon zero dawn",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1151640,
+  "nomeSteam": "Horizon Zero Dawn™ Complete Edition"
+ },
+ {
+  "titleId": "CUSA09625_00",
+  "nome": "Ben 10",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3824-CUSA09625_00-BEN1000000000000",
+  "normalizado": "ben 10",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 703180,
+  "nomeSteam": "Ben 10"
+ },
+ {
+  "titleId": "CUSA09626_00",
+  "nome": "Cat Quest",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4293-CUSA09626_00-0000000000000000",
+  "normalizado": "cat quest",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 593280,
+  "nomeSteam": "Cat Quest"
+ },
+ {
+  "titleId": "CUSA09059_00",
+  "nome": "Wheel of Fortune®",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA09059_00-WHEELOFFORTUNE01",
+  "normalizado": "wheel of fortune",
+  "status": "duvida",
+  "score": 88.9,
+  "appid": 1810230,
+  "nomeSteam": "The Wheel of Fortune"
+ },
+ {
+  "titleId": "CUSA05855_00",
+  "nome": "Assassin's Creed Origins",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA05855_00-GAMEACEMPIRE0000",
+  "normalizado": "assassins creed origins",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 582160,
+  "nomeSteam": "Assassin's Creed® Origins"
+ },
+ {
+  "titleId": "CUSA07384_00",
+  "nome": "Wolfenstein® II: The New Colossus™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1003-CUSA07384_00-COLOSSUSFULLGAME",
+  "normalizado": "wolfenstein ii the new colossus",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 612880,
+  "nomeSteam": "Wolfenstein II: The New Colossus"
+ },
+ {
+  "titleId": "CUSA04311_00",
+  "nome": "South Park™: The Fractured but Whole™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA04311_00-SOUTHPARKTFBW000",
+  "normalizado": "south park the fractured but whole",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 488790,
+  "nomeSteam": "South Park™: The Fractured But Whole™"
+ },
+ {
+  "titleId": "CUSA06166_00",
+  "nome": "The Evil Within 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1003-CUSA06166_00-PRJGDN0000000000",
+  "normalizado": "the evil within 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 601430,
+  "nomeSteam": "The Evil Within 2"
+ },
+ {
+  "titleId": "CUSA06807_00",
+  "nome": "Battle Chasers: Nightwar",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4389-CUSA06807_00-BATTLECHASERSUS0",
+  "normalizado": "battle chasers nightwar",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 451020,
+  "nomeSteam": "Battle Chasers: Nightwar"
+ },
+ {
+  "titleId": "CUSA08661_00",
+  "nome": "theHunter: Call of the Wild™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3501-CUSA08661_00-THCOTWBASE000000",
+  "normalizado": "thehunter call of the wild",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 518790,
+  "nomeSteam": "theHunter: Call of the Wild™"
+ },
+ {
+  "titleId": "CUSA07739_00",
+  "nome": "LEGO® NINJAGO® Movie Video Game",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1018-CUSA07739_00-LEGONINJAGOMOVIE",
+  "normalizado": "lego ninjago movie video game",
+  "status": "ligado",
+  "score": 93.5,
+  "appid": 640590,
+  "nomeSteam": "The LEGO® NINJAGO® Movie Video Game"
+ },
+ {
+  "titleId": "CUSA08793_00",
+  "nome": "Dishonored®: Death of the Outsider™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1003-CUSA08793_00-BLKHRT0000000000",
+  "normalizado": "dishonored death of the outsider",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 614570,
+  "nomeSteam": "Dishonored®: Death of the Outsider™"
+ },
+ {
+  "titleId": "CUSA08565_00",
+  "nome": "Ys VIII: Lacrimosa of DANA",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1063-CUSA08565_00-YSVIIIGAME000000",
+  "normalizado": "ys viii lacrimosa of dana",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 579180,
+  "nomeSteam": "Ys VIII: Lacrimosa of DANA"
+ },
+ {
+  "titleId": "CUSA04687_00",
+  "nome": "Everybody's Golf",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA04687_00-EVERYBODYSGOLFUS",
+  "normalizado": "everybodys golf",
+  "status": "nao_ligado",
+  "score": 75.0,
+  "appid": 2730810,
+  "nomeSteam": "EVERYBODY'S GOLF HOT SHOTS"
+ },
+ {
+  "titleId": "CUSA07737_00",
+  "nome": "UNCHARTED: The Lost Legacy",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA07737_00-UNCHD4LOSTLEGACY",
+  "normalizado": "uncharted the lost legacy",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA06548_00",
+  "nome": "Cities: Skylines - PlayStation®4 Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4139-CUSA06548_00-CITIESPS4GAME002",
+  "normalizado": "cities skylines",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 255710,
+  "nomeSteam": "Cities: Skylines"
+ },
+ {
+  "titleId": "CUSA07765_00",
+  "nome": "MATTERFALL",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA07765_00-MATTERFALLUS0001",
+  "normalizado": "matterfall",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA06362_00",
+  "nome": "Elite Dangerous",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2514-CUSA06362_00-EDBASEGAME000000",
+  "normalizado": "elite dangerous",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 359320,
+  "nomeSteam": "Elite Dangerous"
+ },
+ {
+  "titleId": "CUSA06580_00",
+  "nome": "Chess Ultra",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2070-CUSA06580_00-PURECHESSULTRAAA",
+  "normalizado": "chess ultra",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 518060,
+  "nomeSteam": "Chess Ultra"
+ },
+ {
+  "titleId": "CUSA05617_00",
+  "nome": "Shadow Warrior 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP3643-CUSA05617_00-SHADOWWARRIOR200",
+  "normalizado": "shadow warrior 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 324800,
+  "nomeSteam": "Shadow Warrior 2"
+ },
+ {
+  "titleId": "CUSA04733_00",
+  "nome": "The Surge",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4133-CUSA04733_00-00000000THESURGE",
+  "normalizado": "the surge",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 378540,
+  "nomeSteam": "The Surge"
+ },
+ {
+  "titleId": "CUSA04493_00",
+  "nome": "Prey",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1003-CUSA04493_00-PREYPS4FULLGAME1",
+  "normalizado": "prey",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 480490,
+  "nomeSteam": "Prey"
+ },
+ {
+  "titleId": "CUSA06623_00",
+  "nome": "Outlast 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2113-CUSA06623_00-OUTLAST200000000",
+  "normalizado": "outlast 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 414700,
+  "nomeSteam": "Outlast 2"
+ },
+ {
+  "titleId": "CUSA06549_00",
+  "nome": "LEGO® CITY Undercover",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1018-CUSA06549_00-LEGOCITYUNDERCOV",
+  "normalizado": "lego city undercover",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 578330,
+  "nomeSteam": "LEGO® City Undercover"
+ },
+ {
+  "titleId": "CUSA05041_00",
+  "nome": "Vikings - Wolves of Midgard",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2060-CUSA05041_00-VIKINGSWOLVESOFM",
+  "normalizado": "vikings wolves of midgard",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 404590,
+  "nomeSteam": "Vikings - Wolves of Midgard"
+ },
+ {
+  "titleId": "CUSA02985_00",
+  "nome": "LEGO® Worlds",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1018-CUSA02985_00-LEGOWORLDS000001",
+  "normalizado": "lego worlds",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 332310,
+  "nomeSteam": "LEGO® Worlds"
+ },
+ {
+  "titleId": "CUSA02902_00",
+  "nome": "Tom Clancy's Ghost Recon Wildlands",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA02902_00-GRWNCSANORMAL000",
+  "normalizado": "tom clancys ghost recon wildlands",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 460930,
+  "nomeSteam": "Tom Clancy's Ghost Recon® Wildlands"
+ },
+ {
+  "titleId": "CUSA07611_00",
+  "nome": "Malicious Fallen",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA07611_00-MALICIOUSFUS0001",
+  "normalizado": "malicious fallen",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA04220_00",
+  "nome": "Sniper Elite 4",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4363-CUSA04220_00-SNIPERELITE40000",
+  "normalizado": "sniper elite 4",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 312660,
+  "nomeSteam": "Sniper Elite 4"
+ },
+ {
+  "titleId": "CUSA07113_00",
+  "nome": "Nioh",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA07113_00-NIOH000000000000",
+  "normalizado": "nioh",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 485510,
+  "nomeSteam": "Nioh: Complete Edition"
+ },
+ {
+  "titleId": "CUSA03694_00",
+  "nome": "Gravity Rush™ 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA03694_00-GRAVITYRUSH20000",
+  "normalizado": "gravity rush 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA03627_00",
+  "nome": "The Last Guardian",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA03627_00-LASTGUARDIANUS00",
+  "normalizado": "the last guardian",
+  "status": "nao_ligado",
+  "score": 46.8,
+  "appid": 3358240,
+  "nomeSteam": "Little Guardians: The Last Hope"
+ },
+ {
+  "titleId": "CUSA05323_00",
+  "nome": "Werewolves Within™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA05323_00-WEREWOLVSWTHIN01",
+  "normalizado": "werewolves within",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 488950,
+  "nomeSteam": "Werewolves Within™"
+ },
+ {
+  "titleId": "CUSA05489_00",
+  "nome": "STEEP",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA05489_00-STEEPSCEA0000000",
+  "normalizado": "steep",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 460920,
+  "nomeSteam": "Steep™"
+ },
+ {
+  "titleId": "CUSA02134_00",
+  "nome": "Killing Floor 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0115-CUSA02134_00-KFGAME0000000001",
+  "normalizado": "killing floor 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 232090,
+  "nomeSteam": "Killing Floor 2"
+ },
+ {
+  "titleId": "CUSA05008_00",
+  "nome": "Assassin’s Creed® The Ezio Collection",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA05008_00-ACLEGACYHD000000",
+  "normalizado": "assassins creed the ezio collection",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA04459_00",
+  "nome": "Watch Dogs 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA04459_00-WD2FULLGAME00000",
+  "normalizado": "watch dogs 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 447040,
+  "nomeSteam": "Watch_Dogs® 2"
+ },
+ {
+  "titleId": "CUSA03642_00",
+  "nome": "Dishonored 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1003-CUSA03642_00-DISHONORED2NAMER",
+  "normalizado": "dishonored 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 403640,
+  "nomeSteam": "Dishonored 2"
+ },
+ {
+  "titleId": "CUSA04729_00",
+  "nome": "Cartoon Network: Battle Crashers",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0283-CUSA04729_00-CARTOONNETWORKBR",
+  "normalizado": "cartoon network battle crashers",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA04900_00",
+  "nome": "Eagle Flight",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA04900_00-EAGLEFLIGHTGAME0",
+  "normalizado": "eagle flight",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 408250,
+  "nomeSteam": "Eagle Flight"
+ },
+ {
+  "titleId": "CUSA05794_00",
+  "nome": "Rise of the Tomb Raider: 20 Year Celebration",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0082-CUSA05794_00-RISEOFTOMBRAIDER",
+  "normalizado": "rise of the tomb raider 20 year celebration",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA06168_00",
+  "nome": "Aragami",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1578-CUSA06168_00-0000000000000001",
+  "normalizado": "aragami",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 280160,
+  "nomeSteam": "Aragami"
+ },
+ {
+  "titleId": "CUSA04552_00",
+  "nome": "XCOM® 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1001-CUSA04552_00-XCOM200000000000",
+  "normalizado": "xcom 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 268500,
+  "nomeSteam": "XCOM® 2"
+ },
+ {
+  "titleId": "CUSA04962_00",
+  "nome": "Mahjong",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4008-CUSA04962_00-MAHJONG000000000",
+  "normalizado": "mahjong",
+  "status": "nao_ligado",
+  "score": 73.7,
+  "appid": 2739990,
+  "nomeSteam": "Mahjong Soul"
+ },
+ {
+  "titleId": "CUSA01799_00",
+  "nome": "Deus Ex: Mankind Divided",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0082-CUSA01799_00-DXMANKINDIVIDED0",
+  "normalizado": "deus ex mankind divided",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 337000,
+  "nomeSteam": "Deus Ex: Mankind Divided"
+ },
+ {
+  "titleId": "CUSA04047_00",
+  "nome": "Worms W.M.D",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4064-CUSA04047_00-WORMSWMD00000000",
+  "normalizado": "worms w m d",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 327030,
+  "nomeSteam": "Worms W.M.D"
+ },
+ {
+  "titleId": "CUSA04193_00",
+  "nome": "Bound",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA04193_00-BOUNDGAMEUS00001",
+  "normalizado": "bound",
+  "status": "nao_ligado",
+  "score": 71.4,
+  "appid": 2095420,
+  "nomeSteam": "Bus Bound"
+ },
+ {
+  "titleId": "CUSA05186_00",
+  "nome": "Tricky Towers",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0999-CUSA05186_00-0TRICKYTOWERSPS4",
+  "normalizado": "tricky towers",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 437920,
+  "nomeSteam": "Tricky Towers"
+ },
+ {
+  "titleId": "CUSA02108_00",
+  "nome": "Risk® Urban Assault",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA02108_00-RISKGAMEPS400004",
+  "normalizado": "risk urban assault",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA03481_00",
+  "nome": "Prison Architect: PlayStation®4 Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4415-CUSA03481_00-PRISONARCHITECT0",
+  "normalizado": "prison architect",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 233450,
+  "nomeSteam": "Prison Architect"
+ },
+ {
+  "titleId": "CUSA03803_00",
+  "nome": "The Technomancer",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4133-CUSA03803_00-THETECHNOMANCER0",
+  "normalizado": "the technomancer",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 338390,
+  "nomeSteam": "The Technomancer"
+ },
+ {
+  "titleId": "CUSA04198_00",
+  "nome": "Trials of The Blood Dragon",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA04198_00-TRIALSBDGAME1234",
+  "normalizado": "trials of the blood dragon",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 435480,
+  "nomeSteam": "Trials of the Blood Dragon"
+ },
+ {
+  "titleId": "CUSA02871_00",
+  "nome": "Shadow of the Beast",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA02871_00-SHADOWOFBEAST0US",
+  "normalizado": "shadow of the beast",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA02085_00",
+  "nome": "DOOM",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1003-CUSA02085_00-DOOMNORTHAMERICA",
+  "normalizado": "doom",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 379720,
+  "nomeSteam": "DOOM"
+ },
+ {
+  "titleId": "CUSA00341_00",
+  "nome": "UNCHARTED 4: A Thief’s End",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA00341_00-UNCHARTED0000000",
+  "normalizado": "uncharted 4 a thiefs end",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA04181_00",
+  "nome": "Alienation™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA04181_00-ALIENATIONGAMEUS",
+  "normalizado": "alienation",
+  "status": "nao_ligado",
+  "score": 74.1,
+  "appid": 5257810,
+  "nomeSteam": "RealmofAlienation"
+ },
+ {
+  "titleId": "CUSA03008_00",
+  "nome": "Trackmania Turbo",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA03008_00-TRACKMANIA001000",
+  "normalizado": "trackmania turbo",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 375900,
+  "nomeSteam": "Trackmania® Turbo"
+ },
+ {
+  "titleId": "CUSA01810_00",
+  "nome": "Tom Clancy’s The Division™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA01810_00-THEDIVISION00001",
+  "normalizado": "tom clancys the division",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 365590,
+  "nomeSteam": "Tom Clancy’s The Division™"
+ },
+ {
+  "titleId": "CUSA02799_00",
+  "nome": "The Witch and the Hundred Knight: Revival Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1063-CUSA02799_00-TWATHKREVIVAL100",
+  "normalizado": "the witch and the hundred knight revival",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA03352_00",
+  "nome": "Far Cry® Primal",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA03352_00-PRIMALGAME000001",
+  "normalizado": "far cry primal",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 371660,
+  "nomeSteam": "Far Cry® Primal"
+ },
+ {
+  "titleId": "CUSA02346_00",
+  "nome": "TRON RUN/r",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1082-CUSA02346_00-TRONESCAPEXXXXXX",
+  "normalizado": "tron run r",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 392000,
+  "nomeSteam": "TRON RUN/r"
+ },
+ {
+  "titleId": "CUSA01349_00",
+  "nome": "Assassin's Creed Chronicles: Russia",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA01349_00-ACCHRONICLESEP03",
+  "normalizado": "assassins creed chronicles russia",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 359600,
+  "nomeSteam": "Assassin’s Creed® Chronicles: Russia"
+ },
+ {
+  "titleId": "CUSA03133_00",
+  "nome": "Megadimension Neptunia VII",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0031-CUSA03133_00-GAME000000000000",
+  "normalizado": "megadimension neptunia vii",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 460120,
+  "nomeSteam": "Megadimension Neptunia VII"
+ },
+ {
+  "titleId": "CUSA02107_00",
+  "nome": "LEGO® Marvel's Avengers",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1018-CUSA02107_00-LEGOMARVELAVENGE",
+  "normalizado": "lego marvels avengers",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 405310,
+  "nomeSteam": "LEGO® MARVEL's Avengers"
+ },
+ {
+  "titleId": "CUSA01348_00",
+  "nome": "Assassin's Creed Chronicles: India",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA01348_00-ACCHRONICLESEP02",
+  "normalizado": "assassins creed chronicles india",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 359610,
+  "nomeSteam": "Assassin’s Creed® Chronicles: India"
+ },
+ {
+  "titleId": "CUSA02381_00",
+  "nome": "Rebel Galaxy",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0224-CUSA02381_00-REBELGALAXY00000",
+  "normalizado": "rebel galaxy",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 290300,
+  "nomeSteam": "Rebel Galaxy"
+ },
+ {
+  "titleId": "CUSA02389_00",
+  "nome": "Assassin's Creed Syndicate",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA02389_00-ACVICTORYGAMEPS4",
+  "normalizado": "assassins creed syndicate",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 368500,
+  "nomeSteam": "Assassin's Creed® Syndicate"
+ },
+ {
+  "titleId": "CUSA03182_00",
+  "nome": "Grand Ages: Medieval",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2060-CUSA03182_00-GRNDAGESMEDIEVAL",
+  "normalizado": "grand ages medieval",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 310470,
+  "nomeSteam": "Grand Ages: Medieval"
+ },
+ {
+  "titleId": "CUSA02629_00",
+  "nome": "DISGAEA 5: ALLIANCE OF VENGEANCE",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1063-CUSA02629_00-DISGAEA500000001",
+  "normalizado": "disgaea 5 alliance of vengeance",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA01607_00",
+  "nome": "Tearaway™ Unfolded",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA01607_00-TEARAWAYUNFOLDED",
+  "normalizado": "tearaway unfolded",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA03083_00",
+  "nome": "I am Bread",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4491-CUSA03083_00-IAMBREAD00000001",
+  "normalizado": "i am bread",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 327890,
+  "nomeSteam": "I Am Bread"
+ },
+ {
+  "titleId": "CUSA00359_00",
+  "nome": "Until Dawn™ 2015",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA00359_00-UNTILDAWN0000001",
+  "normalizado": "until dawn 2015",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA01886_00",
+  "nome": "ZOMBI",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA01886_00-ZUNEXTPS4PORT001",
+  "normalizado": "zombi",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 339230,
+  "nomeSteam": "ZOMBI"
+ },
+ {
+  "titleId": "CUSA01513_00",
+  "nome": "LEGO® Jurassic World™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1018-CUSA01513_00-LEGOJW0000000001",
+  "normalizado": "lego jurassic world",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 352400,
+  "nomeSteam": "LEGO® Jurassic World"
+ },
+ {
+  "titleId": "CUSA02421_00",
+  "nome": "Magicka 2",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4139-CUSA02421_00-MAMA02GP40000003",
+  "normalizado": "magicka 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 238370,
+  "nomeSteam": "Magicka 2"
+ },
+ {
+  "titleId": "CUSA01540_00",
+  "nome": "Wolfenstein: The Old Blood",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1003-CUSA01540_00-WOLFENSTEINBLOOD",
+  "normalizado": "wolfenstein the old blood",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 350080,
+  "nomeSteam": "Wolfenstein: The Old Blood"
+ },
+ {
+  "titleId": "CUSA01915_00",
+  "nome": "Omega Quintet",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0031-CUSA01915_00-GAMEOMEGAQUINTET",
+  "normalizado": "omega quintet",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 683280,
+  "nomeSteam": "Omega Quintet"
+ },
+ {
+  "titleId": "CUSA01216_00",
+  "nome": "Tropico 5",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2060-CUSA01216_00-00000000TROPICO5",
+  "normalizado": "tropico 5",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 245620,
+  "nomeSteam": "Tropico 5"
+ },
+ {
+  "titleId": "CUSA00900_00",
+  "nome": "Bloodborne™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA00900_00-BLOODBORNE000000",
+  "normalizado": "bloodborne",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA01632_00",
+  "nome": "DYNASTY WARRIORS 8 Empires",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4108-CUSA01632_00-DW8EMPBOOT000001",
+  "normalizado": "dynasty warriors 8 empires",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 322520,
+  "nomeSteam": "DYNASTY WARRIORS 8 Empires"
+ },
+ {
+  "titleId": "CUSA01627_00",
+  "nome": "DEAD OR ALIVE 5 Last Round",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4108-CUSA01627_00-DOA5LR0000000000",
+  "normalizado": "dead or alive 5 last round",
+  "status": "nao_ligado",
+  "score": 78.8,
+  "appid": 311730,
+  "nomeSteam": "DEAD OR ALIVE 5 Last Round: Core Fighters"
+ },
+ {
+  "titleId": "CUSA00496_00",
+  "nome": "Far Cry® 4  ",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA00496_00-FC4GAMEPS4000001",
+  "normalizado": "far cry 4",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 298110,
+  "nomeSteam": "Far Cry® 4"
+ },
+ {
+  "titleId": "CUSA01225_00",
+  "nome": "Rabbids® Invasion",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA01225_00-RABBIDSINVASION1",
+  "normalizado": "rabbids invasion",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA00663_00",
+  "nome": "Assassin's Creed Unity",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA00663_00-AC4GAMEPS4000001",
+  "normalizado": "assassins creed unity",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 289650,
+  "nomeSteam": "Assassin's Creed® Unity"
+ },
+ {
+  "titleId": "CUSA00580_00",
+  "nome": "LEGO® Batman™ 3: Beyond Gotham",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1018-CUSA00580_00-LEGOBATMANTHREE0",
+  "normalizado": "lego batman 3 beyond gotham",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 313690,
+  "nomeSteam": "LEGO® Batman™ 3: Beyond Gotham"
+ },
+ {
+  "titleId": "CUSA00740_00",
+  "nome": "Terraria – PlayStation®4 Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4040-CUSA00740_00-TERRARIA00000001",
+  "normalizado": "terraria",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 105600,
+  "nomeSteam": "Terraria"
+ },
+ {
+  "titleId": "CUSA00575_00",
+  "nome": "inFAMOUS First Light",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA00575_00-FIRSTLIGHTSHIP00",
+  "normalizado": "infamous first light",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA01037_00",
+  "nome": "Surgeon Simulator: A&E Anniversary Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4491-CUSA01037_00-SURGEONSIM000001",
+  "normalizado": "surgeon simulator a and e",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA00328_00",
+  "nome": "Pure Pool",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP2070-CUSA00328_00-UPUREPOOL0000001",
+  "normalizado": "pure pool",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 300610,
+  "nomeSteam": "Pure Pool"
+ },
+ {
+  "titleId": "CUSA00571_00",
+  "nome": "Entwined™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA00571_00-ETWPS40000000000",
+  "normalizado": "entwined",
+  "status": "nao_ligado",
+  "score": 76.2,
+  "appid": 3147300,
+  "nomeSteam": "Entwined Time"
+ },
+ {
+  "titleId": "CUSA00329_00",
+  "nome": "Oddworld: New 'n' Tasty",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP4134-CUSA00329_00-ONNTGAME00000001",
+  "normalizado": "oddworld new n tasty",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 314660,
+  "nomeSteam": "Oddworld: New 'n' Tasty"
+ },
+ {
+  "titleId": "CUSA00478_00",
+  "nome": "Valiant Hearts: The Great War™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA00478_00-VALIANTHEARTS001",
+  "normalizado": "valiant hearts the great war",
+  "status": "nao_ligado",
+  "score": 54.9,
+  "appid": 260230,
+  "nomeSteam": "Valiant Hearts: The Great War™ / Soldats Inconnus : Mémoires de la Grande Guerre™"
+ },
+ {
+  "titleId": "CUSA00021_00",
+  "nome": "Watch Dogs™ ",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA00021_00-WATCHDOGS0000000",
+  "normalizado": "watch dogs",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 243470,
+  "nomeSteam": "Watch_Dogs™"
+ },
+ {
+  "titleId": "CUSA00314_00",
+  "nome": "Wolfenstein: The New Order",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1003-CUSA00314_00-WOLFENSTEIN00001",
+  "normalizado": "wolfenstein the new order",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 201810,
+  "nomeSteam": "Wolfenstein: The New Order"
+ },
+ {
+  "titleId": "CUSA00339_00",
+  "nome": "Child of Light™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA00339_00-CHILDOFLIGHT0001",
+  "normalizado": "child of light",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 256290,
+  "nomeSteam": "Child of Light"
+ },
+ {
+  "titleId": "CUSA00304_00",
+  "nome": "Trials Fusion™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA00304_00-TRIALSFUSION0001",
+  "normalizado": "trials fusion",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 245490,
+  "nomeSteam": "Trials Fusion™"
+ },
+ {
+  "titleId": "CUSA00348_00",
+  "nome": "LEGO® The Hobbit™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1018-CUSA00348_00-LEGOHOBBIT000000",
+  "normalizado": "lego the hobbit",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 285160,
+  "nomeSteam": "LEGO® The Hobbit™"
+ },
+ {
+  "titleId": "CUSA00252_00",
+  "nome": "Thief",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0082-CUSA00252_00-B000000000000261",
+  "normalizado": "thief",
+  "status": "nao_ligado",
+  "score": 62.5,
+  "appid": 508550,
+  "nomeSteam": "Sneak Thief"
+ },
+ {
+  "titleId": "CUSA00416_00",
+  "nome": "Assassin's Creed® Freedom Cry",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA00416_00-ACBFDLCSPSA00001",
+  "normalizado": "assassins creed freedom cry",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 277590,
+  "nomeSteam": "Assassin's Creed Freedom Cry"
+ },
+ {
+  "titleId": "CUSA00069_00",
+  "nome": "Rayman® Legends ",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA00069_00-RAYMANLEGENDS001",
+  "normalizado": "rayman legends",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 242550,
+  "nomeSteam": "Rayman® Legends"
+ },
+ {
+  "titleId": "CUSA00084_00",
+  "nome": "The LEGO® Movie Videogame",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP1018-CUSA00084_00-LEGOMOVIE0000000",
+  "normalizado": "the lego movie videogame",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 267530,
+  "nomeSteam": "The LEGO® Movie - Videogame"
+ },
+ {
+  "titleId": "CUSA00107_00",
+  "nome": "Tomb Raider: Definitive Edition",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0082-CUSA00107_00-000000TOMBRAIDER",
+  "normalizado": "tomb raider",
+  "status": "nao_ligado",
+  "score": 75.9,
+  "appid": 7000,
+  "nomeSteam": "Tomb Raider: Legend"
+ },
+ {
+  "titleId": "CUSA00038_00",
+  "nome": "RESOGUN™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA00038_00-RESOGUN000000002",
+  "normalizado": "resogun",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA00010_00",
+  "nome": "Assassin’s Creed® IV Black Flag™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP0001-CUSA00010_00-AC4GAMEPS4000001",
+  "normalizado": "assassins creed iv black flag",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 242050,
+  "nomeSteam": "Assassin’s Creed® IV Black Flag™"
+ },
+ {
+  "titleId": "CUSA00190_00",
+  "nome": "Killzone Shadow Fall™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA00190_00-KZ4RELEASE000041",
+  "normalizado": "killzone shadow fall",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA00068_00",
+  "nome": "Knack™",
+  "niveis": [
+   "extra"
+  ],
+  "productId": "UP9000-CUSA00068_00-KNACK00000000000",
+  "normalizado": "knack",
+  "status": "nao_ligado",
+  "score": 45.5,
+  "appid": 4456070,
+  "nomeSteam": "Knick Knack Stack"
+ },
+ {
+  "titleId": "PPSA31556_00",
+  "nome": "Ratchet & Clank™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA31556_00-SCUS971990000000",
+  "normalizado": "ratchet and clank",
+  "status": "nao_ligado",
+  "score": 75.6,
+  "appid": 1895880,
+  "nomeSteam": "Ratchet & Clank: Rift Apart"
+ },
+ {
+  "titleId": "PPSA28003_00",
+  "nome": "Soul Reaver 2",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP8489-PPSA28003_00-0082415705264156",
+  "normalizado": "soul reaver 2",
+  "status": "nao_ligado",
+  "score": 56.5,
+  "appid": 224940,
+  "nomeSteam": "Legacy of Kain: Soul Reaver 2 (2001)"
+ },
+ {
+  "titleId": "PPSA38292_00",
+  "nome": "METRO 2033 Redux",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "EP4062-PPSA38292_00-METRO2033R0PS5WW",
+  "normalizado": "metro 2033 redux",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 286690,
+  "nomeSteam": "METRO 2033 Redux"
+ },
+ {
+  "titleId": "PPSA38240_00",
+  "nome": "METRO Last Light Redux",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "EP4062-PPSA38240_00-METROLLR000PS5WW",
+  "normalizado": "metro last light redux",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 287390,
+  "nomeSteam": "METRO Last Light Redux"
+ },
+ {
+  "titleId": "PPSA40653_00",
+  "nome": "METRO Redux",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "EP4062-PPSA40653_00-METRORDXGEN9BDLE",
+  "normalizado": "metro redux",
+  "status": "duvida",
+  "score": 81.5,
+  "appid": 286690,
+  "nomeSteam": "METRO 2033 Redux"
+ },
+ {
+  "titleId": "PPSA38465_00",
+  "nome": "DINO CRISIS 2",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0102-PPSA38465_00-CLASSICDINO20001",
+  "normalizado": "dino crisis 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 4249140,
+  "nomeSteam": "Dino Crisis 2"
+ },
+ {
+  "titleId": "PPSA38464_00",
+  "nome": "Mega Man X: Command Mission",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0102-PPSA38464_00-CLASSICMXCM00001",
+  "normalizado": "mega man x command mission",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA38272_00",
+  "nome": "Onimusha: Dawn of Dreams",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0102-PPSA38272_00-CLASSICONIMUSHA0",
+  "normalizado": "onimusha dawn of dreams",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA14421_00",
+  "nome": "Disney's Atlantis: The Lost Empire",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1082-PPSA14421_00-0097187703990152",
+  "normalizado": "disneys atlantis the lost empire",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA31935_00",
+  "nome": "Psi-Ops: The Mindgate Conspiracy",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1018-PPSA31935_00-PS2EMU00PSIOPSMC",
+  "normalizado": "psi ops the mindgate conspiracy",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA34548_00",
+  "nome": "Gitaroo-Man",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "JP0106-PPSA34548_00-GITAROOMAN000000",
+  "normalizado": "gitaroo man",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA32510_00",
+  "nome": "TIME CRISIS PS4 & PS5",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0700-PPSA32510_00-SLUS004050000000",
+  "normalizado": "time crisis",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA23536_00",
+  "nome": "Wild Arms™ 4",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA23536_00-SLUS212920000000",
+  "normalizado": "wild arms 4",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA31371_00",
+  "nome": "TEKKEN DARK RESURRECTION PS4 & PS5",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0700-PPSA31371_00-ULUS101390000000",
+  "normalizado": "tekken dark resurrection",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA14383_00",
+  "nome": "Disney•Pixar Wall-E",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1082-PPSA14383_00-0768590071520415",
+  "normalizado": "disneypixar wall e",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 331750,
+  "nomeSteam": "Disney•Pixar WALL-E"
+ },
+ {
+  "titleId": "PPSA31372_00",
+  "nome": "RIDGE RACER PS4 & PS5",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0700-PPSA31372_00-SCUS943000000000",
+  "normalizado": "ridge racer",
+  "status": "nao_ligado",
+  "score": 68.8,
+  "appid": 202310,
+  "nomeSteam": "Ridge Racer™ Unbounded"
+ },
+ {
+  "titleId": "PPSA31911_00",
+  "nome": "SOULCALIBUR III PS4 & PS5",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0700-PPSA31911_00-SLUS212160000000",
+  "normalizado": "soulcalibur iii",
+  "status": "nao_ligado",
+  "score": 47.5,
+  "appid": 874341,
+  "nomeSteam": "SOULCALIBUR VI - DLC3: Character Creation Set A"
+ },
+ {
+  "titleId": "PPSA27718_00",
+  "nome": "Tomb Raider: Anniversary PS4 & PS5",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP8489-PPSA27718_00-0618689374962365",
+  "normalizado": "tomb raider anniversary",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 8000,
+  "nomeSteam": "Tomb Raider: Anniversary"
+ },
+ {
+  "titleId": "PPSA31291_00",
+  "nome": "TEKKEN 3 PS4 & PS5",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0700-PPSA31291_00-TEKKEN3000000000",
+  "normalizado": "tekken 3",
+  "status": "nao_ligado",
+  "score": 53.3,
+  "appid": 4129110,
+  "nomeSteam": "TEKKEN 8 - Season 3 Pass"
+ },
+ {
+  "titleId": "PPSA26226_00",
+  "nome": "Legacy of Kain: Defiance PS4 & PS5",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP8489-PPSA26226_00-0299040093699655",
+  "normalizado": "legacy of kain defiance",
+  "status": "duvida",
+  "score": 90.2,
+  "appid": 224300,
+  "nomeSteam": "Legacy of Kain: Defiance (2003)"
+ },
+ {
+  "titleId": "PPSA07813_00",
+  "nome": "Resident Evil 2",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0102-PPSA07813_00-CLASSICRE2000001",
+  "normalizado": "resident evil 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 883710,
+  "nomeSteam": "Resident Evil 2"
+ },
+ {
+  "titleId": "PPSA07815_00",
+  "nome": "Resident Evil 3 Nemesis",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0102-PPSA07815_00-CLASSICRE3000001",
+  "normalizado": "resident evil 3 nemesis",
+  "status": "duvida",
+  "score": 90.2,
+  "appid": 4249120,
+  "nomeSteam": "Resident Evil 3 Nemesis (1999)"
+ },
+ {
+  "titleId": "PPSA07309_00",
+  "nome": "Worms Armageddon [PS1 Emulation]",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP4064-PPSA07309_00-SLUS008880000000",
+  "outrosTitleIds": [
+   "CUSA33246_00"
+  ],
+  "normalizado": "worms armageddon ps1 emulation",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07307_00",
+  "nome": "Worms [PS1 Emulation]",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP4064-PPSA07307_00-SLUS003360000000",
+  "outrosTitleIds": [
+   "CUSA33244_00"
+  ],
+  "normalizado": "worms ps1 emulation",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07311_00",
+  "nome": "Worms World Party [PS1 Emulation]",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP4064-PPSA07311_00-SLUS014480000000",
+  "outrosTitleIds": [
+   "CUSA33248_00"
+  ],
+  "normalizado": "worms world party ps1 emulation",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA27839_00",
+  "nome": "Twisted Metal™ 4",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA27839_00-0000000000000000",
+  "normalizado": "twisted metal 4",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA27837_00",
+  "nome": "Twisted Metal™ III",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA27837_00-0000000000000000",
+  "normalizado": "twisted metal iii",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA27664_00",
+  "nome": "Deus Ex: The Conspiracy PS4 & PS5",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP8490-PPSA27664_00-0241577075525214",
+  "normalizado": "deus ex the conspiracy",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA17121_00",
+  "nome": "Myst (PS1)",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0922-PPSA17121_00-SCUS946020000000",
+  "normalizado": "myst ps1",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA17122_00",
+  "nome": "Riven (PS1)",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0922-PPSA17122_00-SLUS005350000000",
+  "normalizado": "riven ps1",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA27019_00",
+  "nome": "Battle Engine Aquila",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP6261-PPSA27019_00-0679710665118767",
+  "normalizado": "battle engine aquila",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1346400,
+  "nomeSteam": "Battle Engine Aquila"
+ },
+ {
+  "titleId": "PPSA24515_00",
+  "nome": "Alone in the Dark 2 (1996)",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "EP4389-PPSA24515_00-EMUPS1ALONEDARK2",
+  "normalizado": "alone in the dark 2 1996",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA23796_00",
+  "nome": "War of the Monsters",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA23796_00-SCUS971970000000",
+  "normalizado": "war of the monsters",
+  "status": "nao_ligado",
+  "score": 34.8,
+  "appid": 1718220,
+  "nomeSteam": "MONSTERGEDDON 42: Monsters of the Eternal World War™"
+ },
+ {
+  "titleId": "PPSA08001_00",
+  "nome": "Harvest Moon: Back to Nature",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1023-PPSA08001_00-5286966747473913",
+  "normalizado": "harvest moon back to nature",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA26698_00",
+  "nome": "RollerCoaster Tycoon 3 Complete Edition",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0182-PPSA26698_00-RCT3COMPLETE0001",
+  "normalizado": "rollercoaster tycoon 3",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1368820,
+  "nomeSteam": "RollerCoaster Tycoon® 3: Complete Edition"
+ },
+ {
+  "titleId": "PPSA21240_00",
+  "nome": "ARMORED CORE",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0506-PPSA21240_00-ARMOREDCORE00000",
+  "normalizado": "armored core",
+  "status": "nao_ligado",
+  "score": 60.0,
+  "appid": 4413800,
+  "nomeSteam": "ARMORED CORE PRISONER'S VIGIL"
+ },
+ {
+  "titleId": "PPSA21312_00",
+  "nome": "ARMORED CORE MASTER OF ARENA",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0506-PPSA21312_00-ARMOREDCOREMOA00",
+  "normalizado": "armored core master of arena",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA21308_00",
+  "nome": "ARMORED CORE PROJECT PHANTASMA",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0506-PPSA21308_00-ARMOREDCOREPP000",
+  "normalizado": "armored core project phantasma",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA14378_00",
+  "nome": "Disney•Pixar Up",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1082-PPSA14378_00-0193908117006605",
+  "normalizado": "disneypixar up",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA14390_00",
+  "nome": "Herc's Adventures",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1082-PPSA14390_00-0215165814942140",
+  "normalizado": "hercs adventures",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07364_00",
+  "nome": "STAR WARS Demolition",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1082-PPSA07364_00-6500186936636096",
+  "normalizado": "star wars demolition",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA11163_00",
+  "nome": "Ape Academy 2",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA11163_00-UCES003020000000",
+  "normalizado": "ape academy 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA06319_00",
+  "nome": "Ape Escape",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA06319_00-SCUS944230000000",
+  "normalizado": "ape escape",
+  "status": "ligado",
+  "score": 95.2,
+  "appid": 1035890,
+  "nomeSteam": "vApe Escape"
+ },
+ {
+  "titleId": "PPSA07123_00",
+  "nome": "Ape Escape Academy",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA07123_00-UCUS986190000000",
+  "normalizado": "ape escape academy",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA11127_00",
+  "nome": "Ape Escape: On the Loose",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA11127_00-UCUS986090000000",
+  "normalizado": "ape escape on the loose",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA11137_00",
+  "nome": "Blade Dancer: Lineage of Light",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA11137_00-ULUS101240000000",
+  "normalizado": "blade dancer lineage of light",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA06795_00",
+  "nome": "echochrome",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA06795_00-NPUG801350000000",
+  "normalizado": "echochrome",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07546_00",
+  "nome": "echoshift",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA07546_00-NPUG803030000000",
+  "normalizado": "echoshift",
+  "status": "ligado",
+  "score": 94.7,
+  "appid": 4199420,
+  "nomeSteam": "Echo Shift"
+ },
+ {
+  "titleId": "PPSA13496_00",
+  "nome": "Gravity Crash Portable",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA13496_00-NPUG803210000000",
+  "normalizado": "gravity crash portable",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA06346_00",
+  "nome": "Hot Shots Golf",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA06346_00-SCUS941880000000",
+  "normalizado": "hot shots golf",
+  "status": "nao_ligado",
+  "score": 46.2,
+  "appid": 2730810,
+  "nomeSteam": "EVERYBODY'S GOLF HOT SHOTS"
+ },
+ {
+  "titleId": "PPSA06699_00",
+  "nome": "Hot Shots Golf 2",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA06699_00-SCUS944760000000",
+  "normalizado": "hot shots golf 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA06355_00",
+  "nome": "I.Q Intelligent Qube",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA06355_00-SCUS941810000000",
+  "normalizado": "i q intelligent qube",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA16535_00",
+  "nome": "Jet Moto",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA16535_00-SCUS943090000000",
+  "normalizado": "jet moto",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA06358_00",
+  "nome": "Jumping Flash!",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA06358_00-SCUS941030000000",
+  "normalizado": "jumping flash",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA11141_00",
+  "nome": "Killzone: Liberation",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA11141_00-UCUS986460000000",
+  "normalizado": "killzone liberation",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07536_00",
+  "nome": "Kingdom of Paradise",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA07536_00-UCUS986230000000",
+  "normalizado": "kingdom of paradise",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA06352_00",
+  "nome": "Kurushi™ Final: Mental Blocks",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA06352_00-SCES020090000000",
+  "normalizado": "kurushi final mental blocks",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA06791_00",
+  "nome": "LocoRoco Midnight Carnival",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA06791_00-NPUG803180000000",
+  "normalizado": "locoroco midnight carnival",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07550_00",
+  "nome": "MediEvil Resurrection™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA07550_00-UCUS986200000000",
+  "normalizado": "medievil resurrection",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07556_00",
+  "nome": "No Heroes Allowed!",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA07556_00-NPUG804600000000",
+  "normalizado": "no heroes allowed",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07588_00",
+  "nome": "Pinball Heroes",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA07588_00-0000000000000000",
+  "normalizado": "pinball heroes",
+  "status": "nao_ligado",
+  "score": 65.1,
+  "appid": 915230,
+  "nomeSteam": "Zombie Rollerz: Pinball Heroes"
+ },
+ {
+  "titleId": "PPSA10609_00",
+  "nome": "Pursuit Force",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA10609_00-UCUS986400000000",
+  "normalizado": "pursuit force",
+  "status": "nao_ligado",
+  "score": 74.3,
+  "appid": 942480,
+  "nomeSteam": "Criminal Pursuit Force"
+ },
+ {
+  "titleId": "PPSA08696_00",
+  "nome": "Pursuit Force: Extreme Justice",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA08696_00-UCUS987030000000",
+  "normalizado": "pursuit force extreme justice",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA06322_00",
+  "nome": "Syphon Filter",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA06322_00-SCUS942400000000",
+  "normalizado": "syphon filter",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA06695_00",
+  "nome": "Syphon Filter 2",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA06695_00-SCUS944510000000",
+  "normalizado": "syphon filter 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA09693_00",
+  "nome": "Syphon Filter 3",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA09693_00-SCUS946400000000",
+  "normalizado": "syphon filter 3",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA06785_00",
+  "nome": "Syphon Filter: Dark Mirror",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA06785_00-UCUS986410000000",
+  "normalizado": "syphon filter dark mirror",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA06782_00",
+  "nome": "Syphon Filter: Logan's Shadow",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA06782_00-UCUS986060000000",
+  "normalizado": "syphon filter logans shadow",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA06702_00",
+  "nome": "The Legend of Dragoon",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA06702_00-SCUS944910000000",
+  "normalizado": "the legend of dragoon",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA16427_00",
+  "nome": "Twisted Metal",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA16427_00-SCUS943040000000",
+  "normalizado": "twisted metal",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA16429_00",
+  "nome": "Twisted Metal 2",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA16429_00-SCUS943060000000",
+  "normalizado": "twisted metal 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA06349_00",
+  "nome": "Wild Arms",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA06349_00-SCUS946080000000",
+  "normalizado": "wild arms",
+  "status": "nao_ligado",
+  "score": 27.7,
+  "appid": 2306790,
+  "nomeSteam": "Monster Hunter Rise - \"Wild Arms\" Hunter layered armor piece"
+ },
+ {
+  "titleId": "PPSA08698_00",
+  "nome": "Wild Arms 2",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA08698_00-SCUS944840000000",
+  "normalizado": "wild arms 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA23797_00",
+  "nome": "Dropship: United Peace Force",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA23797_00-SLUS204630000000",
+  "normalizado": "dropship united peace force",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA14322_00",
+  "nome": "Patapon 3",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA14322_00-UCUS987510000000",
+  "normalizado": "patapon 3",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA14388_00",
+  "nome": "Indiana Jones and the Staff of Kings",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1082-PPSA14388_00-0064394372965033",
+  "normalizado": "indiana jones and the staff of kings",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA19048_00",
+  "nome": "MediEvil II",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA19048_00-SCUS945640000000",
+  "normalizado": "medievil ii",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA23221_00",
+  "nome": "FREEDOM WARS Remastered PS4 & PS5",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "JP0700-PPSA23221_00-MAINGAME00000000",
+  "normalizado": "freedom wars remastered",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 3004100,
+  "nomeSteam": "FREEDOM WARS Remastered"
+ },
+ {
+  "titleId": "PPSA20928_00",
+  "nome": "Jak and Daxter™: The Precursor Legacy",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA20928_00-SCUS971240000000",
+  "normalizado": "jak and daxter the precursor legacy",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA22287_00",
+  "nome": "Sly 2: Band of Thieves™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA22287_00-SCUS973160000000",
+  "normalizado": "sly 2 band of thieves",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA22288_00",
+  "nome": "Sly 3: Honor Among Thieves™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA22288_00-SCUS974640000000",
+  "normalizado": "sly 3 honor among thieves",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07811_00",
+  "nome": "Resident Evil Director’s Cut",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0102-PPSA07811_00-CLASSICREDC00001",
+  "normalizado": "resident evil directors cut",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA24268_00",
+  "nome": "Blood Omen 2: Legacy of Kain",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP8489-PPSA24268_00-0200966777747783",
+  "normalizado": "blood omen 2 legacy of kain",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 242960,
+  "nomeSteam": "Blood Omen 2: Legacy of Kain"
+ },
+ {
+  "titleId": "PPSA24270_00",
+  "nome": "Blood Omen: Legacy of Kain",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP8489-PPSA24270_00-0499283180274839",
+  "normalizado": "blood omen legacy of kain",
+  "status": "ligado",
+  "score": 96.2,
+  "appid": 242960,
+  "nomeSteam": "Blood Omen 2: Legacy of Kain"
+ },
+ {
+  "titleId": "PPSA25646_00",
+  "nome": "Tetris® Forever",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP7818-PPSA25646_00-0489727546626150",
+  "normalizado": "tetris forever",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 3180240,
+  "nomeSteam": "Tetris® Forever"
+ },
+ {
+  "titleId": "PPSA07831_00",
+  "nome": "Dino Crisis",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0102-PPSA07831_00-CLASSICDINO00001",
+  "normalizado": "dino crisis",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 4249130,
+  "nomeSteam": "Dino Crisis"
+ },
+ {
+  "titleId": "PPSA22947_00",
+  "nome": "Siren",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA22947_00-SCUS973550000000",
+  "normalizado": "siren",
+  "status": "nao_ligado",
+  "score": 66.7,
+  "appid": 1575450,
+  "nomeSteam": "Dark Siren"
+ },
+ {
+  "titleId": "PPSA22948_00",
+  "nome": "Mister Mosquito",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA22948_00-SLUS203750000000",
+  "normalizado": "mister mosquito",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA14319_00",
+  "nome": "Secret Agent Clank",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA14319_00-UCUS986970000000",
+  "normalizado": "secret agent clank",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA23535_00",
+  "nome": "SkyGunner",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA23535_00-SLUS203840000000",
+  "normalizado": "skygunner",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA23799_00",
+  "nome": "TimeSplitters",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "EP4062-PPSA23799_00-TIMESPLITTERSONE",
+  "normalizado": "timesplitters",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA23801_00",
+  "nome": "TimeSplitters 2",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "EP4062-PPSA23801_00-TIMESPLITTERSTWO",
+  "normalizado": "timesplitters 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA23847_00",
+  "nome": "TimeSplitters: Future Perfect",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "EP4062-PPSA23847_00-TIMESPLITTERS3FP",
+  "normalizado": "timesplitters future perfect",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA13995_00",
+  "nome": "Jeanne d'Arc",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA13995_00-UCUS987000000000",
+  "normalizado": "jeanne darc",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA14431_00",
+  "nome": "Ratchet & Clank: Size Matters",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA14431_00-UCUS986330000000",
+  "normalizado": "ratchet and clank size matters",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA23124_00",
+  "nome": "Summoner PS2 Emulation (2000)",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP4389-PPSA23124_00-EMUPS2SUMMONER00",
+  "normalizado": "summoner ps2 emulation 2000",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA09695_00",
+  "nome": "Daxter",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA09695_00-NPUG803290000000",
+  "normalizado": "daxter",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA21974_00",
+  "nome": "Ghosthunter",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA21974_00-SLUS209930000000",
+  "normalizado": "ghosthunter",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1715830,
+  "nomeSteam": "GhostHunter"
+ },
+ {
+  "titleId": "PPSA14300_00",
+  "nome": "LEGO Star Wars II: The Original Trilogy",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1082-PPSA14300_00-0804842924824650",
+  "normalizado": "lego star wars ii the original trilogy",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07921_00",
+  "nome": "Oddworld: Abe's Exoddus (PS1 Emulation)",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP4134-PPSA07921_00-2212383801625379",
+  "normalizado": "oddworld abes exoddus ps1 emulation",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07919_00",
+  "nome": "Oddworld: Abe's Oddysee (PS1 Emulation)",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP4134-PPSA07919_00-1473768658870460",
+  "normalizado": "oddworld abes oddysee ps1 emulation",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA21300_00",
+  "nome": "Sly Cooper™ and the Thievius Raccoonus",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA21300_00-SCUS971980000000",
+  "normalizado": "sly cooper and the thievius raccoonus",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA22453_00",
+  "nome": "Tomb Raider: Legend",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP8489-PPSA22453_00-0217126708396262",
+  "normalizado": "tomb raider legend",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 7000,
+  "nomeSteam": "Tomb Raider: Legend"
+ },
+ {
+  "titleId": "PPSA21985_00",
+  "nome": "STAR WARS The Clone Wars",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1082-PPSA21985_00-0384550355606536",
+  "normalizado": "star wars the clone wars",
+  "status": "duvida",
+  "score": 84.2,
+  "appid": 32510,
+  "nomeSteam": "LEGO® Star Wars™ III - The Clone Wars™"
+ },
+ {
+  "titleId": "PPSA14435_00",
+  "nome": "2Xtreme",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA14435_00-SCUS945080000000",
+  "normalizado": "2xtreme",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA15806_00",
+  "nome": "G-Police",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA15806_00-SLUS005440000000",
+  "normalizado": "g police",
+  "status": "nao_ligado",
+  "score": 54.5,
+  "appid": 1713820,
+  "nomeSteam": "Police Getaway"
+ },
+ {
+  "titleId": "PPSA16239_00",
+  "nome": "Worms Pinball [PS1 Emulation]",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP4064-PPSA16239_00-0865341241660737",
+  "normalizado": "worms pinball ps1 emulation",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA18070_00",
+  "nome": "Alone in the Dark: The New Nightmare (2001)",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP4389-PPSA18070_00-AITDNEWNIGHTMARE",
+  "normalizado": "alone in the dark the new nightmare 2001",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07366_00",
+  "nome": "STAR WARS Rebel Assault II - The Hidden Empire",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1082-PPSA07366_00-5997104624035590",
+  "normalizado": "star wars rebel assault ii the hidden empire",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA18836_00",
+  "nome": "Cool Boarders",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA18836_00-SCUS943560000000",
+  "normalizado": "cool boarders",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07715_00",
+  "nome": "GODS EATER BURST PS4® & PS5®",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0700-PPSA07715_00-GODEATERBURST000",
+  "normalizado": "gods eater burst",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA14325_00",
+  "nome": "Jak and Daxter: The Lost Frontier",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA14325_00-NPUG803300000000",
+  "normalizado": "jak and daxter the lost frontier",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA17995_00",
+  "nome": "Jet Moto 2",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA17995_00-SCES010450000000",
+  "normalizado": "jet moto 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA06788_00",
+  "nome": "Resistance: Retribution",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA06788_00-UCUS986680000000",
+  "normalizado": "resistance retribution",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA14448_00",
+  "nome": "Rally Cross",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA14448_00-SCUS943080000000",
+  "normalizado": "rally cross",
+  "status": "nao_ligado",
+  "score": 64.5,
+  "appid": 601170,
+  "nomeSteam": "ZiL Truck RallyCross"
+ },
+ {
+  "titleId": "PPSA07336_00",
+  "nome": "STAR WARS Episode I - The Phantom Menace",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1082-PPSA07336_00-6684300313937060",
+  "normalizado": "star wars episode i the phantom menace",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA14358_00",
+  "nome": "Thrillville",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1082-PPSA14358_00-0724668029168071",
+  "normalizado": "thrillville",
+  "status": "nao_ligado",
+  "score": 61.1,
+  "appid": 6080,
+  "nomeSteam": "Thrillville®: Off the Rails™"
+ },
+ {
+  "titleId": "PPSA14360_00",
+  "nome": "Thrillville: Off the Rails",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1082-PPSA14360_00-0645898243839752",
+  "normalizado": "thrillville off the rails",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 6080,
+  "nomeSteam": "Thrillville®: Off the Rails™"
+ },
+ {
+  "titleId": "CUSA43159_00",
+  "nome": "Grandia",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP8745-CUSA43159_00-0291383562913011",
+  "normalizado": "grandia",
+  "status": "nao_ligado",
+  "score": 53.8,
+  "appid": 1034860,
+  "nomeSteam": "GRANDIA HD Remaster"
+ },
+ {
+  "titleId": "PPSA07707_00",
+  "nome": "Tekken 6  PS4® & PS5®",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0700-PPSA07707_00-TEKKEN6000000000",
+  "normalizado": "tekken 6",
+  "status": "nao_ligado",
+  "score": 47.1,
+  "appid": 878462,
+  "nomeSteam": "TEKKEN 7 - DLC6: Craig Marduk"
+ },
+ {
+  "titleId": "PPSA07699_00",
+  "nome": "R4 RIDGE RACER TYPE 4® PS4 & PS5",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0700-PPSA07699_00-SLUS007970000000",
+  "normalizado": "r4 ridge racer type 4",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07695_00",
+  "nome": "Ridge Racer 2 PS4 & PS5",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0700-PPSA07695_00-RIDGERACER200000",
+  "normalizado": "ridge racer 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07135_00",
+  "nome": "Super Stardust Portable",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-PPSA07135_00-NPUG802210000000",
+  "normalizado": "super stardust portable",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "PPSA07719_00",
+  "nome": "Mr. Driller PS4 & PS5",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0700-PPSA07719_00-MRDRILLER0000000",
+  "normalizado": "mr driller",
+  "status": "nao_ligado",
+  "score": 66.7,
+  "appid": 1126750,
+  "nomeSteam": "Mr. DRILLER DrillLand"
+ },
+ {
+  "titleId": "PPSA07703_00",
+  "nome": "TEKKEN2 PS4 & PS5",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0700-PPSA07703_00-TEKKEN2000000000",
+  "normalizado": "tekken2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA08218_00",
+  "nome": "Serious Sam Collection",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP3643-CUSA08218_00-0000000000000SSC",
+  "normalizado": "serious sam collection",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA18659_00",
+  "nome": "Crysis Remastered",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP4291-CUSA18659_00-CRYSISREMASTERED",
+  "normalizado": "crysis remastered",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1715130,
+  "nomeSteam": "Crysis Remastered"
+ },
+ {
+  "titleId": "CUSA16287_00",
+  "nome": "DOOM 64",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1003-CUSA16287_00-DOOM64X199700000",
+  "normalizado": "doom 64",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1148590,
+  "nomeSteam": "DOOM 64"
+ },
+ {
+  "titleId": "CUSA07321_00",
+  "nome": "Patapon 2 Remastered",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA07321_00-UCES011770000001",
+  "normalizado": "patapon 2 remastered",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA15594_00",
+  "nome": "DOOM (1993)",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1003-CUSA15594_00-DOOM199300000000",
+  "normalizado": "doom 1993",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA16286_00",
+  "nome": "DOOM 3",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1003-CUSA16286_00-DOOM030000000000",
+  "normalizado": "doom 3",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 208200,
+  "nomeSteam": "DOOM 3"
+ },
+ {
+  "titleId": "CUSA15595_00",
+  "nome": "DOOM II (Classic)",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1003-CUSA15595_00-DOOMTWO199400000",
+  "normalizado": "doom ii classic",
+  "status": "nao_ligado",
+  "score": 27.0,
+  "appid": 1122370,
+  "nomeSteam": "Fantasy Grounds - D&D Classics: FRQ3 Doom of Daggerdale (2E)"
+ },
+ {
+  "titleId": "CUSA14355_00",
+  "nome": "R-Type Dimensions EX",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP2038-CUSA14355_00-RTYPEDIMENSIONSA",
+  "normalizado": "r type dimensions ex",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 928390,
+  "nomeSteam": "R-Type Dimensions EX"
+ },
+ {
+  "titleId": "CUSA11624_00",
+  "nome": "LUMINES REMASTERED",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0751-CUSA11624_00-LUMINESREMASTERE",
+  "normalizado": "lumines remastered",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 851670,
+  "nomeSteam": "LUMINES REMASTERED"
+ },
+ {
+  "titleId": "CUSA08957_00",
+  "nome": "The Raven Remastered",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP4389-CUSA08957_00-THERAVENUS000001",
+  "normalizado": "the raven remastered",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 736810,
+  "nomeSteam": "The Raven Remastered"
+ },
+ {
+  "titleId": "CUSA06091_00",
+  "nome": "LocoRoco™ 2 Remastered",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA06091_00-UCUS987310000001",
+  "normalizado": "locoroco 2 remastered",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA07841_00",
+  "nome": "Jak 3",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA07841_00-SCUS973300000001",
+  "normalizado": "jak 3",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA07840_00",
+  "nome": "Jak II",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA07840_00-SCUS972650000001",
+  "normalizado": "jak ii",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA07842_00",
+  "nome": "Jak X: Combat Racing",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA07842_00-SCUS974290000001",
+  "normalizado": "jak x combat racing",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA07476_00",
+  "nome": "Outcast - Second Contact",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP4008-CUSA07476_00-OUTCAST000000000",
+  "normalizado": "outcast second contact",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 618970,
+  "nomeSteam": "Outcast - Second Contact"
+ },
+ {
+  "titleId": "CUSA06171_00",
+  "nome": "Patapon™ Remastered",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA06171_00-UCUS987110000001",
+  "normalizado": "patapon remastered",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA07389_00",
+  "nome": "Lock's Quest",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP4389-CUSA07389_00-LOCKSQUESTUS0001",
+  "normalizado": "locks quest",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 490080,
+  "nomeSteam": "Lock's Quest"
+ },
+ {
+  "titleId": "CUSA06090_00",
+  "nome": "LocoRoco™ Remastered",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA06090_00-UCUS986620000001",
+  "normalizado": "locoroco remastered",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA06000_00",
+  "nome": "GAROU: MARK OF THE WOLVES™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0576-CUSA06000_00-GAROUMOW00000001",
+  "normalizado": "garou mark of the wolves",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 366240,
+  "nomeSteam": "GAROU: MARK OF THE WOLVES"
+ },
+ {
+  "titleId": "CUSA06100_00",
+  "nome": "Atari Flashback Classics Vol. 1",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0182-CUSA06100_00-FLASHBACK000VOL1",
+  "normalizado": "atari flashback classics vol 1",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA06099_00",
+  "nome": "Atari Flashback Classics Vol. 2",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0182-CUSA06099_00-FLASHBACK000VOL2",
+  "normalizado": "atari flashback classics vol 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA04045_00",
+  "nome": "Mount & Blade: Warband",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1468-CUSA04045_00-0000000000000000",
+  "normalizado": "mount and blade warband",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 48700,
+  "nomeSteam": "Mount & Blade: Warband"
+ },
+ {
+  "titleId": "CUSA02193_00",
+  "nome": "Hot Shots® Tennis",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA02193_00-SCUS976100000001",
+  "normalizado": "hot shots tennis",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA04798_00",
+  "nome": "INDIGO PROPHECY",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1642-CUSA04798_00-SLUS211960000001",
+  "normalizado": "indigo prophecy",
+  "status": "nao_ligado",
+  "score": 57.7,
+  "appid": 312840,
+  "nomeSteam": "Fahrenheit: Indigo Prophecy Remastered"
+ },
+ {
+  "titleId": "CUSA02194_00",
+  "nome": "Ape Escape™ 2",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA02194_00-SCES508850000001",
+  "normalizado": "ape escape 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA01728_00",
+  "nome": "Dark Cloud™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA01728_00-SCUS971110000001",
+  "normalizado": "dark cloud",
+  "status": "nao_ligado",
+  "score": 29.8,
+  "appid": 1022440,
+  "nomeSteam": "DFF NT: Cloud of Darkness Starter Pack"
+ },
+ {
+  "titleId": "CUSA02035_00",
+  "nome": "Primal™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA02035_00-SCUS971420000001",
+  "normalizado": "primal",
+  "status": "nao_ligado",
+  "score": 63.2,
+  "appid": 2350270,
+  "nomeSteam": "Primal Planet"
+ },
+ {
+  "titleId": "CUSA02195_00",
+  "nome": "Rogue Galaxy™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA02195_00-SCUS974900000001",
+  "normalizado": "rogue galaxy",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA04169_00",
+  "nome": "THE LAST BLADE 2",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0576-CUSA04169_00-LASTBLADE20THEME",
+  "normalizado": "the last blade 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 702110,
+  "nomeSteam": "THE LAST BLADE 2"
+ },
+ {
+  "titleId": "CUSA01725_00",
+  "nome": "Kinetica™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA01725_00-SCUS971320000001",
+  "normalizado": "kinetica",
+  "status": "duvida",
+  "score": 88.9,
+  "appid": 3127890,
+  "nomeSteam": "KineticaFX"
+ },
+ {
+  "titleId": "CUSA02197_00",
+  "nome": "Wild Arms™ 3",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA02197_00-SCUS972030000001",
+  "normalizado": "wild arms 3",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA02199_00",
+  "nome": "OKAGE: Shadow King",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA02199_00-SCUS971290000001",
+  "normalizado": "okage shadow king",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA01730_00",
+  "nome": "Rise of the Kasai™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA01730_00-SCUS974160000001",
+  "normalizado": "rise of the kasai",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA02533_00",
+  "nome": "Heavy Rain",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA02533_00-HRPS400000000001",
+  "normalizado": "heavy rain",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 960910,
+  "nomeSteam": "Heavy Rain"
+ },
+ {
+  "titleId": "CUSA03443_00",
+  "nome": "Rainbow Moon",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP2005-CUSA03443_00-RAINBOWMOON00001",
+  "normalizado": "rainbow moon",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA01130_00",
+  "nome": "Gravity Rush™ Remastered",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA01130_00-GRAVITYRUSHHD000",
+  "normalizado": "gravity rush remastered",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA02037_00",
+  "nome": "Dark Cloud™ 2",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA02037_00-SCUS972130000001",
+  "normalizado": "dark cloud 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA03472_00",
+  "nome": "STAR WARS: Bounty Hunter (Classic, 2002)",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1082-CUSA03472_00-SLUS204200000001",
+  "normalizado": "star wars bounty hunter classic 2002",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA03473_00",
+  "nome": "STAR WARS: Jedi Starfighter",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1082-CUSA03473_00-SLUS202930000001",
+  "normalizado": "star wars jedi starfighter",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA03474_00",
+  "nome": "Star Wars™: Racer Revenge™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1082-CUSA03474_00-SLUS202680000001",
+  "normalizado": "star wars racer revenge",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA02205_00",
+  "nome": "Arc The Lad: Twilight of the Spirits™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA02205_00-SCUS972310000001",
+  "normalizado": "arc the lad twilight of the spirits",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA01555_00",
+  "nome": "PaRappa The Rapper 2™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA01555_00-SCUS971670000001",
+  "normalizado": "parappa the rapper 2",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA01724_00",
+  "nome": "FantaVision™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA01724_00-SCUS971050000001",
+  "normalizado": "fantavision",
+  "status": "duvida",
+  "score": 81.5,
+  "appid": 2353280,
+  "nomeSteam": "FANTAVISION 202X"
+ },
+ {
+  "titleId": "CUSA01729_00",
+  "nome": "The Mark of Kri™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA01729_00-SCUS971400000001",
+  "normalizado": "the mark of kri",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA00495_00",
+  "nome": "BEYOND: Two Souls™",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA00495_00-GBEYONDTWO000001",
+  "normalizado": "beyond two souls",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 960990,
+  "nomeSteam": "Beyond: Two Souls"
+ },
+ {
+  "titleId": "CUSA02320_00",
+  "nome": "UNCHARTED™ The Nathan Drake Collection",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA02320_00-UNCHARTEDTRILOGY",
+  "normalizado": "uncharted the nathan drake collection",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA02218_00",
+  "nome": "Dishonored® Definitive Edition",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP1003-CUSA02218_00-DISHONOREDGAMENA",
+  "normalizado": "dishonored",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 205100,
+  "nomeSteam": "Dishonored"
+ },
+ {
+  "titleId": "CUSA01623_00",
+  "nome": "God of War III Remastered",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA01623_00-0000GODOFWAR3PS4",
+  "normalizado": "god of war iii remastered",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA00553_00",
+  "nome": "The Last of Us: Left Behind Stand Alone",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA00553_00-THELASTOFUS00000",
+  "normalizado": "the last of us left behind stand alone",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA01280_00",
+  "nome": "Q*Bert: Rebooted",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP2135-CUSA01280_00-QBERTREBOOTEDPS4",
+  "normalizado": "q bert rebooted",
+  "status": "sem_resultado",
+  "score": 0,
+  "appid": null,
+  "nomeSteam": null
+ },
+ {
+  "titleId": "CUSA00552_00",
+  "nome": "The Last Of Us™ Remastered ",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP9000-CUSA00552_00-THELASTOFUS00000",
+  "normalizado": "the last of us remastered",
+  "status": "duvida",
+  "score": 86.2,
+  "appid": 2531310,
+  "nomeSteam": "The Last of Us™ Part II Remastered"
+ },
+ {
+  "titleId": "CUSA00057_00",
+  "nome": "STRIDER",
+  "niveis": [
+   "classicos"
+  ],
+  "productId": "UP0102-CUSA00057_00-STRUSHG4TRIAL001",
+  "normalizado": "strider",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 235210,
+  "nomeSteam": "STRIDER™ / ストライダー飛竜®"
+ },
+ {
+  "titleId": "CUSA40994_00",
+  "nome": "Amnesia: The Bunker",
+  "niveis": [
+   "mensal"
+  ],
+  "productId": "UP1192-CUSA40994_00-AMNESIATHEBUNKER",
+  "normalizado": "amnesia the bunker",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 1944430,
+  "nomeSteam": "Amnesia: The Bunker"
+ },
+ {
+  "titleId": "PPSA08587_00",
+  "nome": "DRAGON BALL XENOVERSE 2 PS4 & PS5",
+  "niveis": [
+   "mensal"
+  ],
+  "productId": "UP0700-PPSA08587_00-DRAGONBALLXV2002",
+  "normalizado": "dragon ball xenoverse 2",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 454650,
+  "nomeSteam": "DRAGON BALL XENOVERSE 2"
+ },
+ {
+  "titleId": "PPSA18010_00",
+  "nome": "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition",
+  "niveis": [
+   "mensal"
+  ],
+  "productId": "UP0002-PPSA18010_00-TH34RSTNDBUNDL01",
+  "normalizado": "tony hawks pro skater 3 4",
+  "status": "ligado",
+  "score": 100.0,
+  "appid": 2545710,
+  "nomeSteam": "Tony Hawk's™ Pro Skater™ 3 + 4"
+ }
+]

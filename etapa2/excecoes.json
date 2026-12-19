@@ -1,0 +1,21 @@
+{
+ "_comment": "Correcoes feitas a mao. Chave: nome do jogo no catalogo dos EUA, exatamente como vem da loja. Valor: App ID certo na Steam, ou null se o jogo nao esta na Steam.",
+ "Ghosthunter": null,
+ "Riven (PS1)": 63610,
+ "Destiny 2: Legacy Collection (2025)": 1085660,
+ "Surgeon Simulator: A&E Anniversary Edition": 233720,
+ "Dying Light 2 Stay Human PS4&PS5": 534380,
+ "The Last of Us Part II": 2531310,
+ "FINAL FANTASY VII REMAKE": 1462040,
+ "Legacy of Kain: Defiance PS4 & PS5": 224300,
+ "Resident Evil 3 Nemesis": 4249120,
+ "World War Z: Year 1 Edition": 699130,
+ "HUMANITY": null,
+ "Car Mechanic Simulator": null,
+ "Wheel of Fortune®": null,
+ "METRO Redux": null,
+ "STAR WARS The Clone Wars": null,
+ "Kinetica™": null,
+ "FantaVision™": null,
+ "The Last Of Us™ Remastered": null
+}
