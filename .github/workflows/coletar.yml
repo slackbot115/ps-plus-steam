@@ -1,6 +1,5 @@
-# Vai para .github/workflows/coletar.yml no repositorio do backend.
 # Roda uma vez por dia, grava os dados no proprio repositorio e publica
-# a pasta dados/ no GitHub Pages. Se o coletor bloquear, nada e publicado
+# a pasta dados/publico no GitHub Pages. Se o coletor bloquear, nada e publicado
 # e o Pages continua servindo o ultimo arquivo bom.
 name: Coletar PS Plus
 
@@ -21,6 +20,9 @@ concurrency:
 jobs:
   coletar:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,4 +40,5 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dados/publico
-      - uses: actions/deploy-pages@v4
+      - id: deploy
+        uses: actions/deploy-pages@v4
