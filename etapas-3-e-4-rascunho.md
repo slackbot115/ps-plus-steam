@@ -1,6 +1,6 @@
-# Rascunho das etapas 3 e 4
+# Etapas 3 e 4: arquitetura e páginas da Steam
 
-Feito enquanto a ligação da etapa 2 rodava. Ainda não é a análise final.
+Feito enquanto a ligação da etapa 2 rodava. A conclusão consolidada está em `ANALISE.md`.
 
 ## Etapa 3: arquitetura
 

@@ -2,6 +2,7 @@
 
 Extensão de navegador que mostra, na loja da Steam, se o jogo já está no PlayStation Plus (Essential, Extra, Deluxe/Premium) da região escolhida.
 
+* `ANALISE.md`: **comece por aqui.** Viabilidade, taxa de acerto, arquitetura e escopo do MVP.
 * `etapa-1-fonte-de-dados.md`: de onde vêm os catálogos (loja da PlayStation e feed dos jogos mensais).
 * `etapas-3-e-4-rascunho.md`: arquitetura e áreas da Steam.
 * `extensao/`: a extensão (Chrome e Firefox). Como instalar está em `extensao/README.md`.
