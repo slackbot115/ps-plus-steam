@@ -5,7 +5,7 @@ Extensão de navegador que mostra, na loja da Steam, se o jogo já está no Play
 * `ANALISE.md`: **comece por aqui.** Viabilidade, taxa de acerto, arquitetura e escopo do MVP.
 * `etapa-1-fonte-de-dados.md`: de onde vêm os catálogos (loja da PlayStation e feed dos jogos mensais).
 * `etapas-3-e-4-rascunho.md`: arquitetura e áreas da Steam.
-* `extensao/`: a extensão (Chrome e Firefox). Como instalar está em `extensao/README.md`.
+* `extensao/`: a extensão (Chrome e Firefox). O pacote pronto fica em [Releases](https://github.com/slackbot115/ps-plus-steam/releases); como instalar está em `extensao/README.md`.
 * `loja/ficha.md`: textos, capturas e passo a passo para publicar no Chrome e no Firefox. `scripts/empacotar.sh` monta o pacote.
 * `site/`: página inicial e política de privacidade, publicadas no Pages.
 * `backend/coletor.py`: coletor diário dos catálogos, publicado em https://slackbot115.github.io/ps-plus-steam/pt-BR.json e `en-US.json`.

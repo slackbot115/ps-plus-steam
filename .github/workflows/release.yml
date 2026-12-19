@@ -1,0 +1,71 @@
+# Gera o pacote da extensao e publica numa release do GitHub.
+# Roda quando algo em extensao/ muda na main, ou a mao (Actions > Release da extensao > Run workflow).
+# A release se chama v<versao do manifest>. Se ja existir, nada e feito:
+# para publicar de novo, aumente "version" em extensao/manifest.json.
+name: Release da extensao
+
+on:
+  push:
+    branches: [main]
+    paths: ["extensao/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ler a versao
+        id: versao
+        run: echo "valor=$(python3 -c "import json;print(json.load(open('extensao/manifest.json'))['version'])")" >> "$GITHUB_OUTPUT"
+
+      - name: Ver se a release ja existe
+        id: existe
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "v${{ steps.versao.outputs.valor }}" > /dev/null 2>&1; then
+            echo "sim=true" >> "$GITHUB_OUTPUT"
+            echo "A release v${{ steps.versao.outputs.valor }} ja existe. Aumente a versao no manifest para publicar outra."
+          else
+            echo "sim=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Montar o pacote
+        if: steps.existe.outputs.sim == 'false'
+        run: scripts/empacotar.sh
+
+      - name: Publicar a release
+        if: steps.existe.outputs.sim == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSAO: ${{ steps.versao.outputs.valor }}
+        run: |
+          cat > notas.md <<EOF
+          Pacote da extensão PS Plus na Steam, versão ${VERSAO}.
+
+          ## Instalar no Chrome, Edge ou Brave
+
+          1. Baixe **ps-plus-na-steam-${VERSAO}.zip** aqui embaixo, em *Assets*, e descompacte numa pasta que você não vá apagar.
+          2. Abra \`chrome://extensions\` e ative o **Modo do desenvolvedor**.
+          3. Clique em **Carregar sem compactação** e escolha a pasta descompactada.
+
+          Para atualizar: descompacte a versão nova na mesma pasta e clique no botão de recarregar da extensão em \`chrome://extensions\`.
+
+          ## Instalar no Firefox (temporário)
+
+          1. Abra \`about:debugging#/runtime/this-firefox\`.
+          2. Clique em **Carregar extensão temporária** e escolha o arquivo **.zip** (não precisa descompactar).
+
+          No Firefox, a extensão some quando o navegador fecha. Para ficar instalada de vez, ela precisa ser assinada pela Mozilla (publicação na loja de complementos).
+          EOF
+          gh release create "v${VERSAO}" "dist/ps-plus-na-steam-${VERSAO}.zip" \
+            --title "Extensão ${VERSAO}" --notes-file notas.md --target "${GITHUB_SHA}"

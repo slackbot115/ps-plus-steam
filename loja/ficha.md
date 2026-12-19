@@ -1,6 +1,6 @@
 # Publicação nas lojas: ficha e passo a passo
 
-Versão a enviar: **0.2.0**. Pacote: rode `scripts/empacotar.sh` e use `dist/ps-plus-na-steam-0.2.0.zip`. É o mesmo arquivo para as duas lojas, e o validador da Mozilla não aponta erros.
+Versão a enviar: **0.2.0**. Pacote: baixe `ps-plus-na-steam-0.2.0.zip` em [Releases](https://github.com/slackbot115/ps-plus-steam/releases) (ou rode `scripts/empacotar.sh`). É o mesmo arquivo para as duas lojas, e o validador da Mozilla não aponta erros.
 
 ## Endereços
 
@@ -112,6 +112,6 @@ Em `loja/capturas/`:
 
 ## A cada nova versão
 
-1. Aumente `version` em `extensao/manifest.json`.
-2. Rode `scripts/empacotar.sh`.
+1. Aumente `version` em `extensao/manifest.json` e envie para a `main`.
+2. A action **Release da extensao** gera o pacote e publica em Releases (ou rode `scripts/empacotar.sh` localmente).
 3. Envie o novo `.zip` nas duas lojas. Mudanças no catálogo ou na tabela de exceções **não** precisam de nova versão: chegam sozinhas pelo arquivo diário.

@@ -17,6 +17,10 @@ Os dados vêm de `https://slackbot115.github.io/ps-plus-steam/<região>.json`, g
 
 ## Instalar para testar
 
+O pacote pronto de cada versão fica em **[Releases](https://github.com/slackbot115/ps-plus-steam/releases)**, com as instruções de instalação. Ele é gerado pela action `Release da extensao` sempre que a versão em `manifest.json` muda.
+
+Para instalar a partir do código, sem baixar o pacote:
+
 **Chrome, Edge, Brave:**
 
 1. Abra `chrome://extensions`.
