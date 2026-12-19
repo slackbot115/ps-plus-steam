@@ -84,4 +84,4 @@ Com isso, são 6 selos errados conhecidos em cerca de 425 (1,4%), perto dos cerc
 * **clássico sempre vai para conferência**, mesmo com nome idêntico;
 * a normalização separa número colado em palavra ("Persona®5") e tira o "The" do começo.
 
-Os clássicos ligados: 34, dos quais 29 estavam certos (85%). Depois das correções, 30 têm selo.
+Os clássicos ligados: 34, dos quais 30 estavam certos (88%). Depois das correções, 31 têm selo (o Resident Evil 2 continua, agora com o App ID certo).

@@ -32,7 +32,7 @@ Não existe identificador comum. A ligação é pelo nome: normalização, busca
 | Ligações automáticas certas | 63 de 64 (98%) |
 | Jogos da Steam encontrados | 63 de 66 (95%) |
 
-Resultado hoje: 419 jogos da Steam com selo no Brasil (421 nos EUA), de 637 jogos do PS Plus. A maior parte dos que ficam de fora são clássicos (PS1, PS2, PSP) e exclusivos da Sony, que não existem na Steam.
+Resultado hoje: 421 jogos da Steam com selo no Brasil (423 nos EUA), de 637 jogos do PS Plus. A maior parte dos que ficam de fora são clássicos (PS1, PS2, PSP) e exclusivos da Sony, que não existem na Steam.
 
 Revisão completa dos clássicos e das ligações de nome só parecido: 6 selos errados no total (1,4%), todos corrigidos. Exemplos: o Resident Evil 2 clássico ligado ao remake e o Spider-Man de 2018 ligado ao Spider-Man 2. A regra automática ficou mais rígida: só liga sozinho com nome idêntico, e clássico sempre passa por conferência. As dúvidas viram issue no repositório, e os usuários podem avisar erros pela extensão.
 
