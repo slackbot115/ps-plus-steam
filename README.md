@@ -1,1 +1,10 @@
-# ps-plus-steam
+# PS Plus na Steam
+
+Extensão de navegador que mostra, na loja da Steam, se o jogo já está no PlayStation Plus (Essential, Extra, Deluxe/Premium) da região escolhida.
+
+* `etapa-1-fonte-de-dados.md`: de onde vêm os catálogos (loja da PlayStation e feed dos jogos mensais).
+* `etapas-3-e-4-rascunho.md`: arquitetura e áreas da Steam.
+* `backend/coletor.py`: coletor diário dos catálogos.
+* `etapa2/`: ligação dos jogos do PS Plus aos App IDs da Steam.
+* `dados/`: catálogos baixados em 19/12/2026.
+* `.github/workflows/coletar.yml`: roda o coletor uma vez por dia.
