@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T17:52:24+00:00",
+ "atualizado": "2026-12-20T09:21:05+00:00",
  "jogos": {
   "extra:PPSA36332_00": {
    "titleId": "PPSA36332_00",
@@ -743,23 +743,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA47693_00": {
-   "titleId": "CUSA47693_00",
-   "productId": "UP8103-CUSA47693_00-0734550977773698",
-   "nome": "Poppy Playtime: Chapter 2",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA21631_00": {
    "titleId": "PPSA21631_00",
    "productId": "UP8103-PPSA21631_00-0349038686339467",
    "nome": "Poppy Playtime: Chapter 2",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA47693_00": {
+   "titleId": "CUSA47693_00",
+   "productId": "UP8103-CUSA47693_00-0734550977773698",
+   "nome": "Poppy Playtime: Chapter 2",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -1995,23 +1995,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:PPSA12230_00": {
-   "titleId": "PPSA12230_00",
-   "productId": "UP5258-PPSA12230_00-6374691671740551",
-   "nome": "A Space for the Unbound",
-   "plataformas": [
-    "PS5"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:CUSA39156_00": {
    "titleId": "CUSA39156_00",
    "productId": "UP5258-CUSA39156_00-2309302412658525",
    "nome": "A Space for the Unbound",
    "plataformas": [
     "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA12230_00": {
+   "titleId": "PPSA12230_00",
+   "productId": "UP5258-PPSA12230_00-6374691671740551",
+   "nome": "A Space for the Unbound",
+   "plataformas": [
+    "PS5"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -2437,23 +2437,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA24282_00": {
-   "titleId": "CUSA24282_00",
-   "productId": "UP4008-CUSA24282_00-RBK0000000000000",
-   "nome": "Roguebook",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA02077_00": {
    "titleId": "PPSA02077_00",
    "productId": "UP4008-PPSA02077_00-RBK0000000000000",
    "nome": "Roguebook",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA24282_00": {
+   "titleId": "CUSA24282_00",
+   "productId": "UP4008-CUSA24282_00-RBK0000000000000",
+   "nome": "Roguebook",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -2471,6 +2471,17 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
+  "extra:CUSA28561_00": {
+   "titleId": "CUSA28561_00",
+   "productId": "UP9000-CUSA28561_00-FORBIDDENWESTPS4",
+   "nome": "Horizon Forbidden West™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
   "extra:PPSA04072_00": {
    "titleId": "PPSA04072_00",
    "productId": "UP9000-PPSA04072_00-FORBIDDENWESTPS5",
@@ -2478,17 +2489,6 @@
    "plataformas": [
     "PS4",
     "PS5"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
-  "extra:CUSA28561_00": {
-   "titleId": "CUSA28561_00",
-   "productId": "UP9000-CUSA28561_00-FORBIDDENWESTPS4",
-   "nome": "Horizon Forbidden West™",
-   "plataformas": [
-    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -2987,23 +2987,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA08126_00": {
-   "titleId": "CUSA08126_00",
-   "productId": "UP4134-CUSA08126_00-OWSOULSTORM00001",
+  "extra:PPSA01590_00": {
+   "titleId": "PPSA01590_00",
+   "productId": "UP4134-PPSA01590_00-8013847526978797",
    "nome": "Oddworld: Soulstorm Enhanced Edition",
    "plataformas": [
-    "PS4",
     "PS5"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:PPSA01590_00": {
-   "titleId": "PPSA01590_00",
-   "productId": "UP4134-PPSA01590_00-8013847526978797",
+  "extra:CUSA08126_00": {
+   "titleId": "CUSA08126_00",
+   "productId": "UP4134-CUSA08126_00-OWSOULSTORM00001",
    "nome": "Oddworld: Soulstorm Enhanced Edition",
    "plataformas": [
+    "PS4",
     "PS5"
    ],
    "nivel": "extra",
