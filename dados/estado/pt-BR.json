@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T09:21:05+00:00",
+ "atualizado": "2026-12-21T09:24:47+00:00",
  "jogos": {
   "extra:PPSA36332_00": {
    "titleId": "PPSA36332_00",
@@ -584,17 +584,6 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA45165_00": {
-   "titleId": "CUSA45165_00",
-   "productId": "UP7818-CUSA45165_00-0153621143952723",
-   "nome": "Mighty Morphin Power Rangers: Rita's Rewind",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA18528_00": {
    "titleId": "PPSA18528_00",
    "productId": "UP7818-PPSA18528_00-0444976593126924",
@@ -602,6 +591,17 @@
    "plataformas": [
     "PS4",
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA45165_00": {
+   "titleId": "CUSA45165_00",
+   "productId": "UP7818-CUSA45165_00-0153621143952723",
+   "nome": "Mighty Morphin Power Rangers: Rita's Rewind",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -789,23 +789,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA47693_00": {
-   "titleId": "CUSA47693_00",
-   "productId": "UP8103-CUSA47693_00-0734550977773698",
-   "nome": "Poppy Playtime: Capítulo 2",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA21631_00": {
    "titleId": "PPSA21631_00",
    "productId": "UP8103-PPSA21631_00-0349038686339467",
    "nome": "Poppy Playtime: Capítulo 2",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA47693_00": {
+   "titleId": "CUSA47693_00",
+   "productId": "UP8103-CUSA47693_00-0734550977773698",
+   "nome": "Poppy Playtime: Capítulo 2",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -1350,23 +1350,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA45274_00": {
-   "titleId": "CUSA45274_00",
-   "productId": "UP8103-CUSA45274_00-0799394522461623",
-   "nome": "Poppy Playtime: Capítulo 1",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA18454_00": {
    "titleId": "PPSA18454_00",
    "productId": "UP8103-PPSA18454_00-0936750542714392",
    "nome": "Poppy Playtime: Capítulo 1",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA45274_00": {
+   "titleId": "CUSA45274_00",
+   "productId": "UP8103-CUSA45274_00-0799394522461623",
+   "nome": "Poppy Playtime: Capítulo 1",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -1810,9 +1810,9 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA14150_00": {
-   "titleId": "CUSA14150_00",
-   "productId": "UP0751-CUSA14150_00-HUMANITYGAME0000",
+  "extra:PPSA03771_00": {
+   "titleId": "PPSA03771_00",
+   "productId": "UP0751-PPSA03771_00-HUMANITYGAME0001",
    "nome": "HUMANITY",
    "plataformas": [
     "PS4",
@@ -1822,9 +1822,9 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:PPSA03771_00": {
-   "titleId": "PPSA03771_00",
-   "productId": "UP0751-PPSA03771_00-HUMANITYGAME0001",
+  "extra:CUSA14150_00": {
+   "titleId": "CUSA14150_00",
+   "productId": "UP0751-CUSA14150_00-HUMANITYGAME0000",
    "nome": "HUMANITY",
    "plataformas": [
     "PS4",
@@ -2019,23 +2019,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA39156_00": {
-   "titleId": "CUSA39156_00",
-   "productId": "UP5258-CUSA39156_00-2309302412658525",
-   "nome": "A Space for the Unbound",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA12230_00": {
    "titleId": "PPSA12230_00",
    "productId": "UP5258-PPSA12230_00-6374691671740551",
    "nome": "A Space for the Unbound",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA39156_00": {
+   "titleId": "CUSA39156_00",
+   "productId": "UP5258-CUSA39156_00-2309302412658525",
+   "nome": "A Space for the Unbound",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -2495,6 +2495,17 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
+  "extra:CUSA28561_00": {
+   "titleId": "CUSA28561_00",
+   "productId": "UP9000-CUSA28561_00-FORBIDDENWESTPS4",
+   "nome": "Horizon Forbidden West™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
   "extra:PPSA04072_00": {
    "titleId": "PPSA04072_00",
    "productId": "UP9000-PPSA04072_00-FORBIDDENWESTPS5",
@@ -2502,17 +2513,6 @@
    "plataformas": [
     "PS4",
     "PS5"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
-  "extra:CUSA28561_00": {
-   "titleId": "CUSA28561_00",
-   "productId": "UP9000-CUSA28561_00-FORBIDDENWESTPS4",
-   "nome": "Horizon Forbidden West™",
-   "plataformas": [
-    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
