@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T09:24:47+00:00",
+ "atualizado": "2026-12-22T09:22:30+00:00",
  "jogos": {
   "extra:PPSA36332_00": {
    "titleId": "PPSA36332_00",
@@ -743,23 +743,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA47693_00": {
-   "titleId": "CUSA47693_00",
-   "productId": "UP8103-CUSA47693_00-0734550977773698",
-   "nome": "Poppy Playtime: Chapter 2",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA21631_00": {
    "titleId": "PPSA21631_00",
    "productId": "UP8103-PPSA21631_00-0349038686339467",
    "nome": "Poppy Playtime: Chapter 2",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA47693_00": {
+   "titleId": "CUSA47693_00",
+   "productId": "UP8103-CUSA47693_00-0734550977773698",
+   "nome": "Poppy Playtime: Chapter 2",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -1683,23 +1683,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA42180_00": {
-   "titleId": "CUSA42180_00",
-   "productId": "UP6686-CUSA42180_00-0640934531538601",
-   "nome": "MORDHAU",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA07432_00": {
    "titleId": "PPSA07432_00",
    "productId": "UP6686-PPSA07432_00-5406709481723879",
    "nome": "MORDHAU",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA42180_00": {
+   "titleId": "CUSA42180_00",
+   "productId": "UP6686-CUSA42180_00-0640934531538601",
+   "nome": "MORDHAU",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -2471,17 +2471,6 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA28561_00": {
-   "titleId": "CUSA28561_00",
-   "productId": "UP9000-CUSA28561_00-FORBIDDENWESTPS4",
-   "nome": "Horizon Forbidden West™",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA04072_00": {
    "titleId": "PPSA04072_00",
    "productId": "UP9000-PPSA04072_00-FORBIDDENWESTPS5",
@@ -2489,6 +2478,17 @@
    "plataformas": [
     "PS4",
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA28561_00": {
+   "titleId": "CUSA28561_00",
+   "productId": "UP9000-CUSA28561_00-FORBIDDENWESTPS4",
+   "nome": "Horizon Forbidden West™",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
