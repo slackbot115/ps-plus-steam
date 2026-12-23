@@ -1,0 +1,40 @@
+{
+ "entrou": [
+  {
+   "titleId": "PPSA29629_00",
+   "productId": "EP1470-PPSA29629_00-MARVELADOTEMUPS5",
+   "nome": "MARVEL Cosmic Invasion",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-23"
+  },
+  {
+   "titleId": "PPSA29140_00",
+   "productId": "UB1599-PPSA29140_00-LEGOPARTYSIEA000",
+   "nome": "LEGO® Party!",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-23"
+  },
+  {
+   "titleId": "PPSA21218_00",
+   "productId": "UP4581-PPSA21218_00-TOTSGAME0000SIEA",
+   "nome": "Tales of the Shire: A The Lord of The Rings™ Game",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-23"
+  }
+ ],
+ "saiu": []
+}

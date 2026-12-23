@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T09:22:30+00:00",
+ "atualizado": "2026-12-23T09:21:43+00:00",
  "jogos": {
   "extra:PPSA36332_00": {
    "titleId": "PPSA36332_00",
@@ -126,6 +126,18 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
+  "extra:PPSA29629_00": {
+   "titleId": "PPSA29629_00",
+   "productId": "EP1470-PPSA29629_00-MARVELADOTEMUPS5",
+   "nome": "MARVEL Cosmic Invasion",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-23"
+  },
   "extra:PPSA27622_00": {
    "titleId": "PPSA27622_00",
    "productId": "UP2467-PPSA27622_00-ASTRONEER0000000",
@@ -196,6 +208,18 @@
    "nivel": "extra",
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
+  },
+  "extra:PPSA29140_00": {
+   "titleId": "PPSA29140_00",
+   "productId": "UB1599-PPSA29140_00-LEGOPARTYSIEA000",
+   "nome": "LEGO® Party!",
+   "plataformas": [
+    "PS4",
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-23"
   },
   "extra:PPSA17456_00": {
    "titleId": "PPSA17456_00",
@@ -285,6 +309,17 @@
    "nivel": "extra",
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
+  },
+  "extra:PPSA21218_00": {
+   "titleId": "PPSA21218_00",
+   "productId": "UP4581-PPSA21218_00-TOTSGAME0000SIEA",
+   "nome": "Tales of the Shire: A The Lord of The Rings™ Game",
+   "plataformas": [
+    "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-23"
   },
   "extra:PPSA26012_00": {
    "titleId": "PPSA26012_00",
@@ -1304,23 +1339,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:PPSA18454_00": {
-   "titleId": "PPSA18454_00",
-   "productId": "UP8103-PPSA18454_00-0936750542714392",
-   "nome": "Poppy Playtime: Chapter 1",
-   "plataformas": [
-    "PS5"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:CUSA45274_00": {
    "titleId": "CUSA45274_00",
    "productId": "UP8103-CUSA45274_00-0799394522461623",
    "nome": "Poppy Playtime: Chapter 1",
    "plataformas": [
     "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA18454_00": {
+   "titleId": "PPSA18454_00",
+   "productId": "UP8103-PPSA18454_00-0936750542714392",
+   "nome": "Poppy Playtime: Chapter 1",
+   "plataformas": [
+    "PS5"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -1683,23 +1718,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:PPSA07432_00": {
-   "titleId": "PPSA07432_00",
-   "productId": "UP6686-PPSA07432_00-5406709481723879",
-   "nome": "MORDHAU",
-   "plataformas": [
-    "PS5"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:CUSA42180_00": {
    "titleId": "CUSA42180_00",
    "productId": "UP6686-CUSA42180_00-0640934531538601",
    "nome": "MORDHAU",
    "plataformas": [
     "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA07432_00": {
+   "titleId": "PPSA07432_00",
+   "productId": "UP6686-PPSA07432_00-5406709481723879",
+   "nome": "MORDHAU",
+   "plataformas": [
+    "PS5"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -1786,9 +1821,9 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:PPSA03771_00": {
-   "titleId": "PPSA03771_00",
-   "productId": "UP0751-PPSA03771_00-HUMANITYGAME0001",
+  "extra:CUSA14150_00": {
+   "titleId": "CUSA14150_00",
+   "productId": "UP0751-CUSA14150_00-HUMANITYGAME0000",
    "nome": "HUMANITY",
    "plataformas": [
     "PS4",
@@ -1798,9 +1833,9 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA14150_00": {
-   "titleId": "CUSA14150_00",
-   "productId": "UP0751-CUSA14150_00-HUMANITYGAME0000",
+  "extra:PPSA03771_00": {
+   "titleId": "PPSA03771_00",
+   "productId": "UP0751-PPSA03771_00-HUMANITYGAME0001",
    "nome": "HUMANITY",
    "plataformas": [
     "PS4",
@@ -2437,23 +2472,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA24282_00": {
-   "titleId": "CUSA24282_00",
-   "productId": "UP4008-CUSA24282_00-RBK0000000000000",
-   "nome": "Roguebook",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA02077_00": {
    "titleId": "PPSA02077_00",
    "productId": "UP4008-PPSA02077_00-RBK0000000000000",
    "nome": "Roguebook",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA24282_00": {
+   "titleId": "CUSA24282_00",
+   "productId": "UP4008-CUSA24282_00-RBK0000000000000",
+   "nome": "Roguebook",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -3032,23 +3067,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:PPSA02114_00": {
-   "titleId": "PPSA02114_00",
-   "productId": "UP4008-PPSA02114_00-WTASIEA000000000",
-   "nome": "Werewolf: The Apocalypse – Earthblood",
-   "plataformas": [
-    "PS5"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:CUSA16865_00": {
    "titleId": "CUSA16865_00",
    "productId": "UP4008-CUSA16865_00-WTASIEA000000000",
    "nome": "Werewolf: The Apocalypse – Earthblood",
    "plataformas": [
     "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02114_00": {
+   "titleId": "PPSA02114_00",
+   "productId": "UP4008-PPSA02114_00-WTASIEA000000000",
+   "nome": "Werewolf: The Apocalypse – Earthblood",
+   "plataformas": [
+    "PS5"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
