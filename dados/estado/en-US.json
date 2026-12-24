@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T09:21:43+00:00",
+ "atualizado": "2026-12-24T09:21:26+00:00",
  "jogos": {
   "extra:PPSA36332_00": {
    "titleId": "PPSA36332_00",
@@ -2030,23 +2030,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:PPSA12230_00": {
-   "titleId": "PPSA12230_00",
-   "productId": "UP5258-PPSA12230_00-6374691671740551",
-   "nome": "A Space for the Unbound",
-   "plataformas": [
-    "PS5"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:CUSA39156_00": {
    "titleId": "CUSA39156_00",
    "productId": "UP5258-CUSA39156_00-2309302412658525",
    "nome": "A Space for the Unbound",
    "plataformas": [
     "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA12230_00": {
+   "titleId": "PPSA12230_00",
+   "productId": "UP5258-PPSA12230_00-6374691671740551",
+   "nome": "A Space for the Unbound",
+   "plataformas": [
+    "PS5"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -2472,23 +2472,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:PPSA02077_00": {
-   "titleId": "PPSA02077_00",
-   "productId": "UP4008-PPSA02077_00-RBK0000000000000",
-   "nome": "Roguebook",
-   "plataformas": [
-    "PS5"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:CUSA24282_00": {
    "titleId": "CUSA24282_00",
    "productId": "UP4008-CUSA24282_00-RBK0000000000000",
    "nome": "Roguebook",
    "plataformas": [
     "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02077_00": {
+   "titleId": "PPSA02077_00",
+   "productId": "UP4008-PPSA02077_00-RBK0000000000000",
+   "nome": "Roguebook",
+   "plataformas": [
+    "PS5"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -3067,23 +3067,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA16865_00": {
-   "titleId": "CUSA16865_00",
-   "productId": "UP4008-CUSA16865_00-WTASIEA000000000",
-   "nome": "Werewolf: The Apocalypse – Earthblood",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA02114_00": {
    "titleId": "PPSA02114_00",
    "productId": "UP4008-PPSA02114_00-WTASIEA000000000",
    "nome": "Werewolf: The Apocalypse – Earthblood",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA16865_00": {
+   "titleId": "CUSA16865_00",
+   "productId": "UP4008-CUSA16865_00-WTASIEA000000000",
+   "nome": "Werewolf: The Apocalypse – Earthblood",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
