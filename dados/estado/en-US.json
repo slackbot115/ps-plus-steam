@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T09:21:52+00:00",
+ "atualizado": "2026-12-26T09:20:48+00:00",
  "jogos": {
   "extra:PPSA36332_00": {
    "titleId": "PPSA36332_00",
@@ -1339,23 +1339,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA45274_00": {
-   "titleId": "CUSA45274_00",
-   "productId": "UP8103-CUSA45274_00-0799394522461623",
-   "nome": "Poppy Playtime: Chapter 1",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA18454_00": {
    "titleId": "PPSA18454_00",
    "productId": "UP8103-PPSA18454_00-0936750542714392",
    "nome": "Poppy Playtime: Chapter 1",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA45274_00": {
+   "titleId": "CUSA45274_00",
+   "productId": "UP8103-CUSA45274_00-0799394522461623",
+   "nome": "Poppy Playtime: Chapter 1",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -1718,23 +1718,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:PPSA07432_00": {
-   "titleId": "PPSA07432_00",
-   "productId": "UP6686-PPSA07432_00-5406709481723879",
-   "nome": "MORDHAU",
-   "plataformas": [
-    "PS5"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:CUSA42180_00": {
    "titleId": "CUSA42180_00",
    "productId": "UP6686-CUSA42180_00-0640934531538601",
    "nome": "MORDHAU",
    "plataformas": [
     "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA07432_00": {
+   "titleId": "PPSA07432_00",
+   "productId": "UP6686-PPSA07432_00-5406709481723879",
+   "nome": "MORDHAU",
+   "plataformas": [
+    "PS5"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -1821,9 +1821,9 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA14150_00": {
-   "titleId": "CUSA14150_00",
-   "productId": "UP0751-CUSA14150_00-HUMANITYGAME0000",
+  "extra:PPSA03771_00": {
+   "titleId": "PPSA03771_00",
+   "productId": "UP0751-PPSA03771_00-HUMANITYGAME0001",
    "nome": "HUMANITY",
    "plataformas": [
     "PS4",
@@ -1833,9 +1833,9 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:PPSA03771_00": {
-   "titleId": "PPSA03771_00",
-   "productId": "UP0751-PPSA03771_00-HUMANITYGAME0001",
+  "extra:CUSA14150_00": {
+   "titleId": "CUSA14150_00",
+   "productId": "UP0751-CUSA14150_00-HUMANITYGAME0000",
    "nome": "HUMANITY",
    "plataformas": [
     "PS4",
