@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T09:20:48+00:00",
+ "atualizado": "2026-12-27T09:21:02+00:00",
  "jogos": {
   "extra:PPSA36332_00": {
    "titleId": "PPSA36332_00",
@@ -1718,23 +1718,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA42180_00": {
-   "titleId": "CUSA42180_00",
-   "productId": "UP6686-CUSA42180_00-0640934531538601",
-   "nome": "MORDHAU",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA07432_00": {
    "titleId": "PPSA07432_00",
    "productId": "UP6686-PPSA07432_00-5406709481723879",
    "nome": "MORDHAU",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA42180_00": {
+   "titleId": "CUSA42180_00",
+   "productId": "UP6686-CUSA42180_00-0640934531538601",
+   "nome": "MORDHAU",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -2088,6 +2088,17 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
+  "extra:CUSA34384_00": {
+   "titleId": "CUSA34384_00",
+   "productId": "UP9000-CUSA34384_00-GOWRAGNAROK00000",
+   "nome": "God of War Ragnarök",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
   "extra:PPSA08329_00": {
    "titleId": "PPSA08329_00",
    "productId": "UP9000-PPSA08329_00-GOWRAGNAROK00000",
@@ -2095,17 +2106,6 @@
    "plataformas": [
     "PS4",
     "PS5"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
-  "extra:CUSA34384_00": {
-   "titleId": "CUSA34384_00",
-   "productId": "UP9000-CUSA34384_00-GOWRAGNAROK00000",
-   "nome": "God of War Ragnarök",
-   "plataformas": [
-    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -3067,23 +3067,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA16865_00": {
-   "titleId": "CUSA16865_00",
-   "productId": "UP4008-CUSA16865_00-WTASIEA000000000",
-   "nome": "Werewolf: The Apocalypse – Earthblood",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA02114_00": {
    "titleId": "PPSA02114_00",
    "productId": "UP4008-PPSA02114_00-WTASIEA000000000",
    "nome": "Werewolf: The Apocalypse – Earthblood",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA16865_00": {
+   "titleId": "CUSA16865_00",
+   "productId": "UP4008-CUSA16865_00-WTASIEA000000000",
+   "nome": "Werewolf: The Apocalypse – Earthblood",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
