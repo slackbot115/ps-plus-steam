@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T09:21:02+00:00",
+ "atualizado": "2026-12-28T09:24:50+00:00",
  "jogos": {
   "extra:PPSA36332_00": {
    "titleId": "PPSA36332_00",
@@ -789,23 +789,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA47693_00": {
-   "titleId": "CUSA47693_00",
-   "productId": "UP8103-CUSA47693_00-0734550977773698",
-   "nome": "Poppy Playtime: Capítulo 2",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA21631_00": {
    "titleId": "PPSA21631_00",
    "productId": "UP8103-PPSA21631_00-0349038686339467",
    "nome": "Poppy Playtime: Capítulo 2",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA47693_00": {
+   "titleId": "CUSA47693_00",
+   "productId": "UP8103-CUSA47693_00-0734550977773698",
+   "nome": "Poppy Playtime: Capítulo 2",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -1350,23 +1350,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA45274_00": {
-   "titleId": "CUSA45274_00",
-   "productId": "UP8103-CUSA45274_00-0799394522461623",
-   "nome": "Poppy Playtime: Capítulo 1",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA18454_00": {
    "titleId": "PPSA18454_00",
    "productId": "UP8103-PPSA18454_00-0936750542714392",
    "nome": "Poppy Playtime: Capítulo 1",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA45274_00": {
+   "titleId": "CUSA45274_00",
+   "productId": "UP8103-CUSA45274_00-0799394522461623",
+   "nome": "Poppy Playtime: Capítulo 1",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
