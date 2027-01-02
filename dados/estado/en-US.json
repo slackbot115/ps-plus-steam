@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T09:22:04+00:00",
+ "atualizado": "2027-01-02T16:16:36+00:00",
  "jogos": {
   "extra:PPSA36332_00": {
    "titleId": "PPSA36332_00",
@@ -778,23 +778,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA47693_00": {
-   "titleId": "CUSA47693_00",
-   "productId": "UP8103-CUSA47693_00-0734550977773698",
-   "nome": "Poppy Playtime: Chapter 2",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA21631_00": {
    "titleId": "PPSA21631_00",
    "productId": "UP8103-PPSA21631_00-0349038686339467",
    "nome": "Poppy Playtime: Chapter 2",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA47693_00": {
+   "titleId": "CUSA47693_00",
+   "productId": "UP8103-CUSA47693_00-0734550977773698",
+   "nome": "Poppy Playtime: Chapter 2",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -1339,23 +1339,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA45274_00": {
-   "titleId": "CUSA45274_00",
-   "productId": "UP8103-CUSA45274_00-0799394522461623",
-   "nome": "Poppy Playtime: Chapter 1",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA18454_00": {
    "titleId": "PPSA18454_00",
    "productId": "UP8103-PPSA18454_00-0936750542714392",
    "nome": "Poppy Playtime: Chapter 1",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA45274_00": {
+   "titleId": "CUSA45274_00",
+   "productId": "UP8103-CUSA45274_00-0799394522461623",
+   "nome": "Poppy Playtime: Chapter 1",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -1718,23 +1718,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:CUSA42180_00": {
-   "titleId": "CUSA42180_00",
-   "productId": "UP6686-CUSA42180_00-0640934531538601",
-   "nome": "MORDHAU",
-   "plataformas": [
-    "PS4"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:PPSA07432_00": {
    "titleId": "PPSA07432_00",
    "productId": "UP6686-PPSA07432_00-5406709481723879",
    "nome": "MORDHAU",
    "plataformas": [
     "PS5"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:CUSA42180_00": {
+   "titleId": "CUSA42180_00",
+   "productId": "UP6686-CUSA42180_00-0640934531538601",
+   "nome": "MORDHAU",
+   "plataformas": [
+    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -2088,6 +2088,17 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
+  "extra:CUSA34384_00": {
+   "titleId": "CUSA34384_00",
+   "productId": "UP9000-CUSA34384_00-GOWRAGNAROK00000",
+   "nome": "God of War Ragnarök",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
   "extra:PPSA08329_00": {
    "titleId": "PPSA08329_00",
    "productId": "UP9000-PPSA08329_00-GOWRAGNAROK00000",
@@ -2095,17 +2106,6 @@
    "plataformas": [
     "PS4",
     "PS5"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
-  "extra:CUSA34384_00": {
-   "titleId": "CUSA34384_00",
-   "productId": "UP9000-CUSA34384_00-GOWRAGNAROK00000",
-   "nome": "God of War Ragnarök",
-   "plataformas": [
-    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -2472,23 +2472,23 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
-  "extra:PPSA02077_00": {
-   "titleId": "PPSA02077_00",
-   "productId": "UP4008-PPSA02077_00-RBK0000000000000",
-   "nome": "Roguebook",
-   "plataformas": [
-    "PS5"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
   "extra:CUSA24282_00": {
    "titleId": "CUSA24282_00",
    "productId": "UP4008-CUSA24282_00-RBK0000000000000",
    "nome": "Roguebook",
    "plataformas": [
     "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
+  "extra:PPSA02077_00": {
+   "titleId": "PPSA02077_00",
+   "productId": "UP4008-PPSA02077_00-RBK0000000000000",
+   "nome": "Roguebook",
+   "plataformas": [
+    "PS5"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
@@ -2506,6 +2506,17 @@
    "rotuloLoja": "Extra",
    "desde": "2026-12-19"
   },
+  "extra:CUSA28561_00": {
+   "titleId": "CUSA28561_00",
+   "productId": "UP9000-CUSA28561_00-FORBIDDENWESTPS4",
+   "nome": "Horizon Forbidden West™",
+   "plataformas": [
+    "PS4"
+   ],
+   "nivel": "extra",
+   "rotuloLoja": "Extra",
+   "desde": "2026-12-19"
+  },
   "extra:PPSA04072_00": {
    "titleId": "PPSA04072_00",
    "productId": "UP9000-PPSA04072_00-FORBIDDENWESTPS5",
@@ -2513,17 +2524,6 @@
    "plataformas": [
     "PS4",
     "PS5"
-   ],
-   "nivel": "extra",
-   "rotuloLoja": "Extra",
-   "desde": "2026-12-19"
-  },
-  "extra:CUSA28561_00": {
-   "titleId": "CUSA28561_00",
-   "productId": "UP9000-CUSA28561_00-FORBIDDENWESTPS4",
-   "nome": "Horizon Forbidden West™",
-   "plataformas": [
-    "PS4"
    ],
    "nivel": "extra",
    "rotuloLoja": "Extra",
